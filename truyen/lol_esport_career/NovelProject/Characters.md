@@ -1,6 +1,6 @@
 # DANH MỤC NHÂN VẬT & SƠ ĐỒ QUAN HỆ (CHARACTERS MASTER INDEX)
 > **Dự án:** Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn (`lol_esport_career`)  
-> **Cập nhật lần cuối:** Sau Chương 1  
+> **Cập nhật lần cuối:** Sau Chương 2  
 > **Cơ sở dữ liệu thẻ độc lập:** `/NovelProject/Characters/*.md`
 
 ---
@@ -9,12 +9,12 @@
 
 | Mã thẻ | Tên / IGN | Thân phận / Vai trò | Tổ chức / Đội tuyển | Quan hệ với Nam chính | Trạng thái hiện tại | Thẻ chi tiết |
 |---|---|---|---|---|---|---|
-| **CHR-001** | **Phạm "Kugn" Khánh** | Nam chính / Mid Laner 16 tuổi | Ứng viên MVK Academy | Bản thân | Vừa hoàn thành Tryout trực tuyến, được mời tới Gaming House MVK ngày mai | [Xem thẻ](Characters/001_Pham_Khanh_Kugn.md) |
+| **CHR-001** | **Phạm "Kugn" Khánh** | Nam chính / Mid Laner 16 tuổi | Thực tập sinh **MVK Academy** | Bản thân | Đã nhận đề nghị hợp đồng thực tập sinh MVK.A; đang bước vào đêm đầu tiên trong Phòng Tập Mô Phỏng đối đầu bóng Chovy | [Xem thẻ](Characters/001_Pham_Khanh_Kugn.md) |
 | **CHR-002** | **Trần "Rumy" Thùy Linh** | Nữ chính / Thanh mai trúc mã / Mỏ neo đời thường | Học sinh lớp 11 chuyên Anh | Bạn thân từ nhỏ / Mỏ neo tinh thần (94/100) | Ở nhà sát vách, phụ Khánh giữ hồ sơ học tập & dịch tin tức Esports quốc tế | [Xem thẻ](Characters/002_Thuy_Linh_Rumy.md) |
 | **CHR-003** | **Lê "SofM" Quang Duy** | Co-owner & HLV Trưởng | MVK Esports | Người thầy / Người dẫn dắt chiến lược | Theo dõi Tryout từ Gaming House, đặt kỳ vọng về tiềm năng của Kugn | [Xem thẻ](Characters/003_Le_Quang_Duy_SofM.md) |
 | **CHR-004** | **Đặng "BigKoro" Ngọc Tài** | HLV Trưởng đội trẻ | Saigon MVK Academy | HLV trực tiếp chấm Tryout | Vừa gọi điện mời Khánh tới trụ sở Lakeview City | [Xem thẻ](Characters/004_Dang_Ngoc_Tai_BigKoro.md) |
 | **CHR-005** | **Bùi Phan "NPC" Thành Nhân** | Đi rừng (Jungle) | Saigon MVK Academy | Đồng đội ghép Tryout / Đàn anh | Ấn tượng với áp lực Mid–Jungle khi đánh cùng Khánh | [Xem thẻ](Characters/005_Bui_Phan_Thanh_Nhan_NPC.md) |
-| **CHR-006** | **Võ "Chika" Lê Nhân** | Mid Laner đội hình chính | MVK Esports (Đội 1) | Đàn anh cùng vị trí / Mục tiêu cạnh tranh sau sinh nhật 17 tuổi | Đang nghỉ ngắn sau Worlds 2026 | [Xem thẻ](Characters/006_Vo_Le_Nhan_Chika.md) |
+| **CHR-006** | **Võ "Chika" Lê Nhân** | Mid Laner đội hình chính | MVK Esports (Đội 1) | Đàn anh cùng vị trí / Mục tiêu cạnh tranh sau sinh nhật 17 tuổi | Vừa đấu tập trực diện tầng 2 với Kugn, thắng áp đảo kèo Orianna vs Yone nhưng ghi nhận tố chất cậu em 16 tuổi | [Xem thẻ](Characters/006_Vo_Le_Nhan_Chika.md) |
 
 ---
 

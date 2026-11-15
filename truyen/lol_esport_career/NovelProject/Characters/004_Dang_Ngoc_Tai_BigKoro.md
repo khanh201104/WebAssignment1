@@ -1,5 +1,5 @@
 # Thẻ Nhân Vật: Đặng Ngọc Tài (IGN: BigKoro)
-> Mã thẻ: CHR-004 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 1  
+> Mã thẻ: CHR-004 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 2  
 > Nguồn gốc: Nhân vật thực tế ngoài đời (HLV Đội trẻ Saigon MVK Academy)
 
 ---
@@ -16,11 +16,11 @@
 ---
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
-- **Tuổi**: **27 tuổi** (15-11-2026).
+- **Tuổi**: **27 tuổi** (16-11-2026).
 - **Tổ chức**: **Saigon MVK Academy (MVK.A)** — Đương kim Vô địch VCS 2026.
-- **Trạng thái hiện tại**: Đang trực tiếp tuyển chọn bổ sung nhân sự cho đội trẻ chuẩn bị VCS Split 1 2027 sau chức vô địch tháng 10/2026.
+- **Trạng thái hiện tại**: Đã chốt tuyển mộ Phạm Khánh sau một ngày thử việc trực tiếp tại Gaming House, hẹn phụ huynh ký hợp đồng thực tập sinh vào thứ Bảy (21-11-2026).
 - **Mạng lưới quan hệ nhân vật**:
-  - **Phạm Khánh (Kugn)** — Tân binh vừa chấm Tryout — Đánh giá **72/100** — Trực tiếp gọi điện mời Khánh sáng mai mang giấy tờ và người giám hộ (hoặc hẹn lịch gặp) lên Lakeview City thử việc trực tiếp.
+  - **Phạm Khánh (Kugn)** — Tân binh vừa được trao đề nghị hợp đồng thực tập sinh — Đánh giá **78/100**.
 
 ---
 
@@ -28,3 +28,4 @@
 | Chương | Hành vi then chốt | Biến động thuộc tính |
 |---|---|---|
 | **Ch.1** | Tổ chức buổi Tryout trực tuyến cho nhóm ứng viên đường giữa trẻ; kinh ngạc trước màn đè đường bằng Locke và Sylas của `Kugn0520`; gọi điện trực tiếp mời Khánh tới Gaming House MVK. | Chính thức mở cánh cửa chuyên nghiệp cho Phạm Khánh. |
+| **Ch.2** | Đón Khánh lên tầng 3 thử việc trên dàn PC 360Hz; ấn tượng mạnh với khả năng vực dậy tâm lý và đánh kiểm soát tốt hơn ở buổi chiều sau khi thua thảm đội 1; trao đề nghị hợp đồng thực tập sinh MVK Academy và hẹn ba mẹ Khánh thứ Bảy ký kết. | Chính thức thu nhận Kugn vào lò đào tạo MVK.A. |

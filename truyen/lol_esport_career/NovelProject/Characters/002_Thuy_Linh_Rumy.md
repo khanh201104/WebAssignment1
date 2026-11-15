@@ -1,5 +1,5 @@
 # Thẻ Nhân Vật: Trần Thùy Linh (Biệt danh: Rumy)
-> Mã thẻ: CHR-002 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chuẩn hóa Arc 1–3  
+> Mã thẻ: CHR-002 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 2  
 > Nguồn gốc: Nhân vật nguyên tác (Nữ chính — Thanh mai trúc mã / Mỏ neo đời thường)
 
 ---
@@ -42,7 +42,7 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-- **Tuổi**: **16 tuổi 3 tháng 1 ngày** (Mốc thời gian: Đêm 15-11-2026).
+- **Tuổi**: **16 tuổi 3 tháng 2 ngày** (Mốc thời gian: Đêm 16-11-2026).
 - **Học vấn hiện tại**: Học sinh lớp 11 chuyên Anh tại TP.HCM.
 - **Tài chính / Trang bị**: Điện thoại, laptop cá nhân học tiếng Anh, thẻ giữ xe tiệm net quen, sổ ghi chú bài học giúp Khánh.
 - **Năng lực chuyên môn**:
@@ -50,7 +50,7 @@
   - Hiểu biết LMHT & nhịp trận: **65/100** (Xem giải lâu năm cùng Khánh, hiểu rõ cấm chọn và vai trò từng đường).
 - **Tình trạng tình cảm**: Độc thân — Có tình cảm đặc biệt sâu sắc với Phạm Khánh nhưng cả hai vẫn giữ ở ranh giới bạn thân thanh mai trúc mã tuổi học trò.
 - **Mạng lưới quan hệ nhân vật**:
-  - **Phạm Khánh (Kugn)** — Bạn thân thanh mai trúc mã — Hảo cảm **94/100** — Tương tác gần nhất: Ch.1 (mang cháo sườn sang thăm lúc Khánh hạ sốt, ngồi góc giường ôn bài chờ cậu đánh Tryout).
+  - **Phạm Khánh (Kugn)** — Bạn thân thanh mai trúc mã — Hảo cảm **95/100** — Tương tác gần nhất: Ch.2 (sáng sớm dúi băng dán thể thao & kẹo gừng tiễn Khánh đi thử việc; tối mang trà gừng mật ong và vở Hóa sang lắng nghe Khánh tâm sự chuyện thua đội một và chúc mừng cậu nhận đề nghị hợp đồng).
 
 ---
 
@@ -63,3 +63,4 @@
 | Chương | Hành vi then chốt | Biến động thuộc tính |
 |---|---|---|
 | **Ch.1** | Mang cháo sườn sang cho Khánh tối 15/11/2026; trêu cậu vụ thức khuya xem CKTG; ngồi góc giường giải đề tiếng Anh làm chỗ dựa thầm lặng khi Khánh đánh Tryout kín vào MVK Academy. | Biết Khánh nhận lời mời lên Thủ Đức thử việc trực tiếp; hứa giữ kín giúp cậu trước khi ổn thỏa giấy tờ trường lớp. |
+| **Ch.2** | Sáng sớm mặc áo dài đạp xe đi học vẫn kịp dúi băng dán thể thao và kẹo gừng cho Khánh trước lúc lên Thủ Đức; khuya đưa trà gừng mật ong cùng vở Hóa qua khe cửa sổ lắng nghe cậu kể chuyện thua đội một và vui mừng khi cậu nhận đề nghị hợp đồng MVK.A. | Hảo cảm với Phạm Khánh tăng lên 95/100. |

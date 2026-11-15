@@ -1,5 +1,5 @@
 # Thẻ Nhân Vật: Lê Quang Duy (IGN: SofM)
-> Mã thẻ: CHR-003 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 1  
+> Mã thẻ: CHR-003 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 2  
 > Nguồn gốc: Nhân vật thực tế ngoài đời (Huyền thoại Đi rừng Việt Nam — Đồng sở hữu & HLV trưởng MVK Esports)
 
 ---
@@ -27,11 +27,11 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-- **Tuổi**: **28 tuổi** (15-11-2026; sinh 05-02-1998).
+- **Tuổi**: **28 tuổi** (16-11-2026; sinh 05-02-1998).
 - **Tổ chức trực thuộc**: **MVK Esports** (Co-owner / Head Coach & Tuyển thủ dự phòng).
-- **Trạng thái hiện tại (Cuối 2026)**: Vừa cùng MVK Esports kết thúc hành trình Worlds 2026 (Seed 3 LCP) và chứng kiến đội trẻ Saigon MVK Academy vô địch VCS 2026; đang cùng BigKoro và RonOP tuyển chọn nhân tố mới cho mùa giải 2027 (trong bối cảnh LCP chuyển về đánh quốc nội từ đầu mỗi Split).
+- **Trạng thái hiện tại (Cuối 2026)**: Trực tiếp gọi Khánh xuống tầng 2 đánh 5v5 với đội hình 1 (Kratos, Gury, Chika, Harky, SiuLoong) để kiểm tra bản lĩnh thực chiến; hài lòng khi thấy cậu không đổ lỗi sau ván thua 0/4/1 và chấp thuận ký hợp đồng thực tập sinh cho MVK Academy.
 - **Mạng lưới quan hệ nhân vật**:
-  - **Phạm Khánh (Kugn)** — Tân binh tiềm năng vừa quan sát qua Tryout — Hảo cảm/Đánh giá **68/100** — Nhận xét: *"Tay rất to, áp lực đường tốt, nhưng mắt vẫn đặt theo thói quen SoloQ. Cần kéo về Gaming House mài giũa."*
+  - **Phạm Khánh (Kugn)** — Tân binh vừa nhận vào MVK Academy — Hảo cảm/Đánh giá **74/100** — Nhận xét: *"Biết nhận lỗi ngay sau khi ăn cú lừa của Chika–Gury và tự chỉnh lại lối chơi buổi chiều. Có tố chất làm tuyển thủ lớn."*
   - **Đặng "BigKoro" Ngọc Tài** & **Lê "RonOP" Thiên Hàn** — Cộng sự ban huấn luyện đội trẻ — Tin tưởng tuyệt đối.
 
 ---
@@ -40,3 +40,4 @@
 | Chương | Hành vi then chốt | Biến động thuộc tính |
 |---|---|---|
 | **Ch.1** | Trực tiếp ngồi sau lưng BigKoro xem đoạn Tryout của `Kugn0520#KR1`; nhận ra nhịp ép lính và khả năng căn sát thương dị biệt của cậu nhóc 16 tuổi; đồng ý gọi Khánh lên Gaming House ngày mai. | Bắt đầu chú ý tới nhân tố Phạm Khánh. |
+| **Ch.2** | Đẩy Khánh xuống tầng 2 đấu tập với đội hình chính MVK; chỉ ra thẳng sai lầm chết bẫy tầm nhìn khi đối đầu Chika–Gury; đồng ý cho BigKoro mời gia đình Khánh ký hợp đồng thực tập sinh. | Đánh giá Kugn tăng lên 74/100. |

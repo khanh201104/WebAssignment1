@@ -1,5 +1,5 @@
 # Thẻ Nhân Vật: Võ Lê Nhân (IGN: Chika)
-> Mã thẻ: CHR-006 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 1  
+> Mã thẻ: CHR-006 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 2  
 > Nguồn gốc: Nhân vật thực tế ngoài đời (Mid Laner đội hình chính MVK Esports)
 
 ---
@@ -16,11 +16,11 @@
 ---
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
-- **Tuổi**: **20 tuổi** (15-11-2026).
+- **Tuổi**: **20 tuổi** (16-11-2026).
 - **Tổ chức**: **MVK Esports** (Đội 1 — vừa trở về sau Worlds 2026).
-- **Trạng thái hiện tại**: Nghỉ ngơi ngắn sau CKTG 2026 trước khi bước vào giai đoạn chuẩn bị mùa 2027; chưa trực tiếp chạm mặt Phạm Khánh ở Chương 1, nhưng sẽ là đàn anh vừa nâng đỡ vừa cạnh tranh trực tiếp vị trí đường giữa đội 1 khi Khánh tròn 17 tuổi.
+- **Trạng thái hiện tại**: Lần đầu chạm mặt và giao đấu trực diện với Phạm Khánh trong trận Scrim nội bộ tầng 2; dùng kinh nghiệm CKTG và phối hợp cùng Gury trừng phạt triệt để Yone của Khánh (0/4/1), nhưng công nhận tốc độ tạo áp lực sớm của cậu em 16 tuổi.
 - **Mạng lưới quan hệ nhân vật**:
-  - **Phạm Khánh (Kugn)** — Chưa tương tác trực tiếp (Ch.1 mới được nhắc tên như trụ cột Mid đội 1 MVK).
+  - **Phạm Khánh (Kugn)** — Tân binh đội trẻ vừa đối đầu — Đánh giá **70/100** — Nhận xét: *"Đầu trận ép khá rát và né cầu sát rìa ổn, nhưng nóng vội khi bị dẫn nên dễ lộ đường đi."*
 
 ---
 
@@ -28,3 +28,4 @@
 | Chương | Hành vi then chốt | Biến động thuộc tính |
 |---|---|---|
 | **Ch.1** | Chưa xuất hiện trực tiếp (được nhắc đến trong bối cảnh đội hình MVK Esports vừa dự Worlds 2026). | Chờ xuất hiện tại Gaming House ở các chương đầu Arc 1. |
+| **Ch.2** | Cầm Orianna đánh kèo kiểm soát trước Yone của Kugn ở tầng 2 Gaming House; cố tình nhử mồi kéo Yone vượt vạch giữa sông cho Gury hạ gục rồi đóng băng lính bóp nghẹt đối thủ; góp ý thẳng thắn nhưng tôn trọng sau trận. | Bắt đầu ghi nhận tiềm năng của tân binh 2010. |

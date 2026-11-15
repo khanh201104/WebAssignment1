@@ -1,5 +1,5 @@
 # Thẻ Nhân Vật: Bùi Phan Thành Nhân (IGN: NPC)
-> Mã thẻ: CHR-005 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 1  
+> Mã thẻ: CHR-005 | Tạo lúc: Chương 1 | Cập nhật lần cuối: Chương 2  
 > Nguồn gốc: Nhân vật thực tế ngoài đời (Đi rừng đội trẻ Saigon MVK Academy)
 
 ---
@@ -16,11 +16,11 @@
 ---
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
-- **Tuổi**: **19 tuổi** (15-11-2026).
+- **Tuổi**: **19 tuổi** (16-11-2026).
 - **Tổ chức**: **Saigon MVK Academy**.
-- **Trạng thái hiện tại**: Đóng vai trò "người đi rừng kiểm tra bài" trong trận Tryout nội bộ cho các ứng viên Mid trẻ; rất hứng thú khi thấy một Mid laner dám đẩy đường và gọi mình cướp bùa từ cấp 3.
+- **Trạng thái hiện tại**: Trở thành đàn anh thân thiết đầu tiên của Khánh tại Gaming House tầng 3; phối hợp tốt cùng LeBlanc và Taliyah buổi sáng và cùng trải qua trận thua giáo án trước Gury–Chika buổi trưa.
 - **Mạng lưới quan hệ nhân vật**:
-  - **Phạm Khánh (Kugn)** — Mid laner cùng đánh trong phòng Tryout Ch.1 — Đánh giá **70/100**.
+  - **Phạm Khánh (Kugn)** — Đồng đội Mid–Jungle mới tại MVK.A — Đánh giá **75/100**.
 
 ---
 
@@ -28,3 +28,4 @@
 | Chương | Hành vi then chốt | Biến động thuộc tính |
 |---|---|---|
 | **Ch.1** | Đánh Rừng trong phòng custom Tryout cùng Khánh; hưởng lợi từ áp lực đường giữa của Locke/Sylas để kiểm soát toàn bộ nửa sông và Sâu Hư Không. | Ghi nhớ cái tên `Kugn`. |
+| **Ch.2** | Đón Khánh tại tầng 3 Gaming House Lakeview City; đánh ăn ý trong hai ván buổi sáng trước khi cùng chịu trận thua 3–18 trước đội hình chính ở tầng 2. | Thắt chặt quan hệ đàn anh – đàn em với Kugn. |
