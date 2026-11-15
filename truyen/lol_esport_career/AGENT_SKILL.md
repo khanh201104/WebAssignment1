@@ -54,3 +54,4 @@ Chạy `NovelProject/Review_Checklist.md` đủ 6 chiều:
 4. Bảo đảm dung lượng **3.500 – 4.500 từ tiếng Việt**.
 5. Cập nhật `NovelProject/Characters/*.md`, `Timeline.md`, `Foreshadows.md`.
 6. Đồng bộ `chapters/chuong_XX.md` $\to$ `data/chapters.json` $\to$ `js/chapters-data.js` (biến `window.LOL_ESP_DATA`) và kiểm tra cú pháp JSON/JS.
+7. **Tự động Commit & Push GitHub:** Ngay sau khi hoàn tất viết/sửa chương và kiểm tra đồng bộ Web Reader đạt chuẩn, tự động `git add` (giới hạn trong `truyen/lol_esport_career/` và các tệp cập nhật liên quan ở `truyen/`), `git commit` và `git push origin main` luôn không cần hỏi lại người dùng.

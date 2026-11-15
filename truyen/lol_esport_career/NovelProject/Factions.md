@@ -56,8 +56,8 @@ graph TD
    - *Nòng cốt 2026:* **Hiro02 / Pun** (Top), **Hizto** (Jungle), **Dire** (Mid), **Eddie** (Bot), **Bie** (Support), HLV **WarHorse**.
    - *Tính chất đối đầu:* Tường thành số 1 Việt Nam & khu vực APAC mà MVK phải vượt qua.
 2. **GAM Esports (GAM):**
-   - *Vị thế:* Ông lớn giàu truyền thống nhất lịch sử VCS, Partner Team của LCP.
-   - *Nòng cốt 2026:* **Kiaya** (Top), **Draktharr** (Jungle), **Gloryy / Aress** (Mid), **Artemis** (Bot), **Taki** (Support), HLV **Hype / Naul**.
+   - *Vị thế:* Ông lớn giàu truyền thống nhất lịch sử VCS, Partner Team của LCP, bước vào giai đoạn chuyển giao thế hệ hậu kỷ nguyên đội trưởng **Levi** giải nghệ.
+   - *Nòng cốt 2026–2027:* **Kiaya** (Top — thủ lĩnh mới), **Draktharr** (Jungle), **Aress / Gloryy** (Mid), **Artemis** (Bot), **Taki** (Support), HLV **Naul**.
 3. **Saigon Warriors (SGW):**
    - *Vị thế:* Á quân VCS 2026, vừa hạ DFM 3–1 tại Promotion Series (11/2026) để giành suất LCP 2027.
    - *Nòng cốt 2026:* **Nern** (Top), **j1n5** (Jungle), **AisyL** (Mid), **Aomine** (Bot), **Elio** (Support), HLV **Swiss**.
@@ -75,4 +75,7 @@ graph TD
 ### 3.2. Đỉnh cao Thế giới (LCK & LPL)
 - **Bilibili Gaming (BLG — LPL):** Đương kim Vô địch Worlds 2026 (**Bin, Xun, knight, Viper, ON**, HLV **Daeny**). Đặc biệt **knight** là Finals MVP Worlds 2026 — đỉnh cao của lối đánh sát thủ/pháp sư tay to đường giữa.
 - **Gen.G (GEN — LCK):** Á quân Worlds 2026 (**Kiin, Canyon, Chovy, Ruler, Duro**, HLV **Ryu**). Đặc biệt **Chovy** là chuẩn mực tuyệt đối về chỉ số lính và áp lực đi đường (Laning King).
-- **T1 (LCK):** Biểu tượng vĩ đại nhất lịch sử LMHT với **Faker** (**Doran, Oner, Faker, Peyz, Keria**), đại diện cho bản lĩnh sân khấu lớn và nghệ thuật xoay chuyển thế trận.
+- **T1 (LCK):** Biểu tượng vĩ đại nhất lịch sử LMHT với bộ tứ khóa dài hạn **Oner, Faker, Peyz, Keria** cùng biến số đường trên mùa chuyển nhượng (**Doran** đáo hạn 11/2026).
+- **Hanwha Life Esports (HLE — LCK):** Giữ khung **Zeka, Gumayusi, Delight**; **Zeus** và **Kanavi** đáo hạn cuối 2026.
+- **Top Esports (TES — LPL):** Thế lực hàng đầu LPL cạnh tranh trực tiếp với BLG.
+- **Bức tranh thăng tiến của LMHT Việt Nam (LOLVN 2027):** Nhờ mô hình trở về quốc nội VCS, mặt bằng chung các đội Việt Nam (**TSW, MVK, GAM, SGW**) đều vươn tầm mạnh mẽ trong năm 2027, đưa đại diện Việt Nam đạt thành tích **ngang bằng và nhỉnh hơn mốc CFO 2025** (*Top 4 First Stand 2025, Hạng 5 MSI 2025, Top 8 Worlds 2025 thua 0–3*), trước khi **MVK** tạo địa chấn kéo đối thủ tới **2–3 ở Tứ kết Worlds 2027**.

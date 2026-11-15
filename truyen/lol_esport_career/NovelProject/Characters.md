@@ -10,7 +10,7 @@
 | Mã thẻ | Tên / IGN | Thân phận / Vai trò | Tổ chức / Đội tuyển | Quan hệ với Nam chính | Trạng thái hiện tại | Thẻ chi tiết |
 |---|---|---|---|---|---|---|
 | **CHR-001** | **Phạm "Kugn" Khánh** | Nam chính / Mid Laner 16 tuổi | Ứng viên MVK Academy | Bản thân | Vừa hoàn thành Tryout trực tuyến, được mời tới Gaming House MVK ngày mai | [Xem thẻ](Characters/001_Pham_Khanh_Kugn.md) |
-| **CHR-002** | **Trần "Rumy" Thùy Linh** | Nữ chính / Thanh mai trúc mã / Tương lai MC VCS-LCP | Học sinh lớp 11 chuyên Anh | Bạn thân từ nhỏ / Mỏ neo tinh thần (94/100) | Chuẩn bị casting cộng tác viên MC/Host giải VCS 2027 | [Xem thẻ](Characters/002_Thuy_Linh_Rumy.md) |
+| **CHR-002** | **Trần "Rumy" Thùy Linh** | Nữ chính / Thanh mai trúc mã / Mỏ neo đời thường | Học sinh lớp 11 chuyên Anh | Bạn thân từ nhỏ / Mỏ neo tinh thần (94/100) | Ở nhà sát vách, phụ Khánh giữ hồ sơ học tập & dịch tin tức Esports quốc tế | [Xem thẻ](Characters/002_Thuy_Linh_Rumy.md) |
 | **CHR-003** | **Lê "SofM" Quang Duy** | Co-owner & HLV Trưởng | MVK Esports | Người thầy / Người dẫn dắt chiến lược | Theo dõi Tryout từ Gaming House, đặt kỳ vọng về tiềm năng của Kugn | [Xem thẻ](Characters/003_Le_Quang_Duy_SofM.md) |
 | **CHR-004** | **Đặng "BigKoro" Ngọc Tài** | HLV Trưởng đội trẻ | Saigon MVK Academy | HLV trực tiếp chấm Tryout | Vừa gọi điện mời Khánh tới trụ sở Lakeview City | [Xem thẻ](Characters/004_Dang_Ngoc_Tai_BigKoro.md) |
 | **CHR-005** | **Bùi Phan "NPC" Thành Nhân** | Đi rừng (Jungle) | Saigon MVK Academy | Đồng đội ghép Tryout / Đàn anh | Ấn tượng với áp lực Mid–Jungle khi đánh cùng Khánh | [Xem thẻ](Characters/005_Bui_Phan_Thanh_Nhan_NPC.md) |
@@ -24,7 +24,7 @@
 graph TD
     subgraph DOI_THUONG["Hẻm Nhỏ TP.HCM (Mỏ Neo Cảm Xúc)"]
         K["Phạm 'Kugn' Khánh<br/>(16 tuổi / Mid Laner)"]
-        L["Trần 'Rumy' Thùy Linh<br/>(16 tuổi / Tương lai MC VCS-LCP)"]
+        L["Trần 'Rumy' Thùy Linh<br/>(16 tuổi / Bạn thân lớp chuyên Anh)"]
         K <-->|Thanh mai trúc mã / Động lực| L
     end
 

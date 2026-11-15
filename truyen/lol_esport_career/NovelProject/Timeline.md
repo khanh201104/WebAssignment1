@@ -10,7 +10,7 @@
 | Nhân vật | Ngày sinh | Tuổi tại 15-11-2026 | Học vấn / Đội tuyển | Vị trí địa lý hiện tại | Trạng thái & Điểm nhấn mới nhất |
 |---|---|---|---|---|---|
 | **Phạm "Kugn" Khánh** | 20-05-2010 | 16 tuổi 5 tháng | Lớp 11 / Ứng viên **MVK Academy** | Nhà riêng trong hẻm nhỏ TP.HCM | Thức tỉnh Hệ thống; Rank KR 1.042 LP; vừa thắng Tryout MVK, sáng mai tới Lakeview City |
-| **Trần "Rumy" Thùy Linh** | 14-08-2010 | 16 tuổi 3 tháng | Lớp 11 chuyên Anh | Nhà sát vách tại TP.HCM | Mang cháo sườn sang thăm Khánh; chuẩn bị nộp hồ sơ casting MC VCS 2027 |
+| **Trần "Rumy" Thùy Linh** | 14-08-2010 | 16 tuổi 3 tháng | Lớp 11 chuyên Anh | Nhà sát vách tại TP.HCM | Mang cháo sườn sang thăm Khánh; hỗ trợ bạn thân giữ bài vở lớp 11 *(suốt 3 Arc đầu chỉ là bạn thân học sinh, chưa làm MC)* |
 | **Lê "SofM" Quang Duy** | 05-02-1998 | 28 tuổi | Co-owner / Head Coach **MVK Esports** | Gaming House MVK (Lakeview City, Thủ Đức) | Xem xong Tryout của Kugn; ấn tượng với áp lực đường giữa |
 | **Đặng "BigKoro" Ngọc Tài** | 05-07-1999 | 27 tuổi | Head Coach **MVK Academy** | Gaming House MVK (Lakeview City, Thủ Đức) | Gọi điện mời Khánh lên Gaming House ngày mai để thử việc trực tiếp |
 | **Bùi Phan "NPC" Thành Nhân** | 07-03-2007 | 19 tuổi | Jungle **MVK Academy** | Gaming House MVK (Lakeview City, Thủ Đức) | Đánh ghép Rừng–Mid với Khánh trong buổi Tryout |
@@ -33,7 +33,7 @@
 
 | Chương | Mốc thời gian | Địa điểm | Sự kiện then chốt | Nhân vật tham gia | Biến động nhân vật |
 |---|---|---|---|---|---|
-| **Ch.01** | Tối 15-11-2026 (19:30 – 23:45) | Phòng riêng con hẻm TP.HCM & phòng Scrim MVK (qua màn hình) | Khánh tỉnh dậy sau cơn sốt khi trận BLG–Gen.G vừa khép lại, hợp nhất ký ức xuyên không và kích hoạt Hệ Thống Huấn Luyện & Mô Phỏng; Thùy Linh mang cháo sườn sang thăm và chia sẻ dự định casting MC VCS; Khánh vào đánh 2 ván Tryout kín của MVK Academy với **Locke** và **Sylas**, phối hợp cùng Jungle **NPC** đè nát đối phương trước sự chứng kiến của BigKoro, RonOP và SofM; nhận cuộc gọi mời tới Gaming House Lakeview City sáng hôm sau. | Phạm Khánh (Kugn), Thùy Linh (Rumy), BigKoro, RonOP, SofM, NPC | Kugn mở khóa Bảng chỉ số, Điểm Rèn Luyện 150, chính thức bước chân vào ngưỡng cửa chuyên nghiệp. |
+| **Ch.01** | Tối 15-11-2026 (19:30 – 23:45) | Phòng riêng con hẻm TP.HCM & phòng Scrim MVK (qua màn hình) | Khánh tỉnh dậy sau cơn sốt khi lễ trao cúp Worlds 2026 vừa khép lại, hợp nhất ký ức xuyên không và kích hoạt Hệ Thống Huấn Luyện & Mô Phỏng; Thùy Linh mang cháo sườn sang thăm, trêu cậu chuyện học hành và ngồi cạnh làm hậu phương; Khánh đánh 2 ván Tryout kín của MVK Academy với đa dạng chất tướng cùng Jungle **NPC** trước mặt BigKoro, RonOP và SofM; nhận cuộc gọi mời tới Lakeview City sáng hôm sau. | Phạm Khánh (Kugn), Thùy Linh (Rumy), BigKoro, RonOP, SofM, NPC | Kugn mở khóa Hệ thống, Điểm Rèn Luyện 150, chính thức bước chân vào ngưỡng cửa thử việc chuyên nghiệp. |
 
 ---
 
