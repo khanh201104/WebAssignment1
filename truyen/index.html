@@ -74,9 +74,9 @@
       <div class="hero-copy">
         <h1 id="hero-title">Một tủ sách nhỏ cho những thế giới lớn</h1>
         <p class="hero-lead">
-          Nơi mình lưu lại những bộ truyện chữ giả tưởng đang viết dở — bắt đầu từ
-          <cite>Biên Niên Sử Tro Tàn</cite>, câu chuyện về hai đứa trẻ và ánh sáng
-          ma thuật giữa một mùa đông không có ai cứu.
+          Nơi mình lưu lại những bộ truyện chữ đang viết — từ thế giới giả tưởng
+          của <cite>Biên Niên Sử Tro Tàn</cite> đến hành trình tuyển thủ chuyên nghiệp
+          trong <cite>Đường Giữa Tuyệt Đối</cite>.
         </p>
 
         <div class="hero-actions">
@@ -92,15 +92,15 @@
         <dl class="hero-stats">
           <div class="stat">
             <dt>Tác phẩm</dt>
-            <dd>1</dd>
+            <dd>2</dd>
           </div>
           <div class="stat">
             <dt>Chương đã viết</dt>
-            <dd>34</dd>
+            <dd>35</dd>
           </div>
           <div class="stat">
             <dt>Cập nhật gần nhất</dt>
-            <dd class="stat-wide">Chương 34</dd>
+            <dd class="stat-wide">Đường Giữa Tuyệt Đối · Ch.1</dd>
           </div>
         </dl>
       </div>
@@ -121,7 +121,7 @@
       <div class="continue-main">
         <p class="continue-kicker">Đang đọc dở</p>
         <p class="continue-title-text" id="continue-title">
-          Biên Niên Sử Tro Tàn · Chương <span id="continue-chapter">1</span>
+          <span id="continue-novel-title">Biên Niên Sử Tro Tàn</span> · Chương <span id="continue-chapter">1</span>
         </p>
         <div class="progress" id="continue-progress"
              role="progressbar" aria-labelledby="continue-title"
@@ -129,13 +129,13 @@
           <span class="progress-fill" id="continue-progress-fill"></span>
         </div>
       </div>
-      <a class="btn btn-primary" href="kalvin/">Đọc tiếp</a>
+      <a class="btn btn-primary" id="continue-link" href="kalvin/">Đọc tiếp</a>
     </section>
 
     <section class="shelf" id="shelf" aria-labelledby="shelf-title">
       <div class="shelf-head">
         <h2 id="shelf-title">Tủ truyện</h2>
-        <p class="result-count" id="novel-count" role="status" aria-live="polite">1 bộ truyện</p>
+        <p class="result-count" id="novel-count" role="status" aria-live="polite">2 bộ truyện</p>
       </div>
 
       <div class="toolbar">
@@ -161,6 +161,9 @@
           <button type="button" class="chip" data-tag="Sử thi" aria-pressed="false">Sử thi</button>
           <button type="button" class="chip" data-tag="Ma pháp" aria-pressed="false">Ma pháp</button>
           <button type="button" class="chip" data-tag="Huyền bí" aria-pressed="false">Huyền bí</button>
+          <button type="button" class="chip" data-tag="Esports" aria-pressed="false">Esports</button>
+          <button type="button" class="chip" data-tag="Hệ thống" aria-pressed="false">Hệ thống</button>
+          <button type="button" class="chip" data-tag="Đời thường" aria-pressed="false">Đời thường</button>
         </div>
       </div>
 
@@ -207,18 +210,46 @@
           </div>
         </article>
 
-        <div class="card card-placeholder">
-          <span class="placeholder-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-              <path d="M12 20h9"></path>
-              <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
-            </svg>
-          </span>
-          <div class="placeholder-text">
-            <p class="placeholder-title">Bộ truyện tiếp theo</p>
-            <p class="placeholder-desc">Đang phác thảo thế giới mới. Chỗ này để dành cho nó.</p>
+        <article class="card"
+                 data-title="Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn LoL Esports Career MVK VCS LCP"
+                 data-author="Quốc Khánh"
+                 data-tags="Esports, Hệ thống, Đời thường">
+          <div class="card-media">
+            <img src="lol_esport_career/assets/images/cover_01.svg"
+                 width="1376" height="768" loading="lazy" decoding="async" alt="">
+            <span class="badge">Đang ra</span>
           </div>
-        </div>
+
+          <div class="card-body">
+            <h3 class="card-title">
+              <a href="lol_esport_career/">Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn</a>
+            </h3>
+            <p class="card-author">Quốc Khánh</p>
+
+            <ul class="card-tags" aria-label="Thể loại">
+              <li>Esports</li>
+              <li>Hệ thống</li>
+              <li>Đời thường</li>
+            </ul>
+
+            <p class="card-summary">
+              Đêm 15/11/2026 ngay sau chung kết BLG vs Gen.G, Phạm Khánh (Kugn) mười sáu
+              tuổi tỉnh dậy tại Sài Gòn cùng Hệ Thống Mô Phỏng Thiên Tài. Từ đội trẻ
+              Saigon MVK Academy tại VCS 2027 đến đấu trường LCP, hành trình của tân binh
+              đường giữa bắt đầu.
+            </p>
+
+            <div class="card-actions">
+              <a class="btn btn-primary" id="lolesport-btn-continue" href="lol_esport_career/">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M5 4.5v15l13-7.5Z"></path>
+                </svg>
+                <span id="lolesport-btn-label">Đọc ngay</span>
+              </a>
+              <a class="btn btn-ghost" href="lol_esport_career/#chapter-list">Mục lục 1 chương</a>
+            </div>
+          </div>
+        </article>
 
       </div>
 
@@ -239,7 +270,7 @@
       </p>
       <nav class="footer-links" aria-label="Liên kết chân trang">
         <a href="kalvin/">Biên Niên Sử Tro Tàn</a>
-        <a href="kalvin/#chapter-list">Mục lục</a>
+        <a href="lol_esport_career/">Đường Giữa Tuyệt Đối</a>
         <a href="../">Trang chủ cá nhân</a>
       </nav>
     </div>

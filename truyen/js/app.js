@@ -9,8 +9,28 @@
   'use strict';
 
   const STORAGE_THEME = 'kalvin_theme';
-  const STORAGE_LAST_CHAPTER = 'kalvin_last_read_chapter';
-  const STORAGE_PROGRESS = 'kalvin_progress';
+  const NOVELS = [
+    {
+      id: 'kalvin',
+      title: 'Biên Niên Sử Tro Tàn',
+      href: 'kalvin/',
+      lastChapterKey: 'kalvin_last_read_chapter',
+      progressKey: 'kalvin_progress',
+      lastReadAtKey: 'kalvin_last_read_at',
+      btnLabelId: 'kalvin-btn-label',
+      btnContinueId: 'kalvin-btn-continue',
+    },
+    {
+      id: 'lolesport',
+      title: 'Đường Giữa Tuyệt Đối',
+      href: 'lol_esport_career/',
+      lastChapterKey: 'lolesport_last_read_chapter',
+      progressKey: 'lolesport_progress',
+      lastReadAtKey: 'lolesport_last_read_at',
+      btnLabelId: 'lolesport-btn-label',
+      btnContinueId: 'lolesport-btn-continue',
+    },
+  ];
 
   const THEME_COLORS = {
     sepia: '#f4efe3',
@@ -68,9 +88,9 @@
      Tiếp tục đọc
      ---------------------------------------------------------------------- */
 
-  function percentRead(chapterId) {
+  function percentRead(progressKey, chapterId) {
     try {
-      const progress = JSON.parse(localStorage.getItem(STORAGE_PROGRESS) || '{}');
+      const progress = JSON.parse(localStorage.getItem(progressKey) || '{}');
       const entry = progress[chapterId];
       const value = entry && typeof entry.pos === 'number' ? entry.pos : 0;
       return Math.min(100, Math.max(0, Math.round(value * 100)));
@@ -81,35 +101,67 @@
 
   function showContinueCard() {
     const card = document.getElementById('continue-card');
-    let lastChapter = null;
+    if (!card) return;
 
-    try {
-      lastChapter = localStorage.getItem(STORAGE_LAST_CHAPTER);
-    } catch (error) {
-      return;
+    const candidates = [];
+
+    NOVELS.forEach((novel) => {
+      let lastChapter = null;
+      let lastReadAt = 0;
+
+      try {
+        lastChapter = localStorage.getItem(novel.lastChapterKey);
+        lastReadAt = parseInt(localStorage.getItem(novel.lastReadAtKey) || '0', 10) || 0;
+      } catch (error) {
+        return;
+      }
+
+      if (!lastChapter) return;
+
+      const percent = percentRead(novel.progressKey, lastChapter);
+
+      const label = document.getElementById(novel.btnLabelId);
+      if (label) {
+        label.textContent = `Đọc tiếp chương ${lastChapter}`;
+      }
+      const primary = document.getElementById(novel.btnContinueId);
+      if (primary) {
+        primary.setAttribute('title', `Tiếp tục chương ${lastChapter} (${percent}%)`);
+      }
+
+      candidates.push({ novel, lastChapter, percent, lastReadAt });
+    });
+
+    if (candidates.length === 0) return;
+
+    candidates.sort((a, b) => b.lastReadAt - a.lastReadAt);
+    const active = candidates[0];
+
+    const titleSpan = document.getElementById('continue-novel-title');
+    if (titleSpan) {
+      titleSpan.textContent = active.novel.title;
+    }
+    const chapSpan = document.getElementById('continue-chapter');
+    if (chapSpan) {
+      chapSpan.textContent = active.lastChapter;
     }
 
-    if (!card || !lastChapter) return;
-
-    const percent = percentRead(lastChapter);
-    document.getElementById('continue-chapter').textContent = lastChapter;
+    const link = document.getElementById('continue-link');
+    if (link) {
+      link.setAttribute('href', active.novel.href);
+    }
 
     const progressBar = document.getElementById('continue-progress');
-    progressBar.setAttribute('aria-valuenow', String(percent));
-    progressBar.setAttribute('aria-valuetext', `Đã đọc ${percent}% chương ${lastChapter}`);
-    document.getElementById('continue-progress-fill').style.width = `${percent}%`;
+    if (progressBar) {
+      progressBar.setAttribute('aria-valuenow', String(active.percent));
+      progressBar.setAttribute('aria-valuetext', `Đã đọc ${active.percent}% chương ${active.lastChapter}`);
+    }
+    const fill = document.getElementById('continue-progress-fill');
+    if (fill) {
+      fill.style.width = `${active.percent}%`;
+    }
 
     card.hidden = false;
-
-    // Đổi nhãn nút chính của thẻ truyện thành "Đọc tiếp"
-    const label = document.getElementById('kalvin-btn-label');
-    if (label) {
-      label.textContent = `Đọc tiếp chương ${lastChapter}`;
-    }
-    const primary = document.getElementById('kalvin-btn-continue');
-    if (primary) {
-      primary.setAttribute('title', `Tiếp tục chương ${lastChapter} (${percent}%)`);
-    }
   }
 
   showContinueCard();

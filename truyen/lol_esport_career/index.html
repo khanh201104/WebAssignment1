@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" id="meta-theme-color" content="#ede7d9">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn</title>
+  
+  <!-- Google Fonts: Literata, Inter, Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css?v=20261111_0300">
+  <style>
+    /* Critical Mobile Layout & Anti-Cache Fallbacks */
+    html {
+      width: 100%;
+      max-width: 100vw;
+    }
+    body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+    .app-header {
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      max-width: 100vw !important;
+      height: 52px !important;
+      z-index: 1000 !important;
+      box-sizing: border-box !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      -webkit-transform: translateZ(0) !important;
+      transform: translateZ(0) !important;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color var(--transition-normal), border-color var(--transition-normal) !important;
+      will-change: transform;
+    }
+    .app-header.header-hidden {
+      transform: translateY(-100%) !important;
+      -webkit-transform: translateY(-100%) !important;
+    }
+    #progress-bar-container {
+      position: absolute !important;
+      bottom: -1px !important;
+      top: auto !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      height: 3px !important;
+      z-index: 1001 !important;
+      pointer-events: none !important;
+    }
+    .reader-container {
+      padding-top: 76px !important;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+    }
+    .floating-dock {
+      position: fixed !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      max-width: 100vw !important;
+      min-height: 48px !important;
+      height: auto !important;
+      box-sizing: border-box !important;
+      z-index: 1000 !important;
+      border-radius: 0 !important;
+      border-top: 1px solid var(--border-color) !important;
+      border-left: none !important;
+      border-right: none !important;
+      border-bottom: none !important;
+      box-shadow: 0 -2px 14px rgba(0, 0, 0, 0.12) !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 4px !important;
+      padding: 4px 8px !important;
+      padding-bottom: max(6px, env(safe-area-inset-bottom, 0px)) !important;
+      -webkit-transform: translateZ(0) !important;
+      transform: translateZ(0) !important;
+    }
+    .floating-dock {
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color var(--transition-normal) !important;
+      will-change: transform;
+    }
+    .floating-dock.dock-hidden {
+      transform: translateY(110%) !important;
+      -webkit-transform: translateY(110%) !important;
+    }
+    .dock-btn {
+      flex: 1 1 0 !important;
+      max-width: 76px !important;
+      height: 52px !important;
+      min-width: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 3px !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .reader-container {
+      padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+    .settings-panel {
+      position: fixed !important;
+      bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+      left: 12px !important;
+      right: 12px !important;
+      margin: 0 auto !important;
+      max-width: 360px !important;
+      z-index: 1050 !important;
+      -webkit-transform: translateZ(0) !important;
+      transform: translateZ(0) !important;
+    }
+    .toast {
+      position: fixed !important;
+      bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+      left: 16px !important;
+      right: 16px !important;
+      margin: 0 auto !important;
+      z-index: 2000 !important;
+    }
+  </style>
+</head>
+<body class="theme-sepia font-serif">
+
+  <!-- Minimal Top Header -->
+  <header class="app-header">
+    <div class="header-left">
+      <a href="../" class="btn-icon" aria-label="Về danh sách truyện" title="Về danh sách truyện">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </a>
+      <button id="btn-toggle-menu" class="btn-icon" aria-label="Mục lục chương" title="Mục lục">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <div class="header-novel-info">
+        <span class="header-novel-title" id="header-novel-title">Đường Giữa Tuyệt Đối</span>
+        <span class="header-chapter-badge" id="header-chapter-badge">Chương 1</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <span class="header-progress" id="header-progress" title="Tiến độ chương">0%</span>
+      <button id="btn-open-publish" class="btn-publish" title="Đăng chương mới">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+        </svg>
+        <span class="btn-text">Đăng chương</span>
+      </button>
+    </div>
+
+    <!-- Reading Progress Bar gắn ở đáy header -->
+    <div id="progress-bar-container">
+      <div id="progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Bottom Action Dock (Cố định sát mép dưới cùng trang web) -->
+  <aside class="floating-dock" id="floating-dock" aria-label="Thanh công cụ phía dưới">
+    <!-- 1. Previous Chapter (<<) -->
+    <button class="dock-btn" id="dock-btn-prev" title="Chương trước (<<)" aria-label="Chương trước">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="11 19 2 12 11 5 11 19"></polygon>
+        <polygon points="22 19 13 12 22 5 22 19"></polygon>
+      </svg>
+      <span class="dock-label">Trước</span>
+    </button>
+
+    <!-- 2. Home / Table of Contents (🏠) -->
+    <button class="dock-btn" id="dock-btn-home" title="Mục lục chương" aria-label="Mục lục">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="8" y1="6" x2="21" y2="6"></line>
+        <line x1="8" y1="12" x2="21" y2="12"></line>
+        <line x1="8" y1="18" x2="21" y2="18"></line>
+        <circle cx="3.5" cy="6" r="1"></circle>
+        <circle cx="3.5" cy="12" r="1"></circle>
+        <circle cx="3.5" cy="18" r="1"></circle>
+      </svg>
+      <span class="dock-label">Mục lục</span>
+    </button>
+
+    <!-- 3. Reading Settings (A) -->
+    <button class="dock-btn" id="dock-btn-settings" title="Tùy chỉnh hiển thị" aria-label="Cài đặt đọc">
+      <span class="dock-letter-a">Aa</span>
+      <span class="dock-label">Hiển thị</span>
+    </button>
+
+    <!-- 4. Novel Info (ℹ️) -->
+    <button class="dock-btn" id="dock-btn-info" title="Thông tin truyện" aria-label="Thông tin truyện">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+      </svg>
+      <span class="dock-label">Giới thiệu</span>
+    </button>
+
+    <!-- 5. Bookmark (🔖) -->
+    <button class="dock-btn" id="dock-btn-bookmark" title="Đánh dấu trang" aria-label="Đánh dấu trang" aria-pressed="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/>
+      </svg>
+      <span class="dock-label">Lưu</span>
+    </button>
+
+    <!-- 6. Next Chapter (>>) -->
+    <button class="dock-btn" id="dock-btn-next" title="Chương tiếp theo" aria-label="Chương tiếp theo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="13 19 22 12 13 5 13 19"></polygon>
+        <polygon points="2 19 11 12 2 5 2 19"></polygon>
+      </svg>
+      <span class="dock-label">Sau</span>
+    </button>
+  </aside>
+
+  <!-- Reading Customization Panel (Popup nổi lên trên thanh dock dưới cùng) -->
+  <div id="settings-panel" class="settings-panel hidden" role="dialog" aria-label="Tùy chỉnh hiển thị">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="settings-group">
+      <label class="settings-label">Chế độ màu</label>
+      <div class="theme-buttons">
+        <button class="btn-theme sepia active" data-theme="sepia" title="Giấy Cũ (Sepia dịu mắt)">Giấy Cũ</button>
+        <button class="btn-theme light" data-theme="light" title="Chế độ Sáng">Sáng</button>
+        <button class="btn-theme dark" data-theme="dark" title="Chế độ Đêm (OLED)">Đêm</button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <label class="settings-label">Kiểu chữ</label>
+      <div class="font-buttons">
+        <button class="btn-font active" data-font="font-serif">Có chân (Serif)</button>
+        <button class="btn-font" data-font="font-sans">Không chân (Sans)</button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <div class="settings-slider-header">
+        <label class="settings-label">Cỡ chữ</label>
+        <span id="font-size-val">18px</span>
+      </div>
+      <div class="font-size-controls">
+        <button id="btn-font-decrease" class="btn-size" aria-label="Giảm cỡ chữ">A-</button>
+        <input type="range" id="font-size-slider" min="14" max="28" step="1" value="18">
+        <button id="btn-font-increase" class="btn-size" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <div class="settings-slider-header">
+        <label class="settings-label">Giãn dòng</label>
+        <span id="line-height-val">1.8</span>
+      </div>
+      <input type="range" id="line-height-slider" min="1.4" max="2.4" step="0.1" value="1.8">
+    </div>
+
+    <div class="settings-group settings-group-width">
+      <div class="settings-slider-header">
+        <label class="settings-label">Độ rộng trang</label>
+        <span id="reader-width-val">Chuẩn</span>
+      </div>
+      <div class="width-buttons">
+        <button class="btn-width" data-width="680">Gọn</button>
+        <button class="btn-width active" data-width="780">Chuẩn</button>
+        <button class="btn-width" data-width="920">Rộng</button>
+      </div>
+    </div>
+
+    <button type="button" id="btn-reset-settings" class="btn-reset-settings">↺ Khôi phục mặc định</button>
+  </div>
+
+  <!-- Table of Contents Drawer (Mục lục trượt) -->
+  <aside id="drawer-menu" class="drawer-menu">
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <h2 class="drawer-title">Mục Lục Chương</h2>
+          <span class="drawer-meta" id="drawer-chapter-count">19 chương</span>
+        </div>
+        <button id="btn-drawer-bookmarks" class="btn-drawer-bookmarks" title="Dấu trang đã lưu">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+          <span>Dấu trang</span>
+        </button>
+        <button id="btn-close-drawer" class="btn-icon" aria-label="Đóng mục lục">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Quick Search -->
+      <div class="drawer-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-chapter-input" placeholder="Tìm kiếm chương...">
+      </div>
+
+      <!-- Chapter Navigation List by Arc -->
+      <div id="drawer-chapter-list" class="drawer-chapter-list">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Drawer Footer Actions -->
+      <div class="drawer-footer">
+        <button id="btn-drawer-add-chap" class="btn-secondary w-full">
+          ✍️ Đăng thêm chương mới
+        </button>
+        <button id="btn-drawer-export" class="btn-link" title="Sao lưu dữ liệu JSON">
+          💾 Tải dữ liệu sao lưu (.json)
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Reader Container -->
+  <main class="reader-container" id="reader-container">
+    <!-- Chapter Header -->
+    <header class="chapter-header" id="chapter-header">
+      <h1 class="main-novel-title" id="main-novel-title">Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn</h1>
+      <h2 class="main-chapter-title" id="main-chapter-title">CHƯƠNG 1: ĐÊM SAU CHUNG KẾT VÀ ÁNH ĐÈN HẺM NHỎ</h2>
+      
+      <!-- Meta line -->
+      <div class="chapter-meta-bar">
+        <a href="#comments-section" class="meta-link" id="meta-comments-link">0 Bình luận</a>
+        <span class="meta-separator">-</span>
+        <span id="chapter-word-count">4,079 từ</span>
+        <span class="meta-separator">-</span>
+        <span id="chapter-read-time">~16 phút đọc</span>
+        <span class="meta-separator">-</span>
+        <span id="chapter-arc-name">Arc 1: Tân Binh Mười Sáu Tuổi &amp; Cơn Lốc Đường Giữa VCS</span>
+      </div>
+    </header>
+
+    <!-- Chapter Content Body -->
+    <article class="chapter-content" id="chapter-content">
+      <!-- Paragraphs and inline images injected via JS -->
+      <div class="loading-spinner">Đang tải nội dung chương...</div>
+    </article>
+
+    <!-- End-of-chapter card (Đọc tiếp chương sau) -->
+    <section class="chapter-end-card" id="chapter-end-card" aria-live="polite"></section>
+
+    <!-- Bottom Navigation Controls -->
+    <nav class="chapter-nav-bottom" aria-label="Điều hướng chương">
+      <button id="btn-prev-chapter" class="btn-nav" title="Chương trước">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span>Chương trước</span>
+      </button>
+
+      <div class="chapter-select-wrap">
+        <select id="select-chapter-jump" class="select-chapter" aria-label="Chọn chương nhanh">
+          <!-- Populated by JS -->
+        </select>
+      </div>
+
+      <button id="btn-next-chapter" class="btn-nav btn-nav-primary" title="Chương tiếp theo">
+        <span>Chương sau</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Comments Section -->
+    <section class="comments-section" id="comments-section">
+      <div class="comments-header">
+        <h3 class="comments-title">
+          <span>💬 Bình Luận (<span id="comments-count">0</span>)</span>
+        </h3>
+      </div>
+
+      <!-- Add Comment Form -->
+      <form id="form-comment" class="comment-form">
+        <div class="form-row">
+          <input type="text" id="comment-author" placeholder="Tên của bạn..." required>
+        </div>
+        <div class="form-row">
+          <textarea id="comment-text" rows="3" placeholder="Chia sẻ cảm nghĩ của bạn về chương này..." required></textarea>
+        </div>
+        <div class="comment-form-actions">
+          <button type="submit" class="btn-primary btn-sm">Gửi bình luận</button>
+        </div>
+      </form>
+
+      <!-- Comments List -->
+      <div class="comments-list" id="comments-list">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Bottom Actions -->
+    <div class="reader-bottom-actions">
+      <button id="btn-scroll-top" class="btn-scroll-top" title="Cuộn lên đầu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+        <span>Lên đầu trang</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- Novel Info Modal (ℹ️) -->
+  <div id="info-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title">ℹ️ Thông Tin Tác Phẩm</h2>
+        <button id="btn-close-info-modal" class="btn-icon" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body-scroll">
+        <div class="info-section">
+          <h3 class="info-title">Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn</h3>
+          <p class="info-aliases"><em>Tên khác: LoL Esports Career: Từ Đội Trẻ MVK Đến Đỉnh Cao Thế Giới | Kugn0520#KR1</em></p>
+          <div class="info-tags">
+            <span class="info-tag">Esports LMHT</span>
+            <span class="info-tag">Thế giới song song</span>
+            <span class="info-tag">Hệ thống</span>
+            <span class="info-tag">Đời thường</span>
+            <span class="info-tag">Thanh mai trúc mã</span>
+          </div>
+          <p class="info-desc">
+            Đêm 15/11/2026, vài giờ sau khi BLG đánh bại Gen.G 3–1 tại Chung kết Thế giới, Phạm Khánh (IGN: Kugn) tỉnh dậy ở tuổi mười sáu trong con hẻm nhỏ Sài Gòn cùng Hệ Thống Mô Phỏng Thiên Tài. Từ đội trẻ Saigon MVK Academy tại VCS mùa giải 2027 đến thể thức mới của LCP và đỉnh cao thế giới, hành trình của một tân binh đường giữa siêu tay to bắt đầu.
+          </p>
+        </div>
+
+        <div class="info-section">
+          <h4 class="info-subtitle">Nhân Vật Trung Tâm</h4>
+          <ul class="info-list">
+            <li><strong>Phạm "Kugn" Khánh (Mid Laner — 20/05/2010):</strong> Tân binh mười sáu tuổi có lối đánh đè đường cực gắt và xử lý vi mô sắc bén, khởi đầu từ Saigon MVK Academy trước khi đủ 17 tuổi bước lên sân khấu LCP.</li>
+            <li><strong>Trần "Rumy" Thùy Linh (Host / Thanh mai — 14/08/2010):</strong> Cô bạn thân từ nhỏ sống kế vách nhà, học chuyên Anh và từng bước trở thành MC song ngữ đồng hành cùng Kugn từ con hẻm nhỏ đến đấu trường quốc tế.</li>
+            <li><strong>Lê "SofM" Quang Duy &amp; MVK Esports:</strong> Người đồng sở hữu và đầu tàu chiến thuật dẫn dắt thế hệ trẻ Việt Nam bước vào kỷ nguyên thể thức mới VCS – LCP 2027.</li>
+          </ul>
+        </div>
+
+        <div class="info-section">
+          <h4 class="info-subtitle">Cơ Chế Hệ Thống &amp; Thể Thức 2027</h4>
+          <ul class="info-list">
+            <li><strong>Hệ Thống Mô Phỏng Thiên Tài:</strong> Theo dõi 6 chiều chỉ số (0–100), cấp độ thuần thục từng vị tướng cho <em>Full Fearless Draft</em> và mở Phòng Tập Tinh Thần mô phỏng đối đầu bóng tuyển thủ khi ngủ — không can thiệp thao tác tay hay tăng sát thương ảo trong trận thật.</li>
+            <li><strong>Thể Thức Mới VCS – LCP 2027:</strong> Mỗi Split khởi tranh tại giải quốc nội (VCS) rồi chọn các đội đứng đầu tiến vào vòng Bracket khu vực LCP tranh suất dự First Stand, MSI Valencia và CKTG 2027.</li>
+            <li><strong>Quy Tắc Độ Tuổi:</strong> Đủ 16 tuổi được thi đấu VCS / Academy; tròn 17 tuổi (20/05/2027) mới đủ điều kiện đánh LCP và giải quốc tế Tier-1.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bookmarks Modal (🔖) -->
+  <div id="bookmarks-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title">🔖 Dấu Trang Đã Lưu</h2>
+        <button id="btn-close-bookmarks-modal" class="btn-icon" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body-scroll">
+        <div id="bookmarks-list" class="bookmarks-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publish / Add Chapter Modal -->
+  <div id="publish-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title">✍️ Đăng Chương Mới</h2>
+        <button id="btn-close-publish-modal" class="btn-icon" aria-label="Đóng">&times;</button>
+      </div>
+
+      <form id="form-publish-chapter" class="publish-form">
+        <div class="form-row">
+          <div class="form-group flex-1">
+            <label for="input-chap-num">Số chương *</label>
+            <input type="number" id="input-chap-num" required min="1" value="2">
+          </div>
+          <div class="form-group flex-2">
+            <label for="input-chap-arc">Tập / Arc *</label>
+            <input type="text" id="input-chap-arc" list="arc-suggestions" required value="Arc 1: Tân Binh Mười Sáu Tuổi &amp; Cơn Lốc Đường Giữa VCS">
+            <datalist id="arc-suggestions">
+              <option value="Arc 1: Tân Binh Mười Sáu Tuổi &amp; Cơn Lốc Đường Giữa VCS">
+              <option value="Arc 2: Tuổi Mười Bảy &amp; Đấu Trường LCP – MSI Valencia">
+              <option value="Arc 3: Mùa Hè Rực Lửa &amp; Worlds 2027">
+              <option value="Arc 4: Đỉnh Cao Danh Vọng">
+            </datalist>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="input-chap-title">Tiêu đề chương *</label>
+          <input type="text" id="input-chap-title" required placeholder="Ví dụ: Ngọn Đèn Thủ Đức và Bản Hợp Đồng Tuổi Mười Sáu">
+        </div>
+
+        <div class="form-group">
+          <label for="input-chap-content">Nội dung chương *</label>
+          <textarea id="input-chap-content" rows="12" required placeholder="Dán nội dung chương vào đây. Các đoạn văn cách nhau bằng một dòng trống."></textarea>
+        </div>
+
+        <!-- Illustrations Section in Publish Form -->
+        <div class="form-illustrations-box">
+          <div class="form-illustrations-header">
+            <h4>🖼️ Ảnh minh họa chương (Tùy chọn)</h4>
+            <button type="button" id="btn-add-illustration-row" class="btn-sm btn-outline">+ Thêm ảnh</button>
+          </div>
+          <div id="illustration-inputs-list" class="illustration-inputs-list">
+            <!-- Dynamically populated or added -->
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="btn-cancel-publish" class="btn-secondary">Hủy bỏ</button>
+          <button type="submit" class="btn-primary">🚀 Đăng & Đọc Ngay</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox for Chapter Illustrations -->
+  <div id="image-lightbox" class="lightbox-backdrop hidden" role="dialog" aria-modal="true">
+    <button id="btn-close-lightbox" class="lightbox-close" aria-label="Đóng xem ảnh">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Ảnh minh họa">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Scripts -->
+  <script src="js/chapters-data.js?v=20261111_2336"></script>
+  <script src="js/app.js?v=20261111_2336"></script>
+  <script src="js/publish.js?v=20261101_1400"></script>
+</body>
+</html>
