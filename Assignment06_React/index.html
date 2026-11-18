@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý người dùng - React CRUD</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+            margin: 0;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            margin-top: 0;
+            margin-bottom: 16px;
+            font-size: 24px;
+        }
+
+        .toolbar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .toolbar input[type="text"] {
+            padding: 8px 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 260px;
+            font-size: 14px;
+        }
+
+        button {
+            padding: 6px 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #f0f0f0;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background-color: #e2e2e2;
+        }
+
+        .btn-primary {
+            background-color: #1976d2;
+            border-color: #1976d2;
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background-color: #1565c0;
+        }
+
+        .btn-delete {
+            background-color: #d32f2f;
+            border-color: #d32f2f;
+            color: #fff;
+            margin-left: 6px;
+        }
+
+        .btn-delete:hover {
+            background-color: #b71c1c;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+
+        tbody tr:hover {
+            background-color: #f5f9ff;
+        }
+
+        /* Modal Overlay */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+        }
+
+        /* Modal Content */
+        .modal-content {
+            background: #fff;
+            padding: 20px;
+            border-radius: 6px;
+            width: 360px;
+            max-width: 92%;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .modal-content h4 {
+            margin-top: 0;
+            margin-bottom: 14px;
+            font-size: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 10px;
+        }
+
+        .form-group label {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .form-group input {
+            padding: 7px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        function SearchForm({ onChangeValue }) {
+            return (
+                <input
+                    type="text"
+                    placeholder="Tìm theo name, username"
+                    onChange={(e) => onChangeValue(e.target.value)}
+                />
+            );
+        }
+
+        function AddUser({ onAdd }) {
+            const [adding, setAdding] = React.useState(false);
+            const [user, setUser] = React.useState({
+                name: "",
+                username: "",
+                email: "",
+                address: { street: "", suite: "", city: "" },
+                phone: "",
+                website: ""
+            });
+
+            const handleChange = (e) => {
+                const { id, value } = e.target;
+                if (["street", "suite", "city"].includes(id)) {
+                    setUser({ ...user, address: { ...user.address, [id]: value } });
+                } else {
+                    setUser({ ...user, [id]: value });
+                }
+            };
+
+            const handleAdd = () => {
+                if (user.name === "" || user.username === "") {
+                    alert("Vui lòng nhập Name và Username!");
+                    return;
+                }
+                onAdd(user);
+                setUser({
+                    name: "",
+                    username: "",
+                    email: "",
+                    address: { street: "", suite: "", city: "" },
+                    phone: "",
+                    website: ""
+                });
+                setAdding(false);
+            };
+
+            return (
+                <div>
+                    <button className="btn-primary" onClick={() => setAdding(true)}>Thêm</button>
+                    {adding && (
+                        <div className="modal-overlay">
+                            <div className="modal-content">
+                                <h4>Thêm người dùng</h4>
+                                <div className="form-group">
+                                    <label htmlFor="name">Name: </label>
+                                    <input id="name" type="text" value={user.name} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="username">Username: </label>
+                                    <input id="username" type="text" value={user.username} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="email">Email: </label>
+                                    <input id="email" type="text" value={user.email} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="street">Street: </label>
+                                    <input id="street" type="text" value={user.address.street} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="suite">Suite: </label>
+                                    <input id="suite" type="text" value={user.address.suite} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="city">City: </label>
+                                    <input id="city" type="text" value={user.address.city} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="phone">Phone: </label>
+                                    <input id="phone" type="text" value={user.phone} onChange={handleChange} />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="website">Website: </label>
+                                    <input id="website" type="text" value={user.website} onChange={handleChange} />
+                                </div>
+                                <div className="modal-actions">
+                                    <button className="btn-primary" onClick={handleAdd}>Thêm</button>
+                                    <button onClick={() => setAdding(false)}>Hủy</button>
+                                </div>
+                            </div>
+                        </div>
+                    )}
+                </div>
+            );
+        }
+
+        function ResultTable({ keyword, user, onAdded }) {
+            const [users, setUsers] = React.useState([]);
+            const [loading, setLoading] = React.useState(true);
+            const [editing, setEditing] = React.useState(null);
+
+            // Tải dữ liệu 1 lần khi component mount
+            React.useEffect(() => {
+                fetch("https://jsonplaceholder.typicode.com/users")
+                    .then((res) => res.json())
+                    .then((data) => {
+                        setUsers(data);
+                        setLoading(false);
+                    });
+            }, []);
+
+            // Lắng nghe người dùng mới được thêm từ AddUser qua App
+            React.useEffect(() => {
+                if (user) {
+                    setUsers((prev) => [
+                        ...prev,
+                        { ...user, id: prev.length > 0 ? Math.max(...prev.map((u) => u.id)) + 1 : 1 }
+                    ]);
+                    onAdded();
+                }
+            }, [user]);
+
+            // Lọc danh sách theo keyword
+            const filteredUsers = users.filter(
+                (u) =>
+                    u.name.toLowerCase().includes(keyword.toLowerCase()) ||
+                    u.username.toLowerCase().includes(keyword.toLowerCase())
+            );
+
+            // Kích hoạt form Sửa với Deep Copy
+            function editUser(user) {
+                setEditing({ ...user, address: { ...user.address } });
+            }
+
+            // Cập nhật dữ liệu khi chỉnh sửa trên form
+            const handleEditChange = (field, value) => {
+                if (["street", "suite", "city"].includes(field)) {
+                    setEditing({ ...editing, address: { ...editing.address, [field]: value } });
+                } else {
+                    setEditing({ ...editing, [field]: value });
+                }
+            };
+
+            // Lưu dữ liệu sau khi chỉnh sửa
+            function saveUser() {
+                if (editing.name === "" || editing.username === "") {
+                    alert("Vui lòng nhập Name và Username!");
+                    return;
+                }
+                setUsers((prev) => prev.map((u) => (u.id === editing.id ? editing : u)));
+                setEditing(null);
+            }
+
+            // Xóa người dùng khỏi danh sách (không cần xác nhận)
+            function removeUser(id) {
+                // Giữ lại tất cả người dùng có id khác với id cần xóa
+                setUsers((prev) => prev.filter((u) => u.id !== id));
+                if (editing && editing.id === id) {
+                    setEditing(null);
+                }
+            }
+
+            if (loading) {
+                return <p>Đang tải dữ liệu...</p>;
+            }
+
+            return (
+                <div>
+                    {editing && (
+                        <div className="modal-overlay">
+                            <div className="modal-content">
+                                <h4>Chỉnh sửa người dùng</h4>
+                                <div className="form-group">
+                                    <label htmlFor="edit-name">Name: </label>
+                                    <input
+                                        id="edit-name"
+                                        type="text"
+                                        value={editing.name}
+                                        onChange={(e) => handleEditChange("name", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-username">Username: </label>
+                                    <input
+                                        id="edit-username"
+                                        type="text"
+                                        value={editing.username}
+                                        onChange={(e) => handleEditChange("username", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-email">Email: </label>
+                                    <input
+                                        id="edit-email"
+                                        type="text"
+                                        value={editing.email}
+                                        onChange={(e) => handleEditChange("email", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-street">Street: </label>
+                                    <input
+                                        id="edit-street"
+                                        type="text"
+                                        value={editing.address.street}
+                                        onChange={(e) => handleEditChange("street", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-suite">Suite: </label>
+                                    <input
+                                        id="edit-suite"
+                                        type="text"
+                                        value={editing.address.suite}
+                                        onChange={(e) => handleEditChange("suite", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-city">City: </label>
+                                    <input
+                                        id="edit-city"
+                                        type="text"
+                                        value={editing.address.city}
+                                        onChange={(e) => handleEditChange("city", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-phone">Phone: </label>
+                                    <input
+                                        id="edit-phone"
+                                        type="text"
+                                        value={editing.phone}
+                                        onChange={(e) => handleEditChange("phone", e.target.value)}
+                                    />
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="edit-website">Website: </label>
+                                    <input
+                                        id="edit-website"
+                                        type="text"
+                                        value={editing.website || ""}
+                                        onChange={(e) => handleEditChange("website", e.target.value)}
+                                    />
+                                </div>
+                                <div className="modal-actions">
+                                    <button className="btn-primary" onClick={saveUser}>Lưu</button>
+                                    <button onClick={() => setEditing(null)}>Hủy</button>
+                                </div>
+                            </div>
+                        </div>
+                    )}
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Họ tên</th>
+                                <th>Username</th>
+                                <th>Email</th>
+                                <th>Địa chỉ</th>
+                                <th>Số điện thoại</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {filteredUsers.map((u) => (
+                                <tr key={u.id}>
+                                    <td>{u.id}</td>
+                                    <td>{u.name}</td>
+                                    <td>{u.username}</td>
+                                    <td>{u.email}</td>
+                                    <td>
+                                        {u.address.street}, {u.address.suite}, {u.address.city}
+                                    </td>
+                                    <td>{u.phone}</td>
+                                    <td>
+                                        <button onClick={() => editUser(u)}>Sửa</button>
+                                        <button className="btn-delete" onClick={() => removeUser(u.id)}>
+                                            Xóa
+                                        </button>
+                                    </td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+            );
+        }
+
+        function App() {
+            const [kw, setKeyword] = React.useState("");
+            const [newUser, setNewUser] = React.useState(null);
+
+            return (
+                <div className="container">
+                    <h1>Quản lý người dùng</h1>
+                    <div className="toolbar">
+                        <SearchForm onChangeValue={setKeyword} />
+                        <AddUser onAdd={setNewUser} />
+                    </div>
+                    <ResultTable
+                        keyword={kw}
+                        user={newUser}
+                        onAdded={() => setNewUser(null)}
+                    />
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+
+</html>
