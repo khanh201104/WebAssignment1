@@ -109,7 +109,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"grantType\": \"password\",\n  \"email\": \"20225001@sis.hust.edu.vn\",\n  \"password\": \"Admin@2026\"\n}",
+              "raw": "{\n  \"grantType\": \"password\",\n  \"email\": \"20225138@sis.hust.edu.vn\",\n  \"password\": \"Admin@2026\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
