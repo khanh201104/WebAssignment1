@@ -211,26 +211,17 @@
     // Check if chapter already exists (update or append)
     const existingIndex = appState.chapters.findIndex(c => c.id === chapNum);
     if (existingIndex !== -1) {
-      if (confirm(`Chương ${chapNum} đã tồn tại. Bạn có muốn cập nhật nội dung chương này không?`)) {
-        appState.chapters[existingIndex] = newChapter;
-      } else {
+      if (!confirm(`Chương ${chapNum} đã tồn tại. Bạn có muốn cập nhật nội dung chương này không?`)) {
         return;
       }
-    } else {
-      appState.chapters.push(newChapter);
-      appState.chapters.sort((a, b) => a.number - b.number);
     }
 
-    // Save to localStorage
-    try {
-      localStorage.setItem('lolesport_custom_chapters', JSON.stringify(appState.chapters));
-    } catch (err) {
-      console.warn('LocalStorage limit reached for custom chapters:', err);
+    // Register & persist custom chapter (without duplicating official chapters in localStorage)
+    if (typeof window.LolEsportApp.registerCustomChapter === 'function') {
+      window.LolEsportApp.registerCustomChapter(newChapter);
     }
 
     // Update UI
-    window.LolEsportApp.populateChapterSelect();
-    window.LolEsportApp.renderDrawerList();
     window.LolEsportApp.renderChapter(newChapter.id);
 
     closePublishModal();
@@ -261,18 +252,19 @@
     }, 3000);
   }
 
-  function exportChaptersData() {
-    const appState = window.LolEsportApp ? window.LolEsportApp.getState() : null;
-    if (!appState || !appState.chapters) return;
+  async function exportChaptersData() {
+    if (!window.LolEsportApp) return;
 
-    const exportObj = {
-      novel: appState.novel || {
-        title: "Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn",
-        total_chapters: appState.chapters.length
-      },
-      chapters: appState.chapters,
-      exported_at: new Date().toISOString()
-    };
+    const exportObj = typeof window.LolEsportApp.exportAllChapters === 'function'
+      ? await window.LolEsportApp.exportAllChapters()
+      : {
+          novel: window.LolEsportApp.getState().novel || {
+            title: "Đường Giữa Tuyệt Đối: Biên Niên Sử Kugn",
+            total_chapters: window.LolEsportApp.getState().chapters.length
+          },
+          chapters: window.LolEsportApp.getState().chapters,
+          exported_at: new Date().toISOString()
+        };
 
     const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(exportObj, null, 2));
     const downloadAnchor = document.createElement('a');

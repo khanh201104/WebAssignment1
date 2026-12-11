@@ -99,6 +99,13 @@
     }
   }
 
+  function chapterHref(novelHref, chapterNum) {
+    if (window.location.protocol === 'file:') {
+      return `${novelHref}chap${chapterNum}/index.html`;
+    }
+    return `${novelHref}chap${chapterNum}`;
+  }
+
   function showContinueCard() {
     const card = document.getElementById('continue-card');
     if (!card) return;
@@ -126,6 +133,7 @@
       }
       const primary = document.getElementById(novel.btnContinueId);
       if (primary) {
+        primary.setAttribute('href', chapterHref(novel.href, lastChapter));
         primary.setAttribute('title', `Tiếp tục chương ${lastChapter} (${percent}%)`);
       }
 
@@ -148,7 +156,7 @@
 
     const link = document.getElementById('continue-link');
     if (link) {
-      link.setAttribute('href', active.novel.href);
+      link.setAttribute('href', chapterHref(active.novel.href, active.lastChapter));
     }
 
     const progressBar = document.getElementById('continue-progress');

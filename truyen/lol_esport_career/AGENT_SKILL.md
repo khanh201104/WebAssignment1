@@ -26,9 +26,14 @@ truyen/lol_esport_career/
 │   ├── Style_Profile.md             # Hồ sơ văn phong & từ cấm
 │   └── Review_Checklist.md          # Checklist tự thẩm định 6 chiều
 ├── chapters/                        # Bản thảo markdown từng chương (chuong_01.md -> ...)
-├── data/chapters.json               # Dữ liệu JSON Web Reader
-├── js/chapters-data.js              # Biến toàn cục window.LOL_ESP_DATA
-├── js/app.js & js/publish.js        # Logic Web Reader (namespace localStorage: lolesport_*)
+├── chap1/ ... chapXX/               # Trang đọc tĩnh theo URL /chapXX (sinh bởi truyen/scripts/build_novels.mjs)
+├── data/
+│   ├── index.json                   # Metadata truyện & danh sách chương
+│   └── chapters/chapXX.json         # Dữ liệu JSON từng chương
+├── js/
+│   ├── novel-index.js               # Fallback metadata (window.__NOVEL_INDEX__)
+│   ├── chapters/chapXX.js           # Fallback từng chương (window.__NOVEL_CHAPTERS__)
+│   └── app.js & publish.js          # Logic Web Reader (namespace localStorage: lolesport_*)
 ├── css/style.css                    # Stylesheet Web Reader
 ├── assets/images/                   # Ảnh minh họa / bìa truyện
 ├── index.html                       # Ứng dụng Web Reader
@@ -53,5 +58,5 @@ Chạy `NovelProject/Review_Checklist.md` đủ 6 chiều:
 3. Kiểm tra tính nhất quán nhân vật & nguyên tắc Hệ thống không đánh hộ.
 4. Bảo đảm dung lượng **3.500 – 4.500 từ tiếng Việt**.
 5. Cập nhật `NovelProject/Characters/*.md`, `Timeline.md`, `Foreshadows.md`.
-6. Đồng bộ `chapters/chuong_XX.md` $\to$ `data/chapters.json` $\to$ `js/chapters-data.js` (biến `window.LOL_ESP_DATA`) và kiểm tra cú pháp JSON/JS.
+6. Đồng bộ `chapters/chuong_XX.md` $\to$ `data/chapters/chapXX.json` $\to$ chạy `node truyen/scripts/build_novels.mjs` để cập nhật `data/index.json`, `js/novel-index.js`, `js/chapters/chapXX.js` và `chapXX/index.html`, cập nhật số chương trên `truyen/index.html` và kiểm tra cú pháp JSON/JS.
 7. **Tự động Commit & Push GitHub:** Ngay sau khi hoàn tất viết/sửa chương và kiểm tra đồng bộ Web Reader đạt chuẩn, tự động `git add` (giới hạn trong `truyen/lol_esport_career/` và các tệp cập nhật liên quan ở `truyen/`), `git commit` và `git push origin main` luôn không cần hỏi lại người dùng.

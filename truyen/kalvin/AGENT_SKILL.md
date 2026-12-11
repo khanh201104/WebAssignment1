@@ -36,8 +36,9 @@ truyen/kalvin/
 │   ├── Style_Profile.md                # Hồ sơ phong cách Seinen Light Novel Nhật Bản
 │   └── Review_Checklist.md             # Quy trình tự thẩm định chất lượng 6 chiều sau mỗi chương
 ├── chapters/                           # Tệp markdown văn bản từng chương (chuong_01.md -> ...)
-├── data/                               # Cơ sở dữ liệu Web Reader (chapters.json)
-├── js/                                 # Kịch bản Web Reader (chapters-data.js, app.js...)
+├── chap1/ ... chapXX/                  # Trang đọc tĩnh theo URL /chapXX (sinh bởi truyen/scripts/build_novels.mjs)
+├── data/                               # Cơ sở dữ liệu Web Reader (index.json & chapters/chapXX.json)
+├── js/                                 # Kịch bản Web Reader (novel-index.js, chapters/chapXX.js, app.js...)
 ├── css/                                # Định dạng giao diện Web Reader
 ├── index.html                          # Giao diện ứng dụng đọc truyện Web Reader
 ├── KALVIN_README.md                    # Tài liệu định hướng sáng tác & Master Outline
@@ -65,7 +66,7 @@ Sau khi hoàn thành bản thảo chương, Agent **bắt buộc phải chạy Q
 - [x] **Chiều 6 - Cập nhật dữ liệu:**
   1. Cập nhật vùng 🔄 Thuộc tính biến động của các thẻ nhân vật xuất hiện.
   2. Bổ sung dòng tóm tắt vào `NovelProject/Timeline.md`.
-  3. Cập nhật `truyen/kalvin/data/chapters.json` và `truyen/kalvin/js/chapters-data.js`.
+  3. Tạo tệp `truyen/kalvin/data/chapters/chapXX.json` và chạy `node truyen/scripts/build_novels.mjs` để sinh `data/index.json`, `js/novel-index.js`, `js/chapters/chapXX.js` và `chapXX/index.html`.
   4. Thực hiện Git commit và push lên GitHub.
 
 ---
@@ -85,8 +86,8 @@ Khi người dùng yêu cầu: *"Viết tiếp chương sau"* hoặc *"Viết ch
    * **Độ dài:** Linh động trong ngưỡng **3.500 đến 4.500 từ tiếng Việt**.
 3. **Bước 3 - Lưu trữ & Đồng bộ ứng dụng Web:**
    * Tạo tệp `truyen/kalvin/chapters/chuong_XX.md`.
-   * Cập nhật `truyen/kalvin/data/chapters.json` (tăng `total_chapters`, đẩy object chương mới với đầy đủ trường `elements`).
-   * Cập nhật `truyen/kalvin/js/chapters-data.js` (đồng bộ biến toàn cục `window.KALVIN_DATA`).
+   * Tạo tệp `truyen/kalvin/data/chapters/chapXX.json` với đầy đủ trường `elements`.
+   * Chạy `node truyen/scripts/build_novels.mjs` để tự động đồng bộ `data/index.json`, `js/novel-index.js`, `js/chapters/chapXX.js` và trang tĩnh `chapXX/index.html`.
 4. **Bước 4 - Cập nhật hệ thống dữ liệu NovelProject:**
    * Cập nhật `NovelProject/Timeline.md` (thêm dòng lịch sử chương).
    * Cập nhật vùng biến động trong `NovelProject/Characters/*.md`.

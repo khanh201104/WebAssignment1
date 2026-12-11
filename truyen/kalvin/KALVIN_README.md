@@ -160,4 +160,4 @@ Khi viết chương tiếp theo (ví dụ Chương 29):
    - Duy trì độ dài **3.000 đến 4.000 từ tiếng Việt**.
    - Viết sâu giác quan, cấm triệt để từ ngữ tiên hiệp/kiếm hiệp.
 3. **Thẩm định sau (Post-write Gate):** Chạy checklist 6 chiều tại `NovelProject/Review_Checklist.md`.
-4. **Đồng bộ Web Reader & Git:** Cập nhật `chapters/chuong_XX.md`, `data/chapters.json`, `js/chapters-data.js` và thực hiện git commit/push lên GitHub.
+4. **Đồng bộ Web Reader & Git:** Cập nhật `chapters/chuong_XX.md`, tạo `data/chapters/chapXX.json`, chạy `node truyen/scripts/build_novels.mjs` và thực hiện git commit/push lên GitHub.

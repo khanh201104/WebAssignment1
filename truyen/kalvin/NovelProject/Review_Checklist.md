@@ -74,7 +74,7 @@ Sau khi viết xong một chương mới, AI **tuyệt đối không được b�
   - Thêm dòng tóm tắt sự kiện của chương vào Bảng Nhật Ký Dòng Thời Gian.
 - [ ] **Đồng bộ Dữ liệu Web Reader & Git:**
   - Cập nhật file markdown chương vào `truyen/kalvin/chapters/chuong_XX.md`.
-  - Cập nhật `truyen/kalvin/chapters.json`.
-  - Cập nhật `truyen/kalvin/js/chapters-data.js`.
+  - Tạo tệp `truyen/kalvin/data/chapters/chapXX.json`.
+  - Chạy `node truyen/scripts/build_novels.mjs` để đồng bộ `data/index.json`, `js/novel-index.js`, `js/chapters/chapXX.js` và `chapXX/index.html`.
   - Kiểm tra giao diện web reader (`truyen/kalvin/index.html`) bảo đảm 100% nguyên vẹn.
   - Thực hiện Git commit và push lên nhánh `main`.

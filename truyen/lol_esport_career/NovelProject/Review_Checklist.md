@@ -35,5 +35,5 @@
 ### 6. Chiều Cập nhật Dữ liệu & Đồng bộ Web Reader
 - [ ] Cập nhật vùng 🔄 Thuộc tính biến động trong `Characters/*.md`.
 - [ ] Thêm nhật ký chương vào `NovelProject/Timeline.md`.
-- [ ] Lưu `chapters/chuong_XX.md`, đồng bộ `data/chapters.json` + `js/chapters-data.js` (`window.LOL_ESP_DATA`) sạch Markdown thô, cập nhật số chương trên `truyen/index.html` và kiểm tra cú pháp JSON/JS.
+- [ ] Lưu `chapters/chuong_XX.md`, tạo `data/chapters/chapXX.json`, chạy `node truyen/scripts/build_novels.mjs` (đồng bộ `data/index.json`, `js/novel-index.js`, `js/chapters/chapXX.js`, `chapXX/index.html`) sạch Markdown thô, cập nhật số chương trên `truyen/index.html` và kiểm tra cú pháp JSON/JS.
 - [ ] **GitHub Auto-Push:** Sau khi kiểm tra đạt mọi tiêu chí, chủ động `git commit` và `git push origin main` cho các tệp thuộc bộ truyện mà không cần hỏi xác nhận lại.

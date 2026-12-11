@@ -211,26 +211,17 @@
     // Check if chapter already exists (update or append)
     const existingIndex = appState.chapters.findIndex(c => c.id === chapNum);
     if (existingIndex !== -1) {
-      if (confirm(`Chương ${chapNum} đã tồn tại. Bạn có muốn cập nhật nội dung chương này không?`)) {
-        appState.chapters[existingIndex] = newChapter;
-      } else {
+      if (!confirm(`Chương ${chapNum} đã tồn tại. Bạn có muốn cập nhật nội dung chương này không?`)) {
         return;
       }
-    } else {
-      appState.chapters.push(newChapter);
-      appState.chapters.sort((a, b) => a.number - b.number);
     }
 
-    // Save to localStorage
-    try {
-      localStorage.setItem('kalvin_custom_chapters', JSON.stringify(appState.chapters));
-    } catch (err) {
-      console.warn('LocalStorage limit reached for custom chapters:', err);
+    // Register & persist custom chapter (without duplicating official chapters in localStorage)
+    if (typeof window.KalvinApp.registerCustomChapter === 'function') {
+      window.KalvinApp.registerCustomChapter(newChapter);
     }
 
     // Update UI
-    window.KalvinApp.populateChapterSelect();
-    window.KalvinApp.renderDrawerList();
     window.KalvinApp.renderChapter(newChapter.id);
 
     closePublishModal();
@@ -261,18 +252,19 @@
     }, 3000);
   }
 
-  function exportChaptersData() {
-    const appState = window.KalvinApp ? window.KalvinApp.getState() : null;
-    if (!appState || !appState.chapters) return;
+  async function exportChaptersData() {
+    if (!window.KalvinApp) return;
 
-    const exportObj = {
-      novel: appState.novel || {
-        title: "Biên Niên Sử Tro Tàn: Kalvin Palace",
-        total_chapters: appState.chapters.length
-      },
-      chapters: appState.chapters,
-      exported_at: new Date().toISOString()
-    };
+    const exportObj = typeof window.KalvinApp.exportAllChapters === 'function'
+      ? await window.KalvinApp.exportAllChapters()
+      : {
+          novel: window.KalvinApp.getState().novel || {
+            title: "Biên Niên Sử Tro Tàn: Kalvin Palace",
+            total_chapters: window.KalvinApp.getState().chapters.length
+          },
+          chapters: window.KalvinApp.getState().chapters,
+          exported_at: new Date().toISOString()
+        };
 
     const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(exportObj, null, 2));
     const downloadAnchor = document.createElement('a');
