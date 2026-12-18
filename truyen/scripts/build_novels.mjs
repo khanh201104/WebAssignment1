@@ -138,6 +138,7 @@ function renderChapterHtml(rootHtml, novelMeta, ch) {
     `<title>${escapeHtml(pageTitle)}</title>\n  <meta name="description" content="${escapeHtml(description)}">\n  <meta property="og:type" content="article">\n  <meta property="og:title" content="${escapeHtml(pageTitle)}">\n  <meta property="og:description" content="${escapeHtml(description)}">`
   );
 
+  html = html.replaceAll('href="../assets/', 'href="../../assets/');
   // Prefix relative stylesheet and script paths with ../
   html = html.replace(/href="css\//g, 'href="../css/');
   html = html.replace(/src="js\//g, 'src="../js/');

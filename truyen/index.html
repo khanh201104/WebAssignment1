@@ -7,13 +7,16 @@
   <meta name="description" content="Tủ Truyện Chữ — nơi lưu giữ những bộ truyện chữ giả tưởng do Phạm Quốc Khánh sáng tác, cập nhật từng chương.">
   <title>Tủ Truyện Chữ · Truyện chữ của Phạm Quốc Khánh</title>
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="apple-mobile-web-app-title" content="Tủ Truyện">
+  <link rel="manifest" href="assets/site.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
+  <link rel="icon" type="image/png" href="assets/icon-192.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=20261112_02">
+  <link rel="stylesheet" href="css/style.css?v=20261218">
 </head>
 <body class="theme-sepia">
 
@@ -22,12 +25,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Tủ Truyện Chữ — về trang chủ">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-            <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10a2 2 0 0 1 2 2v13a1.5 1.5 0 0 0-1.5-1.5H6A2 2 0 0 0 4 19.5Z"></path>
-            <path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H14a2 2 0 0 0-2 2v13a1.5 1.5 0 0 1 1.5-1.5H18a2 2 0 0 1 2 1.5Z"></path>
-          </svg>
-        </span>
+        <img class="brand-icon" src="assets/icon-192.png" width="44" height="44" alt="">
         <span class="brand-text">
           <span class="brand-name">Tủ Truyện Chữ</span>
           <span class="brand-sub">Sáng tác của Phạm Quốc Khánh</span>
@@ -70,51 +68,17 @@
 
   <main id="main">
 
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">Một tủ sách nhỏ cho những thế giới lớn</h1>
-        <p class="hero-lead">
-          Nơi mình lưu lại những bộ truyện chữ đang viết — từ thế giới giả tưởng
-          của <cite>Biên Niên Sử Tro Tàn</cite> đến hành trình tuyển thủ chuyên nghiệp
-          trong <cite>Đường Giữa Tuyệt Đối</cite>.
-        </p>
-
+    <section class="spotlight" aria-labelledby="hero-title">
+      <img src="assets/winter.webp" fetchpriority="high" alt="">
+      <div>
+        <p class="eyebrow">✦ &nbsp; Truyện nổi bật</p>
+        <h1 id="hero-title">Biên Niên Sử<br>Tro Tàn</h1>
+        <p>Giả tưởng &nbsp; · &nbsp; Sử thi &nbsp; · &nbsp; 34 chương</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="kalvin/">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-              <path d="M5 4.5v15l13-7.5Z"></path>
-            </svg>
-            Đọc ngay
-          </a>
-          <a class="btn btn-ghost" href="#shelf">Xem tủ truyện</a>
+          <a class="btn" href="kalvin/">Đọc ngay <span aria-hidden="true">→</span></a>
+          <a class="btn" href="kalvin/#chapter-list">Mục lục</a>
         </div>
-
-        <dl class="hero-stats">
-          <div class="stat">
-            <dt>Tác phẩm</dt>
-            <dd>2</dd>
-          </div>
-          <div class="stat">
-            <dt>Chương đã viết</dt>
-            <dd>36</dd>
-          </div>
-          <div class="stat">
-            <dt>Cập nhật gần nhất</dt>
-            <dd class="stat-wide">Đường Giữa Tuyệt Đối · Ch.2</dd>
-          </div>
-        </dl>
       </div>
-
-      <figure class="hero-art">
-        <img src="kalvin/assets/images/chuong_03.png"
-             width="1376" height="768"
-             alt="Minh hoạ chương 3: hai đứa trẻ ngồi trong căn nhà đá đổ nát, giữa những bông tuyết, một làn sáng ma thuật nằm trong lòng bàn tay."
-             fetchpriority="high" decoding="async">
-        <figcaption class="hero-caption">
-          <span class="caption-label">Minh hoạ chương 3</span>
-          <cite>Tro tàn và ánh sáng</cite>
-        </figcaption>
-      </figure>
     </section>
 
     <section class="continue-card" id="continue-card" hidden aria-labelledby="continue-title">
@@ -174,7 +138,7 @@
                  data-author="Quốc Khánh"
                  data-tags="Giả tưởng, Sử thi, Ma pháp, Huyền bí">
           <div class="card-media">
-            <img src="kalvin/assets/images/chuong_22.png"
+            <img src="assets/kalvin.webp"
                  width="1376" height="768" loading="lazy" decoding="async" alt="">
             <span class="badge">Đang ra</span>
           </div>
@@ -215,7 +179,7 @@
                  data-author="Quốc Khánh"
                  data-tags="Esports, Hệ thống, Đời thường">
           <div class="card-media">
-            <img src="lol_esport_career/assets/images/cover_01.svg"
+            <img src="assets/kugn.webp"
                  width="1376" height="768" loading="lazy" decoding="async" alt="">
             <span class="badge">Đang ra</span>
           </div>

@@ -247,17 +247,7 @@ p {
   border-radius: var(--radius-sm);
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px 4px 4px 10px;
-  background: var(--accent);
-  color: var(--accent-on);
-  box-shadow: inset 3px 0 0 rgba(0, 0, 0, 0.18);
-  flex-shrink: 0;
-}
+
 
 .brand-text {
   display: flex;
@@ -353,32 +343,56 @@ main {
    5. Hero
    -------------------------------------------------------------------------- */
 
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-  gap: clamp(28px, 4vw, 56px);
-  align-items: center;
-}
 
-.hero-copy h1 {
-  font-size: var(--step-4);
-  font-weight: 600;
-  max-width: 18ch;
-  margin-bottom: var(--space-4);
+.brand-icon { border-radius: 12px; }
+body:not(.theme-dark) {
+  --accent: #12565a;
+  --accent-strong: #093a40;
+  --accent-wash: #dceae4;
 }
-
-.hero-lead {
-  max-width: 46ch;
-  font-size: var(--step-1);
-  line-height: 1.62;
-  color: var(--ink-soft);
+body.theme-dark {
+  --accent: #87d8cd;
+  --accent-strong: #b5efe9;
+  --accent-wash: #183235;
 }
-
-.hero-lead cite {
-  font-style: italic;
-  color: var(--ink);
+main { padding-top: 24px; }
+.spotlight {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #092b34;
+  border-radius: 22px;
+  color: #fff9eb;
+  padding: clamp(32px, 4vw, 52px) 5%;
+  box-shadow: var(--shadow-md);
 }
-
+.spotlight img {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -1;
+  width: 72%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  mask-image: linear-gradient(90deg, transparent, #000 46%);
+}
+.spotlight h1 {
+  color: inherit;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.18;
+  margin: 14px 0 18px;
+}
+.spotlight p { font-size: 14px; }
+.spotlight .eyebrow {
+  color: #ffd37c;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: 12px;
+  font-weight: 700;
+}
+.spotlight .btn { color: white; border-color: #ffffff78; }
+.spotlight .btn:first-child { background: #ffce76; color: #102d32; border: none; }
+.spotlight .btn:hover { box-shadow: 0 0 0 2px white; }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -431,78 +445,6 @@ main {
 .btn-ghost:hover {
   background: var(--paper-raised);
   border-color: var(--ink-muted);
-}
-
-.hero-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-5);
-  margin-top: var(--space-6);
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--rule);
-}
-
-.stat dt {
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--ink-muted);
-  letter-spacing: 0.01em;
-}
-
-.stat dd {
-  font-family: var(--font-read);
-  font-size: 1.375rem;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.35;
-  color: var(--ink);
-}
-
-.stat dd.stat-wide {
-  font-size: 1.0625rem;
-  padding-top: 3px;
-}
-
-/* Ảnh bìa như một bản in được đóng khung */
-.hero-art {
-  position: relative;
-  padding: 10px;
-  background: var(--paper-raised);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-}
-
-.hero-art img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: var(--radius-md);
-  background: var(--paper-sunken);
-}
-
-.hero-caption {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px;
-  padding: 12px 4px 2px;
-  font-size: 0.75rem;
-  color: var(--ink-muted);
-}
-
-.caption-label {
-  font-weight: 500;
-}
-
-.caption-label::after {
-  content: '·';
-  margin-left: 8px;
-}
-
-.hero-caption cite {
-  font-style: italic;
-  color: var(--ink-soft);
 }
 
 /* --------------------------------------------------------------------------
@@ -564,7 +506,7 @@ main {
    -------------------------------------------------------------------------- */
 
 .shelf {
-  margin-top: var(--space-8);
+  margin-top: 32px;
 }
 
 .shelf-head {
@@ -694,14 +636,15 @@ main {
    -------------------------------------------------------------------------- */
 
 .cards {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 395px), 1fr));
+  gap: 24px;
 }
 
 .card {
   display: grid;
-  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
   background: var(--paper-raised);
   border: 1px solid var(--rule);
   border-radius: var(--radius-lg);
@@ -720,6 +663,7 @@ main {
 }
 
 .card-media {
+  aspect-ratio: 2 / 1;
   position: relative;
   overflow: hidden;
   background: var(--paper-sunken);
@@ -969,40 +913,13 @@ main {
   }
 }
 
-.hero-copy > *,
-.hero-art,
-.shelf-head {
-  animation: rise var(--dur-slow) var(--ease-out) both;
-}
-
-.hero-copy > :nth-child(2) { animation-delay: 60ms; }
-.hero-copy > :nth-child(3) { animation-delay: 120ms; }
-.hero-copy > :nth-child(4) { animation-delay: 180ms; }
-.hero-art { animation-delay: 90ms; }
-.shelf-head { animation-delay: 140ms; }
+.spotlight { animation: rise var(--dur-slow) var(--ease-out); }
 
 /* --------------------------------------------------------------------------
    12. Responsive
    -------------------------------------------------------------------------- */
 
 @media (max-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
-  }
-
-  .hero-copy h1 {
-    max-width: 24ch;
-  }
-
-  .hero-art {
-    order: -1;
-  }
-
-  .hero-stats {
-    gap: var(--space-4) var(--space-5);
-  }
-
   .toolbar {
     align-items: stretch;
   }
@@ -1018,7 +935,7 @@ main {
   }
 
   .card-media img {
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 2 / 1;
     height: auto;
   }
 
@@ -1070,10 +987,30 @@ main {
   }
 }
 
-@media (max-width: 380px) {
-  .brand-text {
-    display: none;
+@media (max-width: 700px) {
+  main { padding-top: 14px; }
+  .spotlight { padding: clamp(154px, 47vw, 270px) 20px 22px; }
+  .spotlight img {
+    width: 100%;
+    height: 68%;
+    object-position: center top;
+    mask-image: linear-gradient(black 36%, transparent 96%);
   }
+  .spotlight h1 { font-size: 32px; margin: 8px 0 12px; }
+  .spotlight p { font-size: 13px; }
+  .hero-actions { margin-top: 18px; }
+  .hero-actions .btn { padding-inline: 12px; }
+  .brand-icon { width: 34px; height: 34px; }
+  .brand-name { font-size: 16px; }
+  .header-actions, .header-inner, .brand { gap: 6px; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; }
+  .chip { flex: none; min-height: 40px; }
+  .search-input { font-size: 16px; }
+  .toolbar { margin-block: 14px; }
+}
+@media (max-width: 370px) {
+  .home-link { display: none; }
+  .brand-name { font-size: 14px; }
 }
 
 /* Vùng an toàn cho thiết bị có tai thỏ */

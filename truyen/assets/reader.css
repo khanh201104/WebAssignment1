@@ -1,0 +1,40 @@
+/* Shared chapter layout for both novels */
+html body.theme-sepia, html body.theme-light {
+  --accent-color: #12565a;
+  --accent-hover: #093a40;
+}
+html body.theme-dark {
+  --accent-color: #87d8cd;
+  --accent-hover: #b5efe9;
+}
+#chapter-header {
+  padding: 18px 0 24px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 28px;
+}
+#main-novel-title {
+  color: var(--accent-color);
+  font: 600 14px/1.5 Inter, sans-serif;
+  margin-bottom: 12px;
+}
+#main-chapter-title {
+  font-size: clamp(20px, 3vw, 28px);
+  line-height: 1.45;
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+#chapter-header .chapter-meta-bar {
+  flex-wrap: wrap;
+  font: 13px/1.6 Inter, sans-serif;
+}
+#chapter-arc-name { flex-basis: 100%; }
+#chapter-header .meta-separator:nth-last-child(2) { display: none; }
+#chapter-content p { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  #chapter-header { padding: 10px 0 18px; margin-bottom: 20px; }
+  #chapter-header .meta-separator { display: none; }
+  #chapter-header .chapter-meta-bar { column-gap: 12px; }
+}
+
+#chapter-content .scene-break + .scene-break { display: none; }
+#chapter-content p.scene-break { margin: 1em 0; }
