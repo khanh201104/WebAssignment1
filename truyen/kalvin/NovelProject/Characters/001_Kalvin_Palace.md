@@ -44,14 +44,14 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 28)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 40)
 
-- **Tuổi**: 17 tuổi (Năm 942 lịch Roland).
-- **Học niên / Giai đoạn**: Cuối năm 2 Học viện Hoàng gia Leicester (Hệ nghiên cứu Ma pháp Cấu trúc).
-- **Nghề nghiệp / Thân phận**: Nam tước Độc Lập Manchester / Thủ lĩnh Bộ Tứ Tro Tàn & Liên minh Viền Xám / Cựu học viên Thủ khoa Học viện Leicester.
+- **Tuổi**: 17 tuổi (Tháng 1 năm 943 lịch Roland).
+- **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Trụ cột kiến thiết Lãnh địa Manchester.
+- **Nghề nghiệp / Thân phận**: Nam tước Độc Lập Manchester / Lãnh chúa chính thức được gần 400 cư dân Ashen Hold thừa nhận.
 - **Tổ chức / Thế lực trực thuộc**: Lãnh địa Manchester (Ashen Hold) / Đồng minh chiến lược của Quân đoàn Cấm Vệ (Phe Công chúa Celine).
-- **Địa vị xã hội / Danh hiệu**: "Nam tước Độc Lập", "Thủ khoa toàn khóa Học viện Leicester", Lãnh chúa Ashen Hold.
-- **Tài sản đứng tên**: Lãnh địa Nam tước Độc lập Manchester (Ashen Hold); Ấn Tín Nam Tước bằng thép đen - đồng thau; Mật Lệnh Thông Hành Đặc Quyền miễn thuế của Công chúa Celine; đoàn lữ hành 15 xe ngựa bọc sắt, 60 ngựa thồ Bắc cảnh, 200 bao lúa mạch đen, 50 thùng muối mỏ, 5 tấn than cốc, 3 tấn phôi sắt, 200 đồng vàng tiền lẻ; toàn bộ máy móc lò cao tần Tầng Hầm Số Bảy; khăn tay hoa cúc kỷ vật của mẹ Elena.
+- **Địa vị xã hội / Danh hiệu**: "Nam tước Độc Lập", "Lãnh chúa Ashen Hold", "Thủ khoa toàn khóa Học viện Leicester".
+- **Tài sản đứng tên**: Pháo đài Ashen Hold cùng 32 ngôi nhà đá đã thông sưởi ngầm địa nhiệt; vỉa Quặng Đen nguyên sinh và dòng sông địa nhiệt ngầm dưới Hầm Mỏ Cổ Phía Bắc; Xưởng Rèn Đông (Lò Cao Tần lõi Quặng Đen); Trạm Xá Tro Tàn; Ấn Tín Nam Tước; Mật Lệnh Thông Hành ngọc lam; kho lương thực sung công từ Harken cùng chiến lợi phẩm 34 ngựa chiến từ Hẻm Răng Sói; 2 ống pháo hiệu đỏ từ Trạm Số 4; khăn tay hoa cúc kỷ vật của mẹ Elena.
 - **Năng lực / Kỹ năng**:
   - *Vi mô Ma Lực (Micro-Mana Control)*: Cấp độ vi mô tuyệt đối, điều khiển các phân tử năng lượng không cần niệm chú (Silent Casting).
   - *Thuật thức Cấu trúc & Giả kim*: Thành thạo thiết kế mạch rune 3 chiều, cân bằng ứng suất ma lực nội tại (Internal Mana Stress), hợp kim Sắt Đen - Đồng Thau.
@@ -87,3 +87,5 @@
 | Ch.32 | Xuất trình mảnh đỉnh đồng bóc trần tội chứng bẫy dụ thú của nhà Vane; chứng kiến Ban Giám Khảo xác nhận Thủ khoa tuyệt đối; nhận lời cảnh báo của Celine và tuyên bố Ashen Hold là thành trì bất khả xâm phạm | Giành thắng lợi tuyệt đối kỳ khảo hạch; chính thức bước vào tư thế sẵn sàng tiếp quản lãnh địa Manchester |
 | Ch.33 | Trình diện mảnh vỡ gia huy Vane và sổ điều chuyển vật tư tại phiên điều trần Đại Sảnh Đường, phế truất Varner; chính thức nhận sắc phong Nam tước Độc Lập Manchester cùng quyền di dân 30 nhân sự; họp bàn tại Tầng Hầm Số Bảy chuẩn bị tiến về phương Bắc | Nhận tước vị Nam tước Độc Lập, bước vào quỹ đạo xây dựng thế lực tự chủ (Kingdom Building) |
 | Ch.34 | Ký khế ước đoạn tuyệt quyền thừa kế (kèm điều khoản miễn trừ nợ nần của nhà Palace) và đuổi cổ quản gia Gilder; quy đổi 5.400 vàng chiến lợi phẩm thành 15 xe vật tư chiến lược; hội đàm trên đỉnh Tháp Chuông Đen với Celine nhận Ấn Tín Nam Tước & Mật lệnh miễn thuế; tạm biệt Phố Xám và chỉ huy đoàn xe xuất phát đi Manchester | Cắt đứt hoàn toàn với nhà Palace; nắm giữ Ấn Tín thép đen và hậu cần lớn, chính thức lên đường mở màn kỷ nguyên Manchester |
+| Ch.35-37 | Phá bẫy phục kích 38 lính đánh thuê ở Hẻm Răng Sói, thu 34 ngựa chiến & thư mật; tiếp quản Ashen Hold, nấu cháo nóng miễn phí cho dân; bắt giữ và xét xử công khai gã cai quản biển thủ Harken | Củng cố uy tín tuyệt đối trước 30 cựu học viên và chiếm được niềm tin ban đầu của ~386 dân vùng đất chết |
+| Ch.38-40 | Diệt tổ Bọ Cạp Tro Đá, khám phá sông địa nhiệt và vỉa Quặng Đen nguyên sinh; khắc van 37 chu kỳ khai thông hệ thống sưởi ngầm 32 nhà đá; nhận lời thề quy phục của lão Garret và toàn dân; nhận báo cáo trinh sát Vane và đường buôn lậu sắt sang Noxus | Chính thức làm chủ Ashen Hold, chuyển sang giai đoạn phát triển công nghiệp quân sự & phòng ngự Đèo Tuyết Rơi |

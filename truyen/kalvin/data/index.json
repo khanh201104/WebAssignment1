@@ -7,7 +7,7 @@
     ],
     "author": "Antigravity & User",
     "genre": "High Fantasy, Seinen Light Novel, Quản trị lãnh địa, Học viện quý tộc",
-    "total_chapters": 34,
+    "total_chapters": 40,
     "description": "Câu chuyện về Kalvin Palace, đứa con hoang bị khinh rẻ của gia tộc Tử tước Palace. Bằng trí tuệ sắc bén, khả năng kiểm soát ma lực vi mô phi thường và tình bạn sinh tử cùng Roy và Rumy, cậu từng bước vượt qua nghịch cảnh để tự tay đúc nên vương miện của riêng mình."
   },
   "chapters": [
@@ -350,6 +350,66 @@
       "arc": "Arc 2: Học Viện Hoàng Gia Leicester",
       "word_count": 4398,
       "has_illustrations": false
+    },
+    {
+      "id": 35,
+      "number": 35,
+      "slug": "chap35",
+      "title": "CON ĐƯỜNG TUYẾT PHƯƠNG BẮC VÀ BẪY ĐÈO RĂNG SÓI",
+      "full_title": "Chương 35: CON ĐƯỜNG TUYẾT PHƯƠNG BẮC VÀ BẪY ĐÈO RĂNG SÓI",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3844,
+      "has_illustrations": true
+    },
+    {
+      "id": 36,
+      "number": 36,
+      "slug": "chap36",
+      "title": "PHÁO ĐÀI TRO TÀN GIỮA TRỜI XÁM CHÌ",
+      "full_title": "Chương 36: PHÁO ĐÀI TRO TÀN GIỮA TRỜI XÁM CHÌ",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 4218,
+      "has_illustrations": true
+    },
+    {
+      "id": 37,
+      "number": 37,
+      "slug": "chap37",
+      "title": "PHIÊN TÒA TRÊN NỀN TUYẾT VÀ BÁT CHÁO ĐÊM CUỐI NĂM",
+      "full_title": "Chương 37: PHIÊN TÒA TRÊN NỀN TUYẾT VÀ BÁT CHÁO ĐÊM CUỐI NĂM",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 4035,
+      "has_illustrations": true
+    },
+    {
+      "id": 38,
+      "number": 38,
+      "slug": "chap38",
+      "title": "MẠCH ĐỊA NHIỆT VÀ VỈA QUẶNG ĐEN DƯỚI LÒNG ĐẤT",
+      "full_title": "Chương 38: MẠCH ĐỊA NHIỆT VÀ VỈA QUẶNG ĐEN DƯỚI LÒNG ĐẤT",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3990,
+      "has_illustrations": true
+    },
+    {
+      "id": 39,
+      "number": 39,
+      "slug": "chap39",
+      "title": "NGỌN LỬA LÒ CAO TẦN VÀ TRẠM XÁ LỬA ẤM",
+      "full_title": "Chương 39: NGỌN LỬA LÒ CAO TẦN VÀ TRẠM XÁ LỬA ẤM",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 4152,
+      "has_illustrations": true
+    },
+    {
+      "id": 40,
+      "number": 40,
+      "slug": "chap40",
+      "title": "NĂM MƯƠI THANH KIẾM DƯỚI TRO TÀN VÀ BÓNG MÂY BIÊN GIỚI",
+      "full_title": "Chương 40: NĂM MƯƠI THANH KIẾM DƯỚI TRO TÀN VÀ BÓNG MÂY BIÊN GIỚI",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3959,
+      "has_illustrations": true
     }
   ]
 }

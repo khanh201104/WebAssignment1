@@ -1,7 +1,7 @@
 # DANH MỤC NHÂN VẬT & SƠ ĐỒ QUAN HỆ (CHARACTERS MASTER INDEX)
 
 > **Dự án:** Biên Niên Sử Tro Tàn: Kalvin Palace  
-> **Cập nhật lần cuối:** Sau Chương 28  
+> **Cập nhật lần cuối:** Sau Chương 40  
 > **Cơ sở dữ liệu thẻ độc lập:** `/NovelProject/Characters/*.md`
 
 ---
@@ -10,10 +10,10 @@
 
 | Mã thẻ | Tên nhân vật | Thân phận / Vai trò | Phe phái | Mối quan hệ với Nam chính | Trạng thái hiện tại | Thẻ chi tiết |
 |---|---|---|---|---|---|---|
-| **CHR-001** | **Kalvin Palace** | Nhân vật chính / Cái Đầu | Nhóm Tro Tàn / Cấm Vệ | Bản thân | Đang ở Hoàng đô, chuẩn bị tiếp quản Manchester | [Xem thẻ](Characters/001_Kalvin_Palace.md) |
-| **CHR-002** | **Rumy Charlotte** | Nữ chính / Trái Tim / Thánh Nữ | Nhóm Tro Tàn / Dược sư | Bạn tri kỷ / Mỏ neo nhân tính | Dược sư trưởng Xưởng Quân Nhu Số Ba | [Xem thẻ](Characters/002_Rumy_Charlotte.md) |
-| **CHR-003** | **Roy Kane** | Nam thứ / Thanh Kiếm / Võ sĩ | Nhóm Tro Tàn / Tiên phong | Huynh đệ sinh tử / Kỵ sĩ trung thành | Võ sĩ Tam tinh, sở hữu Trọng Kiếm Sắt Đen | [Xem thẻ](Characters/003_Roy_Kane.md) |
-| **CHR-004** | **Finn Thorne** | Kỹ sư ma đạo / Đôi Bàn Tay | Nhóm Tro Tàn / Thợ rèn | Thuộc hạ thề trung thành / Kỹ sư trưởng | Tổng công trình sư Xưởng Tầng Hầm Số Bảy | [Xem thẻ](Characters/004_Finn_Thorne.md) |
+| **CHR-001** | **Kalvin Palace** | Nhân vật chính / Cái Đầu | Nhóm Tro Tàn / Manchester | Bản thân | Nam tước Độc lập Manchester, làm chủ Ashen Hold | [Xem thẻ](Characters/001_Kalvin_Palace.md) |
+| **CHR-002** | **Rumy Charlotte** | Nữ chính / Trái Tim / Thánh Nữ | Nhóm Tro Tàn / Manchester | Bạn tri kỷ / Mỏ neo nhân tính | Dược sư trưởng Trạm Xá Tro Tàn (Ashen Hold) | [Xem thẻ](Characters/002_Rumy_Charlotte.md) |
+| **CHR-003** | **Roy Kane** | Nam thứ / Thanh Kiếm / Võ sĩ | Nhóm Tro Tàn / Manchester | Huynh đệ sinh tử / Kỵ sĩ trung thành | Tổng chỉ huy Đội Vệ Binh Tro Tàn (80 người) | [Xem thẻ](Characters/003_Roy_Kane.md) |
+| **CHR-004** | **Finn Thorne** | Kỹ sư ma đạo / Đôi Bàn Tay | Nhóm Tro Tàn / Manchester | Thuộc hạ thề trung thành / Kỹ sư trưởng | Tổng công trình sư Xưởng Rèn Đông (Ashen Hold) | [Xem thẻ](Characters/005_Finn_Thorne.md) |
 | **CHR-005** | **Celine Leicester** | Nhị Công chúa Vương quốc | Hoàng tộc / Cấm Vệ Quân | Đồng minh chính trị chiến lược | Bảo hộ nhóm Kalvin, cấp chìa khóa Tháp Chuông Đen | [Xem thẻ](Characters/005_Celine_Leicester.md) |
 | **CHR-006** | **Elena** | Cựu hầu nữ / Mẹ Kalvin | Thường dân nhà Palace | Mẹ ruột | Đã qua đời (Chương 14), nguồn động lực sống | Đã lưu |
 | **CHR-007** | **Tử tước Roderick** | Chủ gia tộc Palace | Quý tộc bảo thủ | Cha ruột / Kẻ ruồng bỏ | Cắt đứt quan hệ, đang âm mưu kéo Kalvin về | Đã lưu |
@@ -21,7 +21,12 @@
 | **CHR-009** | **Arthur Palace** | Con trai trưởng nhà Palace | Học viên viền vàng | Anh cùng cha khác mẹ / Kẻ thù | Thất bại ở Rừng Sương Muối, nằm liệt giường | Đã lưu |
 | **CHR-010** | **Julian Vane** | Con cháu Hầu tước Vane | Phe cánh nhà Vane | Kẻ thù đối địch | Bẽ mặt tại Tầng Hầm Số Bảy, đe dọa trả thù | Đã lưu |
 | **CHR-011** | **Đại úy Brandon** | Sĩ quan cao cấp Cấm Vệ | Cấm Vệ Quân (Phe Celine) | Người bảo hộ trực tiếp | Chỉ huy tiểu đội bảo vệ Tầng Hầm Số Bảy | Đã lưu |
-| **CHR-012** | **Giáo sư Varner** | Viện trưởng Phân viện Giả kim | Tay chân nhà Vane | Kẻ áp bức thất bại | Bị Cấm Vệ Quân trục xuất khỏi Tầng Hầm Số Bảy | Đã lưu |
+| **CHR-012** | **Giáo sư Varner** | Viện trưởng Phân viện Giả kim | Tay chân nhà Vane | Kẻ áp bức thất bại | Bị phế truất chức giáo sư (Chương 33) | Đã lưu |
+| **Phụ** | **Lão Garret ("Garret Tro Xám")** | Cựu đốc công Hầm Mỏ Cổ | Dân cư Manchester | Người dẫn đường & Trưởng lão bản địa | Đã quy phục Kalvin, phụ trách khai thác Quặng Đen (Ch.36–40) | Phụ |
+| **Phụ** | **Toby** | Đội trưởng Trinh sát / Phó chỉ huy | Cựu học viên viền xám | Cấp dưới tin cậy của Kalvin & Roy | Chỉ huy trinh sát Đèo Tuyết Rơi & biên giới Đông (Ch.30–40) | Phụ |
+| **Phụ** | **Bé Mina** | Cháu ngoại xa lão Garret (8 tuổi) | Dân cư Manchester | Được Rumy cứu khỏi bệnh phổi tro bụi | Hồi phục khỏe mạnh tại Trạm Xá Tro Tàn (Ch.36–40) | Phụ |
+| **Phụ** | **Bram** | Cựu binh đào ngũ có sẹo mặt | Đội Vệ Binh Tro Tàn | Bị Roy thuyết phục bằng nắm đấm | Chỉ huy hàng đầu nhóm 50 tân binh bản địa (Ch.40) | Phụ |
+| **Phụ** | **Owen** | Cựu thư ký lưu đày phía Nam | Dân cư Manchester | Nhân vật nghi vấn | Thoáng thấy ánh sáng Thánh Căn không niệm chú của Rumy (Ch.39) | Phụ |
 
 ---
 

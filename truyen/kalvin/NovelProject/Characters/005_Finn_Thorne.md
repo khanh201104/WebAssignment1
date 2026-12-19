@@ -42,14 +42,14 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 28)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 40)
 
-- **Tuổi**: 17 tuổi (Năm 942 lịch Roland).
-- **Học niên / Giai đoạn**: Năm 2 Học viện Hoàng gia Leicester (Phân viện Giả kim).
-- **Nghề nghiệp / Thân phận**: Thợ rèn ma đạo / Tổng công trình sư Xưởng Khí Tài Quân Nhu Đặc Biệt Số Ba / Kỹ sư trưởng tương lai của Lãnh địa Manchester.
-- **Tổ chức / Thế lực trực thuộc**: Xưởng Nghiên Cứu & Chế Tạo Số Ba (Quân đoàn Cấm Vệ Hoàng Gia).
-- **Địa vị xã hội / Danh hiệu**: Thợ rèn độc quyền của Cấm Vệ Quân, thoát khỏi sự đe dọa trục xuất của Giáo sư Varner.
-- **Tài sản đứng tên**: Toàn quyền vận hành lò nung cao tần Tầng Hầm Số Bảy; bộ đồ nghề rèn hợp kim Sắt Đen; bản vẽ độc quyền cụm Mũi khoan chấn động lõi kép và bình ngưng tụ chân không.
+- **Tuổi**: 17 tuổi (Tháng 1 năm 943 lịch Roland).
+- **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Trụ cột công nghiệp Lãnh địa Manchester.
+- **Nghề nghiệp / Thân phận**: Tổng công trình sư & Trưởng Xưởng Rèn Đông tại Pháo đài Ashen Hold.
+- **Tổ chức / Thế lực trực thuộc**: Lãnh địa Manchester (Ashen Hold).
+- **Địa vị xã hội / Danh hiệu**: Kỹ sư trưởng Xưởng Rèn Đông, người kiến tạo mạng lưới sưởi ngầm địa nhiệt đầu tiên ở phương Bắc.
+- **Tài sản đứng tên**: Lò Luyện Kim Cao Tần dùng tinh thể Quặng Đen nguyên sinh; Mũi Khoan Chấn Động Lõi Kép; hệ thống van và đường ống sưởi ngầm 32 nhà đá; bắt đầu dây chuyền đúc 30 khẩu hỏa thương thép đen tiêu chuẩn.
 - **Năng lực / Kỹ năng**:
   - *Kỹ nghệ Luyện kim & Đúc Ma đạo*: Đúc thành công hợp kim Sắt Đen - Đồng Thau chịu lực cực đại.
   - *Chế tạo Khí tài Thực dụng*: Sản xuất Trọng Kiếm Phá Giáp 36 cân, Mũi khoan chấn động lõi kép, hệ thống chưng cất áp suất âm.
@@ -78,3 +78,5 @@
 | Ch.32 | Thu thập toàn bộ 18 lõi ma tinh cấp 3 và 4 lõi cấp 4 của bầy ma báo vào túi da; đối chất thách thức giáo sư Varner về chuẩn kiểm định vũ khí ma đạo của học viện | Tự hào khẳng định uy tín vũ khí cơ khí ma đạo; bảo toàn toàn bộ chiến lợi phẩm |
 | Ch.33 | Mang túi ma tinh đối chất tại Đại Sảnh Đường; phân tích tiềm năng khổng lồ của mỏ quặng Sắt Đen và địa nhiệt Ashen Hold tại Tầng Hầm Số Bảy; bắt đầu đóng gói lò nung và công cụ cơ khí chuẩn bị lên đường | Trở thành Tổng công trình sư & Trưởng xưởng Cơ khí Ma đạo lãnh địa Manchester |
 | Ch.34 | Chỉ huy đóng thùng lò cao tần và máy móc Tầng Hầm Số Bảy; chế giễu 50 đồng vàng bố thí của quản gia Gilder; tiếp nhận 5 tấn than cốc và 3 tấn phôi sắt tại Cục Quân Nhu; lắp lò sưởi than cốc trên xe cho Rumy và cùng đoàn khởi hành | Hoàn tất di dời toàn bộ xưởng cơ khí ma đạo lên đường ra Bắc |
+| Ch.35-37 | Bắn vỡ bình dầu cháy trên sườn đá Hẻm Răng Sói; phá khóa hầm bí mật nhà Harken lôi ra toàn bộ tang vật lương thực bị biển thủ | Thể hiện năng lực chiến đấu tầm xa và hỗ trợ phá án |
+| Ch.38-40 | Vận hành Mũi Khoan Chấn Động Lõi Kép mở toạc vách đá phiến đen, khám phá vỉa Quặng Đen nguyên sinh; dựng thành công Lò Cao Tần Xưởng Rèn Đông và hoàn tất sưởi ngầm cho 32 ngôi nhà đá; bắt đầu đúc 30 khẩu hỏa thương thép đen | Hoàn thành bước ngoặt công nghiệp hóa đầu tiên của Manchester |

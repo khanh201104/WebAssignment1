@@ -1,20 +1,20 @@
 # DÒNG THỜI GIAN TỔNG THỂ & NHẬT KÝ SỰ KIỆN (TIMELINE MASTER LOG)
 
 > **Dự án:** Biên Niên Sử Tro Tàn: Kalvin Palace  
-> **Cập nhật lần cuối:** Sau Chương 28  
-> **Mốc thời gian hiện tại:** Cuối mùa đông năm 942 lịch Roland (Chuẩn bị bước sang Năm 943 / Năm thứ ba)
+> **Cập nhật lần cuối:** Sau Chương 40  
+> **Mốc thời gian hiện tại:** Giữa tháng 1 năm 943 lịch Roland (12/01/943 – Hoàn tất tiếp quản bước đầu Pháo đài Ashen Hold, Manchester)
 
 ---
 
-## 1. BẢNG TRA CỨU NHANH TRẠNG THÁI HIỆN TẠI CỦA NHÂN VẬT (CHƯƠNG 28)
+## 1. BẢNG TRA CỨU NHANH TRẠNG THÁI HIỆN TẠI CỦA NHÂN VẬT (CHƯƠNG 40)
 
 | Nhân vật | Ngày sinh (Lịch Roland) | Tuổi hiện tại | Học niên / Thân phận | Địa điểm hiện tại | Trạng thái sức khỏe & Tinh thần |
 |---|---|---|---|---|---|
-| **Kalvin Palace** | 15-11-925 | 17 tuổi | Cuối năm 2 (Hệ nghiên cứu) / Thủ thư / Đồng sáng lập Xưởng Quân Nhu Số 3 | Tầng Hầm Số 7 & Phòng gác mái Khu Phố Xám | Ổn định, nắm bản đồ địa nhiệt Ashen Hold, chuẩn bị đối phó bẫy năm 3 |
-| **Rumy Charlotte** | 20-04-927 | 15 tuổi | Cuối năm 2 (Phân viện Trị liệu) / Quản lý vườn ươm mùa đông | Vườn ươm Cung Điện Mùa Đông & Tầng Hầm Số 7 | Khỏe mạnh, đã điều chế thành công 12 lọ Thánh dược cô đặc |
-| **Roy Kane** | 08-08-925 | 17 tuổi | Cuối năm 2 (Phân viện Kỵ sĩ) / Đội trưởng tiên phong | Sân tập Kỵ sĩ & Tầng Hầm Số 7 | Đỉnh phong thể lực, thành thạo Trọng Kiếm Sắt Đen 36 cân |
-| **Finn Thorne** | 12-09-925 | 17 tuổi | Năm 2 (Phân viện Giả kim) / Tổng công trình sư Cấm Vệ | Tầng Hầm Số 7 | Hết nợ, được Cấm Vệ bảo hộ, chế tạo thành công mũi khoan chấn động |
-| **Celine Leicester** | 05-01-924 | 18 tuổi | Nhị Công chúa / Chỉ huy Cấm Vệ Quân | Thư Phòng Bạch Ngọc, Cung Điện Mùa Đông | Quyết đoán, cấp ngân sách 3.000 vàng, đạt thỏa thuận độc quyền quặng đen |
+| **Kalvin Palace** | 15-11-925 | 17 tuổi | Nam tước Độc Lập Manchester / Lãnh chúa Ashen Hold | Pháo đài Ashen Hold (Manchester) | Ổn định, làm chủ mỏ Quặng Đen & địa nhiệt, hệ thống sưởi ngầm hoàn tất; chuẩn bị phòng tuyến Đèo Tuyết Rơi |
+| **Rumy Charlotte** | 20-04-927 | 15 tuổi | Dược sư trưởng / Quản lý Trạm Xá Tro Tàn | Trạm Xá Tro Tàn, Pháo đài Ashen Hold | Khỏe mạnh, vừa cứu sống bé Mina và nhiều bệnh nhân phổi tro bụi; khử đắng thành công mẻ Hắc Tinh đầu tiên |
+| **Roy Kane** | 08-08-925 | 17 tuổi | Tổng chỉ huy Đội Vệ Binh Tro Tàn | Sân tập Pháo đài Ashen Hold | Đỉnh phong thể lực (Võ sĩ Tam tinh đỉnh phong), huấn luyện 80 vệ binh (30 cựu học viên + 50 thanh niên bản địa) |
+| **Finn Thorne** | 12-09-925 | 17 tuổi | Tổng công trình sư Xưởng Rèn Đông | Xưởng Rèn Đông, Pháo đài Ashen Hold | Tinh thần hưng phấn, vận hành Lò Cao Tần lõi Quặng Đen nguyên sinh và hệ thống sưởi ngầm 32 ngôi nhà đá |
+| **Celine Leicester** | 05-01-924 | 19 tuổi | Nhị Công chúa / Chỉ huy Cấm Vệ Quân | Thư Phòng Bạch Ngọc, Cung Điện Mùa Đông | Đã bước sang tuổi 19 (05/01/943); sắp nhận mật thư từ Marcus về tuyến buôn lậu giáp sắt hướng Noxus |
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 3. NHẬT KÝ CHI TIẾT THEO CHƯƠNG (CHƯƠNG 1 – 28)
+## 3. NHẬT KÝ CHI TIẾT THEO CHƯƠNG (CHƯƠNG 1 – 40)
 
 ### ARC 1: TUỔI THƠ NƠI NHÀ PALACE (NĂM 936 – 940 LỊCH ROLAND)
 
@@ -78,7 +78,20 @@
 
 ---
 
+### ARC 3: MANCHESTER – PHÁO ĐÀI CỦA TRO TÀN (NĂM 943 LỊCH ROLAND TRỞ ĐI)
+
+| Chương | Mốc thời gian | Địa điểm | Sự kiện then chốt | Nhân vật tham gia | Biến động nhân vật |
+|---|---|---|---|---|---|
+| **Ch.35** | 22/12 – 26/12/942 | Trạm Kiểm Soát Số 4 & Hẻm Răng Sói | Thông quan miễn thuế bằng Mật Lệnh ngọc lam của Celine; nhận 2 ống pháo hiệu đỏ và cảnh báo từ Đội trưởng Marcus. Đêm 25/12, 38 lính đánh thuê cải trang sơn phỉ phục kích giữa bão tuyết; Kalvin lập vòng xe thép phòng ngự, cùng Finn bắn sập đá tuyết và Roy đánh tan đội cận chiến; bắt sống 24 tù binh, thu thư mật dấu sáp mờ và lời khai về kẻ nội ứng giữ kho lương ở Ashen Hold. | Kalvin, Roy, Rumy, Finn, Toby, Marcus | Củng cố uy tín tuyệt đối trước 30 cựu học viên; thu giữ 34 ngựa chiến và giáp vũ khí |
+| **Ch.36** | 29/12 – 30/12/942 | Đèo Tuyết Rơi & Pháo đài Ashen Hold | Vượt Mỏm Gió Hú tiến vào vùng đất chết Manchester; gặp sự khinh miệt vô vọng của lão Garret Tro Xám và thái độ đòi "lệ phí nhập thành" của gã cai quản cũ Harken. Roy cắm Trọng Kiếm chấn áp; Kalvin kiểm kê ~386 dân, cứu bé Mina ho phổi, lập bếp lửa giữa sân nấu cháo thịt muối miễn phí đầu tiên. Harken âm mưu đốt xe cướp muối lúc 2 giờ sáng. | Kalvin, Roy, Rumy, Finn, Toby, Harken, Garret, Mina | Đặt chân vào Ashen Hold; chiếm cảm tình bước đầu của dân nghèo |
+| **Ch.37** | 30/12 – 31/12/942 | Sân đá trung tâm & Hầm đá Tây Bắc, Ashen Hold | Đánh úp bắt gọn Harken, Daren và 11 tay chân khi đột nhập kho xe lúc rạng sáng. Sáng 31/12 mở phiên tòa công khai phơi bày 47 bao lúa mạch, 18 thùng thịt muối và kỷ vật dân làng bị Harken biển thủ; tuyên án lao động cưỡng bức đeo xiềng thay vì giết bỏ. Đêm giao thừa 31/12, Rumy trao bát cháo nóng cho bé Mina; lão Garret chấp nhận dẫn Kalvin xuống hầm mỏ cổ ngày mùng Một. | Kalvin, Roy, Rumy, Finn, Toby, Harken, Daren, Garret, Mina | Thu phục lòng tin bước đầu của dân làng và lão Garret; xác lập luật pháp lạnh như thép |
+| **Ch.38** | 01/01 – 02/01/943 | Hầm Mỏ Cổ Phía Bắc & Hang Địa Nhiệt ngầm | Khám phá hầm mỏ sâu 60 thước dưới chân pháo đài; tiêu diệt tổ 7 con Bọ Cạp Tro Đá (cấp 3–4). Kalvin tìm ra mạch cộng hưởng 37 chu kỳ, Finn kích hoạt Mũi Khoan Chấn Động phá tường đá phiến đen, phát hiện dòng sông địa nhiệt ngầm và vỉa Quặng Đen nguyên sinh khổng lồ ánh lam; thoáng thấy cột trụ phế tích cổ đại bên kia bờ suối nóng (`FSH-009`). | Kalvin, Roy, Finn, Garret | Khai mở nguồn năng lượng địa nhiệt và Quặng Đen vô tận của Manchester |
+| **Ch.39** | 03/01 – 07/01/943 | Xưởng Rèn Đông & Trạm Xá Tro Tàn | Ban hành chế độ trả công lao động minh bạch; Finn lắp xong Lò Luyện Kim Cao Tần dùng Quặng Đen nguyên sinh và nối ống dẫn nhiệt đá đen đầu tiên (Kalvin khắc van điều áp 37 chu kỳ). Rumy lập Trạm Xá Tro Tàn, pha Dung dịch Thanh Phế kết hợp Thánh Căn cứu sống bé Mina và các thợ mỏ phổi tro bụi; cựu thư ký lưu đày Owen thoáng thấy vầng sáng không niệm chú của Rumy (`FSH-002`). Đêm 07/01 nền đá Trạm Xá tan băng ấm lên. | Kalvin, Finn, Rumy, Garret, Mina, Owen, Toby | Hoàn tất lõi công nghiệp và y tế; mùa xuân nhân tạo đầu tiên ở Ashen Hold |
+| **Ch.40** | 08/01 – 12/01/943 | Sân tập & Chính điện Pháo đài Ashen Hold | Roy Kane tay không đánh gục Bram cùng 4 cựu binh đào ngũ, chém đôi tảng đá băng bằng Trọng Kiếm, tuyển chọn 50 thanh niên bản địa hợp nhất với 30 cựu học viên thành Đội Vệ Binh Tro Tàn (80 người). Chiều 12/01 thông toàn bộ sưởi ngầm 32 nhà đá; lão Garret dẫn gần 400 dân quỳ tuyết gọi Kalvin "Lãnh chúa". Đêm 12/01 thưởng thức mẻ rễ Hắc Tinh khử đắng; Toby báo tin 5 kỵ sĩ nhà Vane trinh sát Đèo Tuyết Rơi và vết bánh xe chở sắt lậu ở khe núi Đông hướng sang Đế quốc Noxus (`FSH-010`). | Kalvin, Roy, Rumy, Finn, Toby, Garret, Bram | Chính thức được toàn dân Ashen Hold thừa nhận; khép lại giai đoạn sinh tồn, mở màn thế cờ biên giới phương Bắc |
+
+---
+
 ## 4. CƠ CHẾ XÁC THỰC KÉP GIỮA TIMELINE VÀ THẺ NHÂN VẬT
 
 * **Nguyên tắc:** Mỗi khi viết chương mới, bắt buộc đối chiếu mốc năm lịch Roland với ngày sinh trong Thẻ nhân vật để tính tuổi chính xác tuyệt đối.
-* **Thời điểm hiện tại (Chương 34):** Ngày 22 tháng 12 năm 942 lịch Roland (Một ngày sau Tiết Đông chí) $\to$ Kalvin: 17 tuổi (sinh 15-11-925); Roy: 17 tuổi (sinh 08-08-925); Rumy: 15 tuổi (sinh 20-04-927); Finn: 17 tuổi (sinh 12-09-925); Celine: 18 tuổi (sinh 05-01-924); Brandon: 30 tuổi (sinh 03-03-912); Arthur: 18 tuổi (sinh 05-02-924); Julian: 19 tuổi (sinh 14-06-923); Roderick: 44 tuổi (sinh 20-01-898). Tất cả đều khớp 100%.
+* **Thời điểm hiện tại (Chương 40):** Ngày 12 tháng 1 năm 943 lịch Roland $\to$ Kalvin: 17 tuổi (sinh 15-11-925); Roy: 17 tuổi (sinh 08-08-925); Rumy: 15 tuổi (sinh 20-04-927); Finn: 17 tuổi (sinh 12-09-925); Celine: 19 tuổi (sinh 05-01-924 — vừa qua sinh nhật ngày 05/01/943); Brandon: 30 tuổi (sinh 03-03-912); Arthur: 18 tuổi (sinh 05-02-924); Julian: 19 tuổi (sinh 14-06-923); Roderick: 44 tuổi (sinh 20-01-898). Tất cả đều khớp 100%.
