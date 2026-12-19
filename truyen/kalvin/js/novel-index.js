@@ -7,7 +7,7 @@ window.__NOVEL_INDEX__ = {
     ],
     "author": "Antigravity & User",
     "genre": "High Fantasy, Seinen Light Novel, Quản trị lãnh địa, Học viện quý tộc",
-    "total_chapters": 40,
+    "total_chapters": 45,
     "description": "Câu chuyện về Kalvin Palace, đứa con hoang bị khinh rẻ của gia tộc Tử tước Palace. Bằng trí tuệ sắc bén, khả năng kiểm soát ma lực vi mô phi thường và tình bạn sinh tử cùng Roy và Rumy, cậu từng bước vượt qua nghịch cảnh để tự tay đúc nên vương miện của riêng mình."
   },
   "chapters": [
@@ -410,6 +410,56 @@ window.__NOVEL_INDEX__ = {
       "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
       "word_count": 3959,
       "has_illustrations": true
+    },
+    {
+      "id": 41,
+      "number": 41,
+      "slug": "chap41",
+      "title": "BẢN VẼ TRÊN BÀN ĐÁ VÀ VẾT NỨT ĐẦU TIÊN",
+      "full_title": "Chương 41: BẢN VẼ TRÊN BÀN ĐÁ VÀ VẾT NỨT ĐẦU TIÊN",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3865,
+      "has_illustrations": true
+    },
+    {
+      "id": 42,
+      "number": 42,
+      "slug": "chap42",
+      "title": "NHÀ KÍNH BẰNG ĐÁ PHIẾN VÀ BÓNG NGƯỜI ĐÊM SƯƠNG",
+      "full_title": "Chương 42: NHÀ KÍNH BẰNG ĐÁ PHIẾN VÀ BÓNG NGƯỜI ĐÊM SƯƠNG",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3823,
+      "has_illustrations": true
+    },
+    {
+      "id": 43,
+      "number": 43,
+      "slug": "chap43",
+      "title": "BƯỚC CHÂN TRÊN ĐÈO TUYẾT RƠI VÀ KẺ ĐẾN TỪ THỊ TRẤN SẮT",
+      "full_title": "Chương 43: BƯỚC CHÂN TRÊN ĐÈO TUYẾT RƠI VÀ KẺ ĐẾN TỪ THỊ TRẤN SẮT",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3683,
+      "has_illustrations": true
+    },
+    {
+      "id": 44,
+      "number": 44,
+      "slug": "chap44",
+      "title": "LÁ THƯ CHIM ƯNG Ở CUNG ĐIỆN MÙA ĐÔNG VÀ VẾT BÁNH XE TRONG RỪNG BĂNG",
+      "full_title": "Chương 44: LÁ THƯ CHIM ƯNG Ở CUNG ĐIỆN MÙA ĐÔNG VÀ VẾT BÁNH XE TRONG RỪNG BĂNG",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3585,
+      "has_illustrations": true
+    },
+    {
+      "id": 45,
+      "number": 45,
+      "slug": "chap45",
+      "title": "DÒNG NGƯỜI ĐẾN TỪ BÃO TUYẾT VÀ TIẾNG SÚNG THỬ ĐẦU TIÊN",
+      "full_title": "Chương 45: DÒNG NGƯỜI ĐẾN TỪ BÃO TUYẾT VÀ TIẾNG SÚNG THỬ ĐẦU TIÊN",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3715,
+      "has_illustrations": false
     }
   ]
 };

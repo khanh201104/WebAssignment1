@@ -43,7 +43,7 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 40)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 45)
 
 - **Tuổi**: 17 tuổi (Tháng 1 năm 943 lịch Roland).
 - **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Chỉ huy quân sự Lãnh địa Manchester.
@@ -83,3 +83,4 @@
 | Ch.34 | Vác phôi thép đen thu dọn Tầng Hầm Số Bảy; gây áp lực khiến quản gia Gilder không dám càn rỡ; cùng Finn tiếp nhận 15 xe ngựa bọc sắt và 60 ngựa thồ Bắc cảnh tại Cục Quân Nhu; dẫn đầu đoàn lữ hành khởi hành đi Manchester | Điều phối thành công đội hộ tống 30 học viên viền xám lên đường ra Bắc |
 | Ch.35-37 | Đánh gục tuyến cận chiến lính đánh thuê ở Hẻm Răng Sói; cắm Trọng Kiếm trấn áp Harken ở cổng Ashen Hold và bắt sống nhóm đột nhập kho lúc 2 giờ sáng | Khẳng định uy quyền võ lực bảo vệ đoàn xe và luật pháp lãnh địa |
 | Ch.38-40 | Diệt tổ 7 Bọ Cạp Tro Đá dưới Hầm Mỏ Cổ; tay không thắng Bram cùng 4 cựu binh đào ngũ, chém đôi tảng đá băng, tuyển chọn và huấn luyện dẫn Khí cơ bản cho 50 thanh niên bản địa hợp nhất thành 80 vệ binh chính quy | Chính thức nắm quyền thống lĩnh Đội Vệ Binh Tro Tàn |
+| Ch.41-45 | Dẫn đội đào đá vôi phấn và hỗ trợ chặn bắt Owen; cùng Bram khảo sát đường mòn sườn Đông Đèo Tuyết Rơi; dẫn đội trinh sát bí mật tới Hẻm Đá Khô chứng kiến tận mắt giao dịch sắt rèn Vane–Noxus, thoát khỏi Khuyển Săn Băng và mang về thẻ bài sắt; hội ngộ ông lão thợ rèn Gorm quê nhà | Khẳng định bản lĩnh trinh sát và chỉ huy thực chiến xuất sắc |

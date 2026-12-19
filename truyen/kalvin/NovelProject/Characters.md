@@ -1,7 +1,7 @@
 # DANH MỤC NHÂN VẬT & SƠ ĐỒ QUAN HỆ (CHARACTERS MASTER INDEX)
 
 > **Dự án:** Biên Niên Sử Tro Tàn: Kalvin Palace  
-> **Cập nhật lần cuối:** Sau Chương 40  
+> **Cập nhật lần cuối:** Sau Chương 45  
 > **Cơ sở dữ liệu thẻ độc lập:** `/NovelProject/Characters/*.md`
 
 ---
@@ -26,7 +26,10 @@
 | **Phụ** | **Toby** | Đội trưởng Trinh sát / Phó chỉ huy | Cựu học viên viền xám | Cấp dưới tin cậy của Kalvin & Roy | Chỉ huy trinh sát Đèo Tuyết Rơi & biên giới Đông (Ch.30–40) | Phụ |
 | **Phụ** | **Bé Mina** | Cháu ngoại xa lão Garret (8 tuổi) | Dân cư Manchester | Được Rumy cứu khỏi bệnh phổi tro bụi | Hồi phục khỏe mạnh tại Trạm Xá Tro Tàn (Ch.36–40) | Phụ |
 | **Phụ** | **Bram** | Cựu binh đào ngũ có sẹo mặt | Đội Vệ Binh Tro Tàn | Bị Roy thuyết phục bằng nắm đấm | Chỉ huy hàng đầu nhóm 50 tân binh bản địa (Ch.40) | Phụ |
-| **Phụ** | **Owen** | Cựu thư ký lưu đày phía Nam | Dân cư Manchester | Nhân vật nghi vấn | Thoáng thấy ánh sáng Thánh Căn không niệm chú của Rumy (Ch.39) | Phụ |
+| **Phụ** | **Owen** | Cựu thư ký lưu đày phía Nam | Hành chính Ashen Hold | Bị bắt quả tang mật báo Lugunica | Chuyển làm thư ký sổ sách dưới giám sát của Toby (Ch.39–42) | Phụ |
+| **Phụ** | **Garrick** | Cựu sĩ quan biên phòng / Chỉ huy lính đánh thuê | Tù binh cải tạo Hẻm Răng Sói | Ký khế ước lao động xây bể tuyển quặng | Phụ trách tổ công binh 24 tù binh (Ch.35, 41) | Phụ |
+| **Phụ** | **Halden** | Lái buôn tự do Thị trấn Sắt | Thương nhân độc lập | Đối tác đầu tiên mua Đá Ấm Tro Tàn | Giữ quyền bán lẻ 30 viên Đá Ấm, tiết lộ tin phong tỏa muối (Ch.43) | Phụ |
+| **Phụ** | **Ông lão Gorm** | Thợ rèn già tật chân làng Palace | Dân tị nạn / Cố vấn Xưởng Rèn Đông | Ân nhân cũ ném sắt vụn cho Kalvin thuở nhỏ | Mới gia nhập Ashen Hold cùng 58 dân tị nạn (Ch.45) | Phụ |
 
 ---
 
