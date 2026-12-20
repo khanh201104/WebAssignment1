@@ -1,7 +1,7 @@
 # DANH MỤC NHÂN VẬT & SƠ ĐỒ QUAN HỆ (CHARACTERS MASTER INDEX)
 
 > **Dự án:** Biên Niên Sử Tro Tàn: Kalvin Palace  
-> **Cập nhật lần cuối:** Sau Chương 50  
+> **Cập nhật lần cuối:** Sau Chương 55  
 > **Cơ sở dữ liệu thẻ độc lập:** `/NovelProject/Characters/*.md`
 
 ---
@@ -31,7 +31,9 @@
 | **Phụ** | **Halden** | Lái buôn tự do Thị trấn Sắt | Thương nhân độc lập | Đối tác đầu tiên mua Đá Ấm Tro Tàn | Giữ quyền bán lẻ 30 viên Đá Ấm, tiết lộ tin phong tỏa muối (Ch.43) | Phụ |
 | **Phụ** | **Ông lão Gorm** | Thợ rèn già tật chân làng Palace | Cố vấn Xưởng Rèn Đông | Ân nhân cũ ném sắt vụn cho Kalvin thuở nhỏ | Phối hợp Finn tái chế thép đen rèn cuốc/nòng súng (Ch.45–50) | Phụ |
 | **Phụ** | **Kaelen** | Mật thám phường Hắc Tùng (nhà Vane) | Tù nhân biệt giam | Bị Owen bóc trần trong khu cách ly | Khai ra kế hoạch phong tỏa Cầu Đá Băng của Vorn (Ch.46) | Phụ |
-| **Phụ** | **Đại úy Vorn** | Sĩ quan chỉ huy 80 kỵ binh nhà Vane | Phe quý tộc bảo thủ | Đối đầu ngoại giao trên Cầu Đá Băng | Bị Brandon ép mở rào; gửi chim ưng đen báo Hầu tước Vane (Ch.48–50) | Phụ |
+| **Phụ** | **Đại úy Vorn** | Sĩ quan chỉ huy 80 kỵ binh nhà Vane | Phe quý tộc bảo thủ | Đối đầu ngoại giao trên Cầu Đá Băng | Rút về Thị trấn Sắt hội quân liên minh Vane–Palace (Ch.48–55) | Phụ |
+| **Phụ** | **Bác Doran** | Thợ gốm lành nghề kinh thành Leicester | Di dân / Trưởng lò gốm Manchester | Ghép tổ với thợ mỏ Marek | Nung thành công 200 ống gốm chịu nhiệt & 400 ngói tráng men (Ch.51, 55) | Phụ |
+| **Phụ** | **Hầu tước Gregory Vane** | Gia chủ Hầu tộc Vane | Thủ lĩnh phe quý tộc bảo thủ | Kẻ giật dây đằng sau vụ buôn lậu Noxus & nhà Palace | Dời tuyến Noxus, đẩy nhà Palace ra làm con tốt đánh Manchester (Ch.52) | Phụ |
 
 ---
 

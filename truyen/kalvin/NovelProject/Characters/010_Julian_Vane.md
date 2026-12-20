@@ -39,10 +39,10 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-### Trạng thái hiện tại (Chương 28)
-- Tuổi: 19 tuổi (Tính đến Mùa đông năm 942 Lịch Roland).
-- Tình trạng sinh mệnh: Khỏe mạnh, cay cú sau thất bại tại Tầng Hầm Số Bảy.
-- Vị trí hiện tại: Hội Quý Tộc Học Viện Hoàng gia.
+### Trạng thái hiện tại (Chương 55)
+- Tuổi: 19 tuổi (Tháng 3 năm 943 lịch Roland).
+- Tình trạng sinh mệnh: Khỏe mạnh nhưng bị Hầu tước Gregory Vane tát cảnh cáo vì nông nổi.
+- Vị trí hiện tại: Dinh Hầu tước Vane.
 - Quyền lực / Vai trò: Đầu não phe quý tộc bảo thủ trẻ tuổi; đối trọng ngầm với phe Công chúa Celine.
 
 ### Đánh giá mối quan hệ
@@ -59,3 +59,4 @@
 - Chương 31: Kích hoạt bùa Phong hành bỏ mặc Arthur để tháo chạy một mình; bị Cấm Vệ Quân của Celine chặn đứng tại lối ra; đối mặt với nguy cơ bị vạch trần âm mưu mưu sát học viên trước Hoàng tộc.
 - Chương 32: Bị Kalvin trưng ra mảnh đỉnh đồng có vết tinh dầu Dạ U Thảo đóng gia huy Vane và bị Cấm Vệ bắt giữ toàn bộ toán lính đánh thuê; toàn thân run rẩy khi Celine và Gerald tước bỏ quyền can thiệp, chuyển hồ sơ vụ án lên Viện Kiểm Sát Hoàng Gia.
 - Chương 33: Bị áp giải đến phiên điều trần, gầm thét vu cáo Kalvin nhưng bị Roy dùng kiếm khí khóa họng; bị Đại Pháp sư Lawrence ra lệnh đình chỉ học tập, cấm rời kinh đô và đặt dưới sự giám sát của Viện Kiểm Sát Hoàng Gia.
+- Chương 48-52: Gửi thư khiêu khích qua Đại úy Vorn tại Cầu Đá Băng nhưng thất bại; đòi mang 500 kỵ binh đánh bừa Ashen Hold liền bị Hầu tước Gregory Vane tát cảnh cáo về nguy cơ lộ tuyến Hẻm Đá Khô và học mưu dùng nhà Palace làm lá chắn tiên phong.

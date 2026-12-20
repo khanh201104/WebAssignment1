@@ -39,9 +39,9 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-### Trạng thái hiện tại (Chương 28)
-- Tuổi: 40 tuổi (Tính đến Mùa đông năm 942 Lịch Roland).
-- Tình trạng sinh mệnh: Khỏe mạnh, nhưng tâm lý bất an tột độ.
+### Trạng thái hiện tại (Chương 55)
+- Tuổi: 40 tuổi (Tháng 3 năm 943 lịch Roland).
+- Tình trạng sinh mệnh: Khỏe mạnh, tâm lý cay độc và liều lĩnh vì sợ mất sản nghiệp nhà Palace.
 - Vị trí hiện tại: Lâu đài Tử tước Palace.
 - Quyền lực / Vai trò: Phu nhân gia tộc Palace; âm thầm hối thúc Arthur phải triệt hạ Kalvin tại Học viện.
 
@@ -55,3 +55,4 @@
 - Chương 1 - 14: Sử dụng dược sư tay sai để hạ độc mãn tính Elena.
 - Chương 15: Cười nhạo và đuổi Kalvin đi với hai bàn tay trắng.
 - Chương 21 - 28: Điên cuồng khi biết Arthur bị Kalvin làm mất mặt trong dạ tiệc mùa đông; liên tục gửi thư giục Arthur dùng thế lực quý tộc diệt trừ Kalvin.
+- Chương 52: Căm tức vì dân làng và ông lão Gorm chạy lên Manchester; cùng Arthur thúc ép Roderick ký mật ước liên minh cùng Hầu tước Vane hòng xóa sổ Kalvin và che lấp tội ác xưa với Elena.

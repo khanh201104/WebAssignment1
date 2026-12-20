@@ -42,14 +42,14 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 50)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 55)
 
 - **Tuổi**: 17 tuổi (Tháng 1 năm 943 lịch Roland).
 - **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Trụ cột công nghiệp Lãnh địa Manchester.
 - **Nghề nghiệp / Thân phận**: Tổng công trình sư & Trưởng Xưởng Rèn Đông tại Pháo đài Ashen Hold.
 - **Tổ chức / Thế lực trực thuộc**: Lãnh địa Manchester (Ashen Hold).
 - **Địa vị xã hội / Danh hiệu**: Kỹ sư trưởng Xưởng Rèn Đông, người kiến tạo mạng lưới sưởi ngầm địa nhiệt đầu tiên ở phương Bắc.
-- **Tài sản đứng tên**: Lò Luyện Kim Cao Tần; Mũi Khoan Chấn Động Lõi Kép; hệ thống sưởi ngầm 32 nhà đá; bể tuyển rửa quặng 3 tầng; xưởng chảo kết tinh muối 3 ngăn (12,5 cân muối/ngày); **14 khẩu Hỏa Thương Thép Đen tiêu chuẩn + 800+ viên đạn** (đã giao 10 nòng súng tinh luyện đầu tiên cho Cấm Vệ Quân); nhận bàn giao đồng thau tinh luyện & thấu kính quang học chuẩn bị chế súng bắn tỉa tầm bắn 120 bước.
+- **Tài sản đứng tên**: Lò Luyện Kim Cao Tần; Mũi Khoan Chấn Động Lõi Kép; hệ thống sưởi ngầm & xưởng chảo muối 3 ngăn; **18 khẩu Hỏa Thương Thép Đen tiêu chuẩn + nguyên mẫu Bắn Tỉa quang học 120 bước** (+ khẩu thứ 2 đang khắc khương tuyến); 19 tinh hạch sói cấp 3–4 mới thu; mẩu hợp kim trắng bạc cổ đại niêm phong trong hộp đồng.
 - **Năng lực / Kỹ năng**:
   - *Kỹ nghệ Luyện kim & Đúc Ma đạo*: Đúc thành công hợp kim Sắt Đen - Đồng Thau chịu lực cực đại.
   - *Chế tạo Khí tài Thực dụng*: Sản xuất Trọng Kiếm Phá Giáp 36 cân, Mũi khoan chấn động lõi kép, hệ thống chưng cất áp suất âm.
@@ -82,3 +82,4 @@
 | Ch.38-40 | Vận hành Mũi Khoan Chấn Động Lõi Kép mở toạc vách đá phiến đen, khám phá vỉa Quặng Đen nguyên sinh; dựng thành công Lò Cao Tần Xưởng Rèn Đông và hoàn tất sưởi ngầm cho 32 ngôi nhà đá; bắt đầu đúc 30 khẩu hỏa thương thép đen | Hoàn thành bước ngoặt công nghiệp hóa đầu tiên của Manchester |
 | Ch.41-45 | Vượt qua thất bại nứt nòng số Hai nhờ phát hiện tạp chất đá vôi/lưu huỳnh và quy trình tuyển rửa quặng 2 tầng nhiệt; rèn hoàn thiện lô 5 khẩu Hỏa Thương Thép Đen tiêu chuẩn (xuyên thủng 5 tấm giáp 8 ly ở 60 bước không nứt nòng); mời ông lão thợ rèn Gorm làm cố vấn kỹ thuật | Đạt bước ngoặt sản xuất vũ khí tiêu chuẩn ổn định hàng loạt |
 | Ch.46-50 | Phối hợp ông lão Gorm tái chế xỉ thép đen rèn cuốc chim, xẻng, mũi giáo siêu bền; hoàn tất xưởng chảo kết tinh muối 3 ngăn nhiệt thừa; nâng tổng súng lên 14 khẩu hoàn chỉnh và đúc 10 nòng thép đen đầu tiên giao cho Brandon; chuẩn bị chế súng bắn tỉa tầm bắn 120 bước từ thấu kính quang học của Celine | Hoàn chỉnh hệ sinh thái cơ khí - luyện kim - vũ khí Manchester |
+| Ch.51-55 | Chế thành công nguyên mẫu Hỏa Thương Bắn Tỉa khương tuyến quang học 120 bước; cùng Kalvin và Garret phát hiện tấm bia cổ & mẩu hợp kim trắng bạc không rỉ; tiếp đạn yểm trợ đêm sói tập kích, nâng tổng súng tiêu chuẩn lên 18 khẩu cùng 19 tinh hạch mới | Mở rộng năng lực vũ khí tầm xa và tích lũy năng lượng chiến tranh |

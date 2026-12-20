@@ -102,6 +102,8 @@ Kalvin lặng lẽ bước tới một bước, đưa tay đón lấy chiếc ba
 
 "Ở đây không còn thuế của nhà Palace nữa, ông Gorm. Ông vào Trạm Xá uống bát súp nóng nghỉ ngơi cho ấm chân trước đi. Xưởng Rèn Đông của chúng cháu đang rất cần một đôi tay lão luyện hướng dẫn mấy đứa nhỏ mài thép đen đấy."
 
+![Đoàn người tị nạn tiến qua cổng đá phiến đen Pháo đài Ashen Hold, nơi Kalvin và Rumy đón ông lão thợ rèn tật chân Gorm từ làng Palace năm xưa](assets/images/chuong_45.jpg)
+
 Ông lão thợ rèn tật chân nhìn chàng thiếu niên giờ đã trở thành một vị Lãnh chúa uy nghi trước bức tường đá phiến đen hùng vĩ, giọt nước mắt ấm nóng lăn dài qua gò má chằng chịt nếp nhăn. Phía trên tường thành cao phía sau lưng họ, năm vệ binh áo xám cầm trên tay năm khẩu Hỏa Thương Thép Đen mới tinh đứng gác thẳng tắp dưới những bông tuyết nhẹ bay.
 
 Chỉ trong vòng hai mươi tám ngày kể từ buổi tối đầu tiên tiến vào vùng đất chết với ba trăm tám mươi sáu miệng ăn co ro chờ chết, **dân số Pháo đài Ashen Hold đã chính thức vượt mốc 444 cư dân tự do** (chưa tính tù binh lao động của Garrick và Harken).

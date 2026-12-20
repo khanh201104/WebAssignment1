@@ -26,7 +26,7 @@ const NOVELS = [
   },
 ];
 
-const ASSET_VERSION = '20261220_03';
+const ASSET_VERSION = '20261220_04';
 
 function escapeHtml(str) {
   if (str === null || str === undefined) return '';

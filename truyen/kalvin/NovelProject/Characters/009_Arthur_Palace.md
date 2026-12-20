@@ -39,10 +39,10 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-### Trạng thái hiện tại (Chương 28)
-- Tuổi: 18 tuổi (Tính đến Mùa đông năm 942 Lịch Roland).
-- Tình trạng sinh mệnh: Khỏe mạnh nhưng tâm lý cay cú, phẫn uất tột cùng.
-- Vị trí hiện tại: Ký túc xá viền vàng, Học viện Hoàng gia Leicester.
+### Trạng thái hiện tại (Chương 55)
+- Tuổi: 19 tuổi (Tháng 3 năm 943 lịch Roland — vừa qua sinh nhật 05/02/943).
+- Tình trạng sinh mệnh: Gương mặt hốc hác đầy oán hận; **cánh tay phải mang băng nẹp da cứng**, di chứng yếu lực sau cú quật của Băng Cốt Ma Hùng ở Rừng Sương Muối.
+- Vị trí hiện tại: Lâu đài Tử tước Palace.
 - Học lực / Đẳng cấp: Học viên năm 2 Phân viện Kỵ sĩ; thủ lĩnh nhóm quý tộc học viện thân nhà Vane.
 
 ### Đánh giá mối quan hệ
@@ -60,3 +60,4 @@
 - Chương 31: Tháp canh sụp đổ, gãy tay phải, bị Băng Cốt Ma Hùng áp sát; quỳ lạy van xin trong sự nhục nhã tột cùng; được Kalvin bắn mù mắt ma thú cứu mạng; sụp đổ hoàn toàn tinh thần và tôn nghiêm quý tộc. Trở thành nhân chứng sống của vụ bê bối.
 - Chương 32: Bị quân y Cấm Vệ cố định cánh tay gãy trong đau đớn và nhục nhã; trơ mắt nhìn Toby và nhóm học viên xám vạch trần tội ác ép người vào chỗ chết; bị áp giải về kinh thành chờ xét xử kỷ luật, tinh thần hoàn toàn tan vỡ.
 - Chương 33: Bị áp giải về Đại Sảnh Đường, nghe phán quyết đình chỉ học và bị điều tra hình sự; ngất xỉu vì nhục nhã và sợ hãi, đánh mất hoàn toàn vị thế người thừa kế kiêu hãnh của Nhà Palace.
+- Chương 52: Âm trầm thù hận trong sảnh lạnh Lâu đài Palace với cánh tay phải nẹp da yếu lực; thúc đẩy cha mình dốc canh bạc cuối cùng liên minh cùng nhà Vane đánh Manchester.

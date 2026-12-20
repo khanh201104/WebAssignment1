@@ -7,7 +7,7 @@
     ],
     "author": "Antigravity & User",
     "genre": "High Fantasy, Seinen Light Novel, Quản trị lãnh địa, Học viện quý tộc",
-    "total_chapters": 50,
+    "total_chapters": 55,
     "description": "Câu chuyện về Kalvin Palace, đứa con hoang bị khinh rẻ của gia tộc Tử tước Palace. Bằng trí tuệ sắc bén, khả năng kiểm soát ma lực vi mô phi thường và tình bạn sinh tử cùng Roy và Rumy, cậu từng bước vượt qua nghịch cảnh để tự tay đúc nên vương miện của riêng mình."
   },
   "chapters": [
@@ -459,7 +459,7 @@
       "full_title": "Chương 45: DÒNG NGƯỜI ĐẾN TỪ BÃO TUYẾT VÀ TIẾNG SÚNG THỬ ĐẦU TIÊN",
       "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
       "word_count": 3715,
-      "has_illustrations": false
+      "has_illustrations": true
     },
     {
       "id": 46,
@@ -509,6 +509,56 @@
       "full_title": "Chương 50: TIẾNG MÓNG NGỰA TRONG SƯƠNG SỚM VÀ ÁNH LỬA PHƯƠNG BẮC",
       "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
       "word_count": 3657,
+      "has_illustrations": true
+    },
+    {
+      "id": 51,
+      "number": 51,
+      "slug": "chap51",
+      "title": "LÒ GỐM TRÊN ĐẤT TRO VÀ THẤU KÍNH MỘT TRĂM HAI MƯƠI BƯỚC",
+      "full_title": "Chương 51: LÒ GỐM TRÊN ĐẤT TRO VÀ THẤU KÍNH MỘT TRĂM HAI MƯƠI BƯỚC",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3862,
+      "has_illustrations": true
+    },
+    {
+      "id": 52,
+      "number": 52,
+      "slug": "chap52",
+      "title": "PHONG THƯ ĐEN TẠI DINH HẦU TƯỚC VÀ BÓNG TỐI LÂU ĐÀI PALACE",
+      "full_title": "Chương 52: PHONG THƯ ĐEN TẠI DINH HẦU TƯỚC VÀ BÓNG TỐI LÂU ĐÀI PALACE",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3605,
+      "has_illustrations": true
+    },
+    {
+      "id": 53,
+      "number": 53,
+      "slug": "chap53",
+      "title": "BƯỚC CHÂN KHÍ HUYẾT VÀ BÍ MẬT CỦA DÒNG SUỐI MẶN",
+      "full_title": "Chương 53: BƯỚC CHÂN KHÍ HUYẾT VÀ BÍ MẬT CỦA DÒNG SUỐI MẶN",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3631,
+      "has_illustrations": true
+    },
+    {
+      "id": 54,
+      "number": 54,
+      "slug": "chap54",
+      "title": "BẦY SÓI ĐÓI CUỐI ĐÔNG VÀ ĐÊM THỬ LỬA THÁP CANH TÂY BẮC",
+      "full_title": "Chương 54: BẦY SÓI ĐÓI CUỐI ĐÔNG VÀ ĐÊM THỬ LỬA THÁP CANH TÂY BẮC",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3578,
+      "has_illustrations": true
+    },
+    {
+      "id": 55,
+      "number": 55,
+      "slug": "chap55",
+      "title": "THỊT SÓI ĐẦU XUÂN, LÁ CỜ XÁM VÀ BÓNG CỜ TRÊN CHÂN ĐÈO",
+      "full_title": "Chương 55: THỊT SÓI ĐẦU XUÂN, LÁ CỜ XÁM VÀ BÓNG CỜ TRÊN CHÂN ĐÈO",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3504,
       "has_illustrations": true
     }
   ]

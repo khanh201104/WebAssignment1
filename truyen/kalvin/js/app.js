@@ -97,7 +97,7 @@
   const READING_WPM = 220; // Tốc độ đọc trung bình tiếng Việt (từ/phút)
   const DEFAULT_PREFS = { theme: 'sepia', font: 'font-serif', fontSize: 18, lineHeight: 1.8, readerWidth: 780 };
   const THEME_COLORS = { sepia: '#ede7d9', dark: '#131316', light: '#fafaf8' };
-  const DATA_VERSION = '20261220_03';
+  const DATA_VERSION = '20261220_04';
   const CUSTOM_STORAGE_KEY = 'kalvin_custom_chapters';
   const isTouchDevice = window.matchMedia('(hover: none)').matches;
   let appReady = false;

@@ -43,7 +43,7 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 50)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 55)
 
 - **Tuổi**: 17 tuổi (Tháng 1 năm 943 lịch Roland).
 - **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Chỉ huy quân sự Lãnh địa Manchester.
@@ -52,7 +52,7 @@
 - **Địa vị xã hội / Danh hiệu**: "Kỵ Sĩ Viền Xám", Tổng chỉ huy cận chiến Pháo đài Ashen Hold.
 - **Tài sản đứng tên**: Thanh Trọng Kiếm Sắt Đen dài 5 thước nặng 36 cân (tích hợp rune chấn động lõi kép); bộ giáp da nai gia cố vảy thép đen; hạn ngạch lương thực và quặng sắt Cấm Vệ.
 - **Năng lực / Kỹ năng**:
-  - *Khí Huyết Chiến Đấu (Võ sĩ Tam tinh đỉnh phong)*: Bọc Khí nâu đỏ bao phủ toàn bộ vũ khí và cơ bắp, bộc phát sức mạnh cơ bắp nghiền nát giáp sắt.
+  - *Khí Huyết Chiến Đấu (Chạm ngưỡng Tứ tinh sơ kỳ)*: Vận hành Khí nâu đỏ thành vòng tuần hoàn kín theo chỉ dẫn vi mô của Kalvin, tăng vọt sức bền chiến đấu dài hạn mà vẫn giữ uy lực phá giáp cực đại.
   - *Kiếm thuật Trọng Kiếm Phá Giáp*: Nắm bắt chuyển động của trọng kiếm 36 cân, kết hợp sóng chấn động rune chém đứt khối đá cẩm thạch dày hai thước.
 - **Tình trạng hôn nhân & Con cái**: Độc thân.
 - **Mạng lưới quan hệ nhân vật**:
@@ -85,3 +85,4 @@
 | Ch.38-40 | Diệt tổ 7 Bọ Cạp Tro Đá dưới Hầm Mỏ Cổ; tay không thắng Bram cùng 4 cựu binh đào ngũ, chém đôi tảng đá băng, tuyển chọn và huấn luyện dẫn Khí cơ bản cho 50 thanh niên bản địa hợp nhất thành 80 vệ binh chính quy | Chính thức nắm quyền thống lĩnh Đội Vệ Binh Tro Tàn |
 | Ch.41-45 | Dẫn đội đào đá vôi phấn và hỗ trợ chặn bắt Owen; cùng Bram khảo sát đường mòn sườn Đông Đèo Tuyết Rơi; dẫn đội trinh sát bí mật tới Hẻm Đá Khô chứng kiến tận mắt giao dịch sắt rèn Vane–Noxus, thoát khỏi Khuyển Săn Băng và mang về thẻ bài sắt; hội ngộ ông lão thợ rèn Gorm quê nhà | Khẳng định bản lĩnh trinh sát và chỉ huy thực chiến xuất sắc |
 | Ch.46-50 | Bắt sống mật thám Kaelen đêm 28/01; chỉ huy dựng xong 2 chòi gác đường mòn săn dê cổ cùng đội Garrick (gắn kết lòng tin sau vụ cứu Neil); hộ tống Kalvin đối đầu Đại úy Vorn trên Cầu Đá Băng; được Đại úy Brandon khen ngợi phong thái chỉ huy trưởng thành | Nâng tầm vai trò tướng chỉ huy tiền phương của Manchester |
+| Ch.53-55 | Lĩnh ngộ vòng Khí tuần hoàn kín chạm ngưỡng Tứ tinh sơ kỳ; chém gục Sói Tuyết Đầu Đàn cấp 4 bảo vệ nhà kính và Rumy đêm 03/03; kéo lá cờ Tro Tàn & Ngọn Lửa đầu tiên lên đỉnh tháp canh Tây Bắc | Đột phá thực lực tiền phương sẵn sàng nghênh chiến quân Vane–Palace |

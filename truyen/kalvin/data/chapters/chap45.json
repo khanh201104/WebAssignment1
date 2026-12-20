@@ -5,7 +5,13 @@
   "full_title": "Chương 45: DÒNG NGƯỜI ĐẾN TỪ BÃO TUYẾT VÀ TIẾNG SÚNG THỬ ĐẦU TIÊN",
   "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
   "word_count": 3715,
-  "illustrations": [],
+  "illustrations": [
+    {
+      "url": "assets/images/chuong_45.jpg",
+      "caption": "Đoàn người tị nạn tiến qua cổng đá phiến đen Pháo đài Ashen Hold, nơi Kalvin và Rumy đón ông lão thợ rèn tật chân Gorm từ làng Palace năm xưa",
+      "position": "inline"
+    }
+  ],
   "elements": [
     {
       "type": "break",
@@ -210,6 +216,11 @@
     {
       "type": "paragraph",
       "text": "\"Ở đây không còn thuế của nhà Palace nữa, ông Gorm. Ông vào Trạm Xá uống bát súp nóng nghỉ ngơi cho ấm chân trước đi. Xưởng Rèn Đông của chúng cháu đang rất cần một đôi tay lão luyện hướng dẫn mấy đứa nhỏ mài thép đen đấy.\""
+    },
+    {
+      "type": "image",
+      "url": "assets/images/chuong_45.jpg",
+      "caption": "Đoàn người tị nạn tiến qua cổng đá phiến đen Pháo đài Ashen Hold, nơi Kalvin và Rumy đón ông lão thợ rèn tật chân Gorm từ làng Palace năm xưa"
     },
     {
       "type": "paragraph",

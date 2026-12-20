@@ -39,10 +39,10 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-### Trạng thái hiện tại (Chương 50)
-- Tuổi: 30 tuổi (Tháng 2 năm 943 lịch Roland).
+### Trạng thái hiện tại (Chương 55)
+- Tuổi: 31 tuổi (Tháng 3 năm 943 lịch Roland — vừa qua sinh nhật ngày 03/03/943).
 - Tình trạng sinh mệnh: Sung mãn, khỏe mạnh.
-- Vị trí hiện tại: Đang trên đường hộ tống từ Pháo đài Ashen Hold quay về Cung Điện Mùa Đông (kinh thành Leicester).
+- Vị trí hiện tại: Cung Điện Mùa Đông (kinh thành Leicester), hộ tống Celine ứng phó tình hình Quốc vương hôn mê sâu.
 - Chức vụ / Trọng trách: Đại úy Cấm Vệ Quân; trực tiếp nhận lệnh từ Công chúa Celine lập chốt bảo vệ quân sự bí mật cho xưởng nghiên cứu của Kalvin và Finn.
 
 ### Đánh giá mối quan hệ

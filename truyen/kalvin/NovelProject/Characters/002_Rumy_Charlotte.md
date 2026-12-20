@@ -44,7 +44,7 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 50)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 55)
 
 - **Tuổi**: 15 tuổi (Tháng 1 năm 943 lịch Roland).
 - **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Trụ cột y tế và nông nghiệp Lãnh địa Manchester.
@@ -89,3 +89,4 @@
 | Ch.38-40 | Thành lập Trạm Xá Tro Tàn, pha chế Dung dịch Thanh Phế kết hợp Thánh Căn cứu sống bé Mina và hơn 20 thợ mỏ bệnh nặng (bị thư ký lưu đày Owen thoáng thấy ánh sáng); thuần dưỡng khử đắng thành công mẻ rễ Hắc Tinh đầu tiên bằng nước địa nhiệt | Trở thành trụ cột y tế và lương thực bền vững của Manchester |
 | Ch.41-45 | Báo động mối nghi ngờ về Owen giúp Kalvin chặn đứng lá thư mật báo gửi Giáo khu phía Nam; cùng lão Garret và Kalvin trung hòa đất tro axit bằng bột đá vôi phấn, ươm thành công 38 mầm rễ Hắc Tinh trong nhà kính đá phiến mái da dầu; phụ trách khám sàng lọc cách ly y tế 3 ngày cho 58 dân tị nạn mới | Thiết lập nền nông nghiệp nhà kính mùa đông và quy trình y tế kiểm dịch chuyên nghiệp |
 | Ch.46-50 | Chăm sóc trẻ nhỏ và cụ già khu cách ly xóa tan nỗi sợ bị bán nô lệ; mở lớp học chữ Roland nhỏ cho bé Mina và trẻ vùng đất chết tại nhà ăn tập thể; kiểm định độ sạch mẻ muối trắng kết tinh; thu hoạch lứa rễ Hắc Tinh đầu tiên (42 cân tươi) làm bánh nướng đãi toàn pháo đài | Củng cố nền tảng văn hóa, giáo dục, y tế và an ninh lương thực tại Ashen Hold |
+| Ch.54-55 | Giữ cửa nhà kính giữa đêm bầy Sói Tuyết tập kích (được Roy kịp thời giải cứu); cùng các phụ nữ di dân kinh thành chăm sóc 7 vệ binh bị thương bằng nước muối tự kết tinh, xóa sạch khoảng cách người cũ–mới; cùng thợ dệt may lá cờ đầu tiên của Manchester | Trở thành trung tâm gắn kết tinh thần toàn bộ 516 cư dân |
