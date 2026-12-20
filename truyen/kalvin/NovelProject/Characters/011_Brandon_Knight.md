@@ -39,10 +39,10 @@
 
 ## 🔄 Thuộc tính biến động (Cập nhật sau mỗi chương)
 
-### Trạng thái hiện tại (Chương 28)
-- Tuổi: 30 tuổi (Tính đến Mùa đông năm 942 Lịch Roland).
+### Trạng thái hiện tại (Chương 50)
+- Tuổi: 30 tuổi (Tháng 2 năm 943 lịch Roland).
 - Tình trạng sinh mệnh: Sung mãn, khỏe mạnh.
-- Vị trí hiện tại: Chốt giữ tại Tầng Hầm Số Bảy và Cung Điện Mùa Đông.
+- Vị trí hiện tại: Đang trên đường hộ tống từ Pháo đài Ashen Hold quay về Cung Điện Mùa Đông (kinh thành Leicester).
 - Chức vụ / Trọng trách: Đại úy Cấm Vệ Quân; trực tiếp nhận lệnh từ Công chúa Celine lập chốt bảo vệ quân sự bí mật cho xưởng nghiên cứu của Kalvin và Finn.
 
 ### Đánh giá mối quan hệ
@@ -57,3 +57,5 @@
 - Chương 28: Dẫn theo 10 Cấm Vệ Quân có mặt kịp thời tại Tầng Hầm Số Bảy, rút lệnh bài Hoàng gia xua đuổi Giáo sư Varner và đám lính gác của nhà Vane; chính thức thiết lập trạm gác 24/7 bảo vệ xưởng vũ khí.
 - Chương 29 - 33: Báo tin khẩn về kỳ khảo hạch Rừng Sương Muối; hộ tống Công chúa Celine vào rừng thu giữ tang vật và áp giải Varner, Julian, Arthur ra phiên điều trần Đại Sảnh Đường.
 - Chương 34: Cùng Đại tá Gerald tại Cục Quân Nhu chuẩn bị 15 xe ngựa bọc sắt, 60 ngựa Bắc cảnh và bốc xếp toàn bộ vật tư chiến lược cho đoàn lữ hành của Kalvin xuất phát đi Manchester.
+- Chương 44: Mang mật thư chim ưng của Kalvin từ Trạm Số 4 báo cho Celine tại Thư Phòng Bạch Ngọc và nhận lệnh mật chuẩn bị đoàn di dân gửi lên phương Bắc.
+- Chương 50: Dẫn 20 kỵ sĩ Cấm Vệ Quân hộ tống 7 xe quân nhu cùng 22 gia đình di dân (72 người) ép Đại úy Vorn dỡ rào Cầu Đá Băng; trực tiếp chứng kiến Ashen Hold hồi sinh ngoạn mục, bàn giao đồng thau/thấu kính/mật thư của Celine và tiếp nhận 10 nòng súng thép đen tinh luyện đầu tiên cùng bản sao chứng cứ Hẻm Đá Khô mang về kinh thành.

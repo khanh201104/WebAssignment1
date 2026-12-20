@@ -44,14 +44,14 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 45)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 50)
 
 - **Tuổi**: 17 tuổi (Tháng 1 năm 943 lịch Roland).
 - **Học niên / Giai đoạn**: Đã rời Học viện Hoàng gia Leicester / Trụ cột kiến thiết Lãnh địa Manchester.
 - **Nghề nghiệp / Thân phận**: Nam tước Độc Lập Manchester / Lãnh chúa chính thức được gần 400 cư dân Ashen Hold thừa nhận.
 - **Tổ chức / Thế lực trực thuộc**: Lãnh địa Manchester (Ashen Hold) / Đồng minh chiến lược của Quân đoàn Cấm Vệ (Phe Công chúa Celine).
 - **Địa vị xã hội / Danh hiệu**: "Nam tước Độc Lập", "Lãnh chúa Ashen Hold", "Thủ khoa toàn khóa Học viện Leicester".
-- **Tài sản đứng tên**: Pháo đài Ashen Hold cùng 32 ngôi nhà đá đã thông sưởi ngầm địa nhiệt và 3 gian nhà kính rễ Hắc Tinh; bể tuyển rửa quặng 3 tầng tại Hầm Mỏ Cổ Phía Bắc; Xưởng Rèn Đông (đã hoàn thiện 5 khẩu Hỏa Thương Thép Đen tiêu chuẩn đầu tiên); Trạm Xá Tro Tàn; Ấn Tín Nam Tước; Mật Lệnh Thông Hành ngọc lam; kho đồng đỏ/muối tinh giao dịch từ Halden; **thẻ bài giao nhận sắt đen đóng ấn kép Hắc Tùng–Noxus**; hơn 444 cư dân tự do (bao gồm 58 dân tị nạn mới và ông lão thợ rèn Gorm); khăn tay hoa cúc kỷ vật của mẹ Elena.
+- **Tài sản đứng tên**: Pháo đài Ashen Hold cùng tháp canh Tây Bắc vừa xây mới, 32+ ngôi nhà đá sưởi ngầm, 3 gian nhà kính rễ Hắc Tinh; xưởng kết tinh muối địa nhiệt (12,5 cân muối sạch/ngày); 2 chòi gác đường mòn sườn Đông Đèo Tuyết Rơi; Xưởng Rèn Đông (14 khẩu Hỏa Thương Thép Đen tiêu chuẩn + 800+ đạn); 3 thùng đồng thau tinh luyện & 2 hòm thấu kính quang học từ Celine; thẻ sắt gốc đóng ấn kép Hắc Tùng–Noxus; **hơn 516 cư dân tự do**; khăn tay hoa cúc kỷ vật của mẹ Elena.
 - **Năng lực / Kỹ năng**:
   - *Vi mô Ma Lực (Micro-Mana Control)*: Cấp độ vi mô tuyệt đối, điều khiển các phân tử năng lượng không cần niệm chú (Silent Casting).
   - *Thuật thức Cấu trúc & Giả kim*: Thành thạo thiết kế mạch rune 3 chiều, cân bằng ứng suất ma lực nội tại (Internal Mana Stress), hợp kim Sắt Đen - Đồng Thau.
@@ -91,3 +91,5 @@
 | Ch.38-40 | Diệt tổ Bọ Cạp Tro Đá, khám phá sông địa nhiệt và vỉa Quặng Đen nguyên sinh; khắc van 37 chu kỳ khai thông hệ thống sưởi ngầm 32 nhà đá; nhận lời thề quy phục của lão Garret và toàn dân; nhận báo cáo trinh sát Vane và đường buôn lậu sắt sang Noxus | Chính thức làm chủ Ashen Hold, chuyển sang giai đoạn phát triển công nghiệp quân sự & phòng ngự Đèo Tuyết Rơi |
 | Ch.41-43 | Giải mã vết nứt nòng súng thép đen, dựng bể tuyển rửa quặng; thu phục công binh tù binh Garrick; hóa giải âm mưu mật báo của Owen; khảo sát đường mòn săn dê cổ sườn Đông Đèo Tuyết Rơi; mặc cả cùng lái buôn Halden bằng Đá Ấm Tro Tàn & phát hiện lệnh phong tỏa muối/đồng của nhà Vane | Củng cố nền móng công nghiệp - thương mại và phòng thủ chiều sâu |
 | Ch.44-45 | Nhận thẻ bài sắt bằng chứng Vane–Noxus từ Roy; tiếp nhận 58 dân tị nạn (hội ngộ ông lão thợ rèn Gorm), dân số vượt mốc 444 người; nghiệm thu lô 5 khẩu Hỏa Thương Thép Đen tiêu chuẩn xuyên giáp 8 ly ở cự ly 60 bước | Giữ át chủ bài chính trị & hoàn tất vũ khí tiêu chuẩn đầu tiên của Manchester |
+| Ch.46-48 | Bắt giữ 2 mật thám Kaelen nhờ Owen phát hiện; thiết kế và chạy thành công chảo kết tinh muối 3 ngăn bằng nhiệt thừa (12,5 cân/ngày) hóa giải bẫy muối của nhà Vane; hoàn tất 2 chòi gác đường mòn sườn Đông | Khép kín chuỗi tự chủ lương thực - muối - phòng ngự |
+| Ch.49-50 | Đấu trí không đổ máu trên Cầu Đá Băng bẻ gãy khí thế Đại úy Vorn bằng lệnh bài ngọc lam, túi muối và tên Hẻm Đá Khô; đón Brandon cùng 72 di dân (dân số vượt 516), giao 10 nòng súng thép đen đầu tiên thực thi Khế ước Tháp Chuông Đen; khánh thành tháp canh Tây Bắc | Đưa Ashen Hold vượt qua mùa đông, sẵn sàng trước cơn bão mùa xuân 943 |

@@ -1,7 +1,7 @@
 # DANH MỤC NHÂN VẬT & SƠ ĐỒ QUAN HỆ (CHARACTERS MASTER INDEX)
 
 > **Dự án:** Biên Niên Sử Tro Tàn: Kalvin Palace  
-> **Cập nhật lần cuối:** Sau Chương 45  
+> **Cập nhật lần cuối:** Sau Chương 50  
 > **Cơ sở dữ liệu thẻ độc lập:** `/NovelProject/Characters/*.md`
 
 ---
@@ -29,7 +29,9 @@
 | **Phụ** | **Owen** | Cựu thư ký lưu đày phía Nam | Hành chính Ashen Hold | Bị bắt quả tang mật báo Lugunica | Chuyển làm thư ký sổ sách dưới giám sát của Toby (Ch.39–42) | Phụ |
 | **Phụ** | **Garrick** | Cựu sĩ quan biên phòng / Chỉ huy lính đánh thuê | Tù binh cải tạo Hẻm Răng Sói | Ký khế ước lao động xây bể tuyển quặng | Phụ trách tổ công binh 24 tù binh (Ch.35, 41) | Phụ |
 | **Phụ** | **Halden** | Lái buôn tự do Thị trấn Sắt | Thương nhân độc lập | Đối tác đầu tiên mua Đá Ấm Tro Tàn | Giữ quyền bán lẻ 30 viên Đá Ấm, tiết lộ tin phong tỏa muối (Ch.43) | Phụ |
-| **Phụ** | **Ông lão Gorm** | Thợ rèn già tật chân làng Palace | Dân tị nạn / Cố vấn Xưởng Rèn Đông | Ân nhân cũ ném sắt vụn cho Kalvin thuở nhỏ | Mới gia nhập Ashen Hold cùng 58 dân tị nạn (Ch.45) | Phụ |
+| **Phụ** | **Ông lão Gorm** | Thợ rèn già tật chân làng Palace | Cố vấn Xưởng Rèn Đông | Ân nhân cũ ném sắt vụn cho Kalvin thuở nhỏ | Phối hợp Finn tái chế thép đen rèn cuốc/nòng súng (Ch.45–50) | Phụ |
+| **Phụ** | **Kaelen** | Mật thám phường Hắc Tùng (nhà Vane) | Tù nhân biệt giam | Bị Owen bóc trần trong khu cách ly | Khai ra kế hoạch phong tỏa Cầu Đá Băng của Vorn (Ch.46) | Phụ |
+| **Phụ** | **Đại úy Vorn** | Sĩ quan chỉ huy 80 kỵ binh nhà Vane | Phe quý tộc bảo thủ | Đối đầu ngoại giao trên Cầu Đá Băng | Bị Brandon ép mở rào; gửi chim ưng đen báo Hầu tước Vane (Ch.48–50) | Phụ |
 
 ---
 

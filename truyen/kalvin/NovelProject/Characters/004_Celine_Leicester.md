@@ -40,7 +40,7 @@
 
 ---
 
-## 🔄 Thuộc tính biến động (Cập nhật sau Chương 45)
+## 🔄 Thuộc tính biến động (Cập nhật sau Chương 50)
 
 - **Tuổi**: 19 tuổi (Tháng 1 năm 943 lịch Roland — vừa qua sinh nhật ngày 05/01/943).
 - **Học niên / Giai đoạn**: Đã hoàn thành chương trình quân sự hoàng gia / Chỉ huy tối cao phe Cấm Vệ kinh thành.
@@ -74,3 +74,4 @@
 | Ch.33 | Dẫn Cấm Vệ Quân mang tang vật ra Đại Sảnh Đường, cùng Gerald vạch trần âm mưu mưu sát trước Hội Đồng Giám Hiệu; ngầm hỗ trợ Kalvin tiếp nhận chiếu chỉ Nam tước Độc Lập Manchester và kích hoạt điều lệ di dân | Củng cố đòn bẩy chính trị tại kinh thành, bảo đảm quyền tự trị quân sự độc lập cho Kalvin |
 | Ch.34 | Chỉ đạo Cục Quân Nhu quy đổi 5.400 vàng vật tư giá gốc cho Kalvin; hội đàm trên đỉnh Tháp Chuông Đen, trao Ấn Tín Nam Tước & Mật Lệnh Thông Hành miễn thuế, tiết lộ tình báo Noxus cấu kết phe Đại Hoàng tử và nhận bản thiết kế Hỏa Thương Ma Đạo Kiểu 1 | Thiết lập Khế ước Tháp Chuông Đen; sở hữu bản vẽ súng ma đạo trang bị cho Cấm Vệ Quân |
 | Ch.44 | Nhận mật thư chim ưng từ Kalvin qua Trạm Số 4 (Marcus) giữa lúc Quốc vương ngất xỉu và phe Đại Hoàng tử/Vane ép chia quyền Cấm Vệ; ra lệnh bí mật kiểm toán sổ xuất kho của phường thương hội Hắc Tùng và gom 20 gia đình thợ thủ công kèm đồng thau, thấu kính sẵn sàng gửi lên Manchester cuối tháng Hai | Siết chặt liên minh Bắc–Nam trước thềm cơn bão chính biến mùa xuân 943 |
+| Ch.50 | Cử Đại úy Brandon dẫn 20 Cấm Vệ Quân hộ tống 22 gia đình di dân (72 người) cùng đồng thau, thấu kính quang học vượt rào Vane lên Manchester; nhận lại lô 10 nòng súng thép đen đầu tiên, 500 đạn và bản sao chứng cứ Hẻm Đá Khô; gửi mật thư cảnh báo Quốc vương khó qua xuân 943 | Hoàn tất đợt trao đổi đầu tiên của Khế ước Tháp Chuông Đen |

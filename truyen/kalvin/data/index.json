@@ -7,7 +7,7 @@
     ],
     "author": "Antigravity & User",
     "genre": "High Fantasy, Seinen Light Novel, Quản trị lãnh địa, Học viện quý tộc",
-    "total_chapters": 45,
+    "total_chapters": 50,
     "description": "Câu chuyện về Kalvin Palace, đứa con hoang bị khinh rẻ của gia tộc Tử tước Palace. Bằng trí tuệ sắc bén, khả năng kiểm soát ma lực vi mô phi thường và tình bạn sinh tử cùng Roy và Rumy, cậu từng bước vượt qua nghịch cảnh để tự tay đúc nên vương miện của riêng mình."
   },
   "chapters": [
@@ -460,6 +460,56 @@
       "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
       "word_count": 3715,
       "has_illustrations": false
+    },
+    {
+      "id": 46,
+      "number": 46,
+      "slug": "chap46",
+      "title": "NGÀY THỨ BA TRONG KHU CÁCH LY VÀ BÓNG MA TRONG DÒNG NGƯỜI",
+      "full_title": "Chương 46: NGÀY THỨ BA TRONG KHU CÁCH LY VÀ BÓNG MA TRONG DÒNG NGƯỜI",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3752,
+      "has_illustrations": true
+    },
+    {
+      "id": 47,
+      "number": 47,
+      "slug": "chap47",
+      "title": "MÙI SẮT NÓNG, LƯỠI CUỐC THÉP ĐEN VÀ BÀI HỌC CỦA NHỮNG BÀN TAY",
+      "full_title": "Chương 47: MÙI SẮT NÓNG, LƯỠI CUỐC THÉP ĐEN VÀ BÀI HỌC CỦA NHỮNG BÀN TAY",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3666,
+      "has_illustrations": true
+    },
+    {
+      "id": 48,
+      "number": 48,
+      "slug": "chap48",
+      "title": "CHÒI GÁC TRÊN ĐƯỜNG DÊ VÀ CHẢO MUỐI TRONG SƯƠNG MÙ",
+      "full_title": "Chương 48: CHÒI GÁC TRÊN ĐƯỜNG DÊ VÀ CHẢO MUỐI TRONG SƯƠNG MÙ",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3566,
+      "has_illustrations": true
+    },
+    {
+      "id": 49,
+      "number": 49,
+      "slug": "chap49",
+      "title": "CUỘC ĐỐI MẶT TRÊN CẦU BĂNG VÀ ĐÒN PHẢN CÔNG KHÔNG ĐỔ MÁU",
+      "full_title": "Chương 49: CUỘC ĐỐI MẶT TRÊN CẦU BĂNG VÀ ĐÒN PHẢN CÔNG KHÔNG ĐỔ MÁU",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3553,
+      "has_illustrations": true
+    },
+    {
+      "id": 50,
+      "number": 50,
+      "slug": "chap50",
+      "title": "TIẾNG MÓNG NGỰA TRONG SƯƠNG SỚM VÀ ÁNH LỬA PHƯƠNG BẮC",
+      "full_title": "Chương 50: TIẾNG MÓNG NGỰA TRONG SƯƠNG SỚM VÀ ÁNH LỬA PHƯƠNG BẮC",
+      "arc": "Arc 3: Manchester – Pháo Đài Của Tro Tàn",
+      "word_count": 3657,
+      "has_illustrations": true
     }
   ]
 }
