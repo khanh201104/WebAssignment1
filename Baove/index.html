@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sổ Tay Bảo Vệ TV3 — SmartRoom Mini (IT4735)</title>
+  <meta name="description" content="Sách tương tác học nhanh chi tiết kỹ thuật, mã nguồn, bảo mật, kiểm thử và liên kết 4 thành viên của TV3 trong dự án IoT SmartRoom Mini (IT4735 - HUST)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Reading progress hairline -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Mobile sidebar backdrop -->
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <!-- Left Chapter Rail (Book Navigation) -->
+  <aside id="sidebar" class="sidebar" aria-label="Mục lục sổ tay">
+    <div class="sidebar-brand">
+      <div class="brand-badge">IT4735</div>
+      <div class="brand-meta">
+        <div class="brand-title">SmartRoom Mini</div>
+        <div class="brand-sub">Sổ tay tương tác • TV3 (PM &amp; Backend)</div>
+      </div>
+      <button id="sidebar-close" class="icon-btn mobile-only" aria-label="Đóng mục lục">✕</button>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-row">
+        <span class="progress-label">Tiến độ ôn tập</span>
+        <span id="overall-progress-pct" class="progress-value">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="overall-progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+      <div class="progress-stats">
+        <span id="stat-chapters">0/11 chương</span>
+        <span id="stat-cards">0 thẻ thuộc</span>
+        <span id="stat-quiz">Quiz: —</span>
+      </div>
+    </div>
+
+    <button id="sidebar-search-btn" class="sidebar-search-btn" type="button">
+      <span class="search-icon">⌕</span>
+      <span>Tìm nhanh code, lỗi, Q&amp;A...</span>
+      <kbd>Ctrl K</kbd>
+    </button>
+
+    <nav id="chapter-nav" class="chapter-nav"></nav>
+
+    <div class="sidebar-footer">
+      <div class="legend-mini">
+        <span class="legend-item"><span class="dot tv1"></span>TV1 Biên</span>
+        <span class="legend-item"><span class="dot tv2"></span>TV2 Mạng</span>
+        <span class="legend-item"><span class="dot tv3"></span>TV3 Bạn</span>
+        <span class="legend-item"><span class="dot tv4"></span>TV4 Web</span>
+      </div>
+      <button id="reset-progress-btn" class="link-reset" type="button">Đặt lại tiến độ học</button>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="main-shell">
+    <!-- Top Sticky Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Mở mục lục">☰</button>
+        <div class="breadcrumb">
+          <span id="crumb-part" class="crumb-part">Phần I</span>
+          <span class="crumb-sep">/</span>
+          <span id="crumb-title" class="crumb-title">Bìa &amp; Toàn cảnh 5 phút</span>
+        </div>
+        <span id="crumb-time" class="time-pill">⏱ ~3 phút</span>
+      </div>
+      <div class="topbar-right">
+        <button id="cram-toggle" class="pill-btn" type="button" title="Ẩn chữ dài, chỉ giữ ý cốt lõi &amp; con số cần nhớ">
+          <span>⚡</span>
+          <span class="btn-label">Ôn gấp</span>
+        </button>
+        <button id="search-toggle" class="pill-btn" type="button" title="Tìm kiếm toàn văn (Ctrl+K)">
+          <span>⌕</span>
+          <span class="btn-label">Tìm</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Đổi chế độ Sáng/Tối" title="Đổi giao diện Sáng / Tối">☾</button>
+      </div>
+    </header>
+
+    <!-- Book Pages Container -->
+    <main id="content" class="content" tabindex="-1">
+      <article id="chapter-view" class="chapter-view"></article>
+
+      <!-- Bottom Chapter Action Bar -->
+      <footer id="chapter-footer" class="chapter-footer">
+        <button id="prev-chapter-btn" class="nav-card prev" type="button">
+          <span class="nav-dir">← Chương trước</span>
+          <span id="prev-chapter-label" class="nav-label">—</span>
+        </button>
+
+        <button id="mark-read-btn" class="mark-read-btn" type="button">
+          <span id="mark-read-icon">○</span>
+          <span id="mark-read-text">Đánh dấu đã nắm vững</span>
+        </button>
+
+        <button id="next-chapter-btn" class="nav-card next" type="button">
+          <span class="nav-dir">Chương tiếp →</span>
+          <span id="next-chapter-label" class="nav-label">—</span>
+        </button>
+      </footer>
+
+      <div class="colophon">
+        SmartRoom Mini — IT4735 (SoICT – HUST) • Sổ tay tự học &amp; bảo vệ đồ án cho <strong>Thành viên 3 (PM, Backend, Bảo mật &amp; QA)</strong> • Đóng gói ngoại tuyến, <strong>không chứa mật khẩu / token / khóa riêng</strong>.
+      </div>
+    </main>
+  </div>
+
+  <!-- Global Search Modal (Ctrl+K) -->
+  <div id="search-modal" class="modal-overlay" hidden aria-modal="true" role="dialog" aria-label="Tìm kiếm toàn sổ tay">
+    <div class="modal-card search-modal-card">
+      <div class="search-input-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="search-input" type="search" placeholder="Gõ từ khóa: PKCS#8, 8883, ebf0a59, Rule Chain, 403, KB-2, TBEL, TTL..." autocomplete="off" />
+        <button id="search-close" class="kbd-btn" type="button">ESC</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-overlay" hidden aria-modal="true" role="dialog" aria-label="Phóng to ảnh minh chứng">
+    <div class="modal-card lightbox-card">
+      <div class="lightbox-head">
+        <div>
+          <span id="lightbox-badge" class="badge tv3">M1</span>
+          <h3 id="lightbox-title">—</h3>
+        </div>
+        <button id="lightbox-close" class="icon-btn" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-foot">
+        <p id="lightbox-caption"></p>
+        <div id="lightbox-points" class="lightbox-points"></div>
+        <div class="lightbox-nav">
+          <button id="lightbox-prev" class="pill-btn" type="button">← Ảnh trước</button>
+          <span id="lightbox-counter" class="muted"></span>
+          <button id="lightbox-next" class="pill-btn" type="button">Ảnh tiếp →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Glossary Popover -->
+  <div id="glossary-popover" class="glossary-popover" hidden role="tooltip">
+    <div class="gp-head">
+      <strong id="gp-term"></strong>
+      <button id="gp-close" class="gp-close" type="button" aria-label="Đóng">✕</button>
+    </div>
+    <p id="gp-def"></p>
+    <div id="gp-context" class="gp-context"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/deep_dive.js"></script>
+  <script src="js/diagrams.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
