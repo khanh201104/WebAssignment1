@@ -11,6 +11,16 @@
   const STORAGE_THEME = 'kalvin_theme';
   const NOVELS = [
     {
+      id: 'namngo',
+      title: 'Nam Ngô quốc sử',
+      href: 'nam_ngo/',
+      lastChapterKey: 'namngo_last_read_chapter',
+      progressKey: 'namngo_progress',
+      lastReadAtKey: 'namngo_last_read_at',
+      btnLabelId: 'namngo-btn-label',
+      btnContinueId: 'namngo-btn-continue',
+    },
+    {
       id: 'kalvin',
       title: 'Biên Niên Sử Tro Tàn',
       href: 'kalvin/',

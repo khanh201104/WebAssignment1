@@ -99,7 +99,7 @@
     <section class="shelf" id="shelf" aria-labelledby="shelf-title">
       <div class="shelf-head">
         <h2 id="shelf-title">Tủ truyện</h2>
-        <p class="result-count" id="novel-count" role="status" aria-live="polite">2 bộ truyện</p>
+        <p class="result-count" id="novel-count" role="status" aria-live="polite">3 bộ truyện</p>
       </div>
 
       <div class="toolbar">
@@ -123,6 +123,7 @@
           <button type="button" class="chip is-active" data-tag="all" aria-pressed="true">Tất cả</button>
           <button type="button" class="chip" data-tag="Giả tưởng" aria-pressed="false">Giả tưởng</button>
           <button type="button" class="chip" data-tag="Sử thi" aria-pressed="false">Sử thi</button>
+          <button type="button" class="chip" data-tag="Dã sử" aria-pressed="false">Dã sử</button>
           <button type="button" class="chip" data-tag="Ma pháp" aria-pressed="false">Ma pháp</button>
           <button type="button" class="chip" data-tag="Huyền bí" aria-pressed="false">Huyền bí</button>
           <button type="button" class="chip" data-tag="Esports" aria-pressed="false">Esports</button>
@@ -132,6 +133,23 @@
       </div>
 
       <div class="cards" id="cards">
+
+        <article class="card" data-title="Nam Ngô quốc sử" data-author="Quốc Khánh" data-tags="Giả tưởng, Sử thi, Dã sử">
+          <div class="card-media">
+            <img src="nam_ngo/minh-hoa/chuong-02.png" width="506" height="506" loading="lazy" alt="">
+            <span class="badge">Đang ra</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="nam_ngo/">Nam Ngô quốc sử</a></h3>
+            <p class="card-author">Quốc Khánh</p>
+            <ul class="card-tags" aria-label="Thể loại"><li>Giả tưởng</li><li>Sử thi</li><li>Dã sử</li></ul>
+            <p class="card-summary">Ngày các tướng về Vạn Tân chia đất thưởng công, kho thành còn hai mươi ngày gạo. Bên kia sông, một đứa trẻ mười tuổi sắp phải trao lại giang sơn.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" id="namngo-btn-continue" href="nam_ngo/chap1/"><span id="namngo-btn-label">Đọc ngay</span></a>
+              <a class="btn btn-ghost" href="nam_ngo/#chapter-list">Mục lục 5 chương</a>
+            </div>
+          </div>
+        </article>
 
         <article class="card"
                  data-title="Biên Niên Sử Tro Tàn: Kalvin Palace"
@@ -234,12 +252,13 @@
       </p>
       <nav class="footer-links" aria-label="Liên kết chân trang">
         <a href="kalvin/">Biên Niên Sử Tro Tàn</a>
+        <a href="nam_ngo/">Nam Ngô quốc sử</a>
         <a href="lol_esport_career/">Đường Giữa Tuyệt Đối</a>
         <a href="../">Trang chủ cá nhân</a>
       </nav>
     </div>
   </footer>
 
-  <script src="js/app.js?v=20261112_02"></script>
+  <script src="js/app.js?v=namngo_01"></script>
 </body>
 </html>

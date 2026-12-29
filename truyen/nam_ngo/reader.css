@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+:root{--bg:#f6f0e2;--ink:#31291f;--red:#92391e;--line:#cdbfa6;--size:1.21rem}
+:root[data-theme=light]{--bg:#fff;--ink:#222;--line:#ddd}
+:root[data-theme=dark]{--bg:#191c1b;--ink:#e3e0d5;--red:#f0b58c;--line:#46483f;color-scheme:dark}
+body{margin:auto;max-width:52rem;padding:0 clamp(1.2rem,4vw,3.5rem) 4rem;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a,button{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+nav,.tools,.toc a{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+nav,.toc a{justify-content:space-between;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+button{font:inherit;font-size:.92rem;cursor:pointer;background:none;border:1px solid var(--line);padding:.45rem .7rem;border-radius:.4rem}
+header{text-align:center;margin:3.5rem auto 2.6rem}
+small{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--red)}
+h1,h2,.toc a,.story,.intro{font-family:Literata,Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(2.25rem,7vw,3.8rem);line-height:1.2;margin:.35em auto}
+.story,.intro{font-size:var(--size);line-height:1.92;overflow-wrap:anywhere}
+.story p{margin:.95em 0}
+.star{text-align:center;color:var(--red);font-size:1.5em}
+img{display:block;max-width:100%;height:auto;margin:2.1rem auto;border-radius:.3rem}
+figure{margin:2.4rem 0}
+.end{margin-top:3rem;border-top:1px solid var(--line);font-weight:600}
+.toc a{font-size:1.25rem}
+.toc span{color:var(--ink);font:normal .9rem system-ui}
+.cover{display:grid;grid-template-columns:2fr 3fr;gap:2rem;align-items:center;margin:2.5rem auto}
+.cover img{margin:0}
+.cover h1{font-size:clamp(2.2rem,5vw,3rem)}
+.start{display:inline-block;background:var(--red);color:var(--bg);padding:.65rem 1.1rem;border-radius:.35rem}
+@media(max-width:620px){.cover{display:block;text-align:center}.cover img{width:72%;margin:1.6rem auto}.tools{gap:.3rem}header{margin-top:2.3rem}:root{--size:1.14rem}}
+@media print{nav,button{display:none}img{max-height:45vh;width:auto}}
