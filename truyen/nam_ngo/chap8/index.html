@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" id="meta-theme-color" content="#ede7d9">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tủ Truyện">
+  <link rel="manifest" href="../../assets/site.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/icon-180.png">
+  <link rel="icon" type="image/png" href="../../assets/icon-192.png">
+  <link rel="stylesheet" href="../../assets/reader.css">
+  <title>Chương 8: Đếm thuyền, đếm người - Nam Ngô quốc sử</title>
+  <meta name="description" content="Người đầu tiên đến lĩnh lương thuyền Vĩnh Tế tháng ấy là một bà lão lãng tai. Quan coi kho hỏi chồng bà làm gì trên thuyền, bà tưởng hỏi chồng bà hiện giờ …">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Chương 8: Đếm thuyền, đếm người - Nam Ngô quốc sử">
+  <meta property="og:description" content="Người đầu tiên đến lĩnh lương thuyền Vĩnh Tế tháng ấy là một bà lão lãng tai. Quan coi kho hỏi chồng bà làm gì trên thuyền, bà tưởng hỏi chồng bà hiện giờ …">
+
+  <!-- Google Fonts: Literata, Inter, Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css?v=vi10">
+  <style>
+    /* Critical Mobile Layout & Anti-Cache Fallbacks */
+    html {
+      width: 100%;
+      max-width: 100vw;
+    }
+    body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+    .app-header {
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      max-width: 100vw !important;
+      height: 52px !important;
+      z-index: 1000 !important;
+      box-sizing: border-box !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      -webkit-transform: translateZ(0) !important;
+      transform: translateZ(0) !important;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color var(--transition-normal), border-color var(--transition-normal) !important;
+      will-change: transform;
+    }
+    .app-header.header-hidden {
+      transform: translateY(-100%) !important;
+      -webkit-transform: translateY(-100%) !important;
+    }
+    #progress-bar-container {
+      position: absolute !important;
+      bottom: -1px !important;
+      top: auto !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      height: 3px !important;
+      z-index: 1001 !important;
+      pointer-events: none !important;
+    }
+    .reader-container {
+      padding-top: 76px !important;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+    }
+    .floating-dock {
+      position: fixed !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      max-width: 100vw !important;
+      min-height: 48px !important;
+      height: auto !important;
+      box-sizing: border-box !important;
+      z-index: 1000 !important;
+      border-radius: 0 !important;
+      border-top: 1px solid var(--border-color) !important;
+      border-left: none !important;
+      border-right: none !important;
+      border-bottom: none !important;
+      box-shadow: 0 -2px 14px rgba(0, 0, 0, 0.12) !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 4px !important;
+      padding: 4px 8px !important;
+      padding-bottom: max(6px, env(safe-area-inset-bottom, 0px)) !important;
+      -webkit-transform: translateZ(0) !important;
+      transform: translateZ(0) !important;
+    }
+    .floating-dock {
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color var(--transition-normal) !important;
+      will-change: transform;
+    }
+    .floating-dock.dock-hidden {
+      transform: translateY(110%) !important;
+      -webkit-transform: translateY(110%) !important;
+    }
+    .dock-btn {
+      flex: 1 1 0 !important;
+      max-width: 76px !important;
+      height: 52px !important;
+      min-width: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 3px !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .reader-container {
+      padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+    .settings-panel {
+      position: fixed !important;
+      bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+      left: 12px !important;
+      right: 12px !important;
+      margin: 0 auto !important;
+      max-width: 360px !important;
+      z-index: 1050 !important;
+      -webkit-transform: translateZ(0) !important;
+      transform: translateZ(0) !important;
+    }
+    .toast {
+      position: fixed !important;
+      bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+      left: 16px !important;
+      right: 16px !important;
+      margin: 0 auto !important;
+      z-index: 2000 !important;
+    }
+  </style>
+</head>
+<body class="theme-sepia font-serif" data-novel-base=".." data-initial-chapter="8">
+
+  <!-- Minimal Top Header -->
+  <header class="app-header">
+    <div class="header-left">
+      <a href="../../" id="btn-back-shelf" class="btn-icon" aria-label="Về danh sách truyện" title="Về danh sách truyện">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </a>
+      <button id="btn-toggle-menu" class="btn-icon" aria-label="Mục lục chương" title="Mục lục">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <div class="header-novel-info">
+        <span class="header-novel-title" id="header-novel-title">Nam Ngô quốc sử</span>
+        <span class="header-chapter-badge" id="header-chapter-badge">Chương 8</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <span class="header-progress" id="header-progress" title="Tiến độ chương">0%</span>
+      <button id="btn-open-publish" class="btn-publish" title="Đăng chương mới">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+        </svg>
+        <span class="btn-text">Đăng chương</span>
+      </button>
+    </div>
+
+    <!-- Reading Progress Bar gắn ở đáy header -->
+    <div id="progress-bar-container">
+      <div id="progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Bottom Action Dock (Cố định sát mép dưới cùng trang web) -->
+  <aside class="floating-dock" id="floating-dock" aria-label="Thanh công cụ phía dưới">
+    <!-- 1. Previous Chapter (<<) -->
+    <button class="dock-btn" id="dock-btn-prev" title="Chương trước (<<)" aria-label="Chương trước">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="11 19 2 12 11 5 11 19"></polygon>
+        <polygon points="22 19 13 12 22 5 22 19"></polygon>
+      </svg>
+      <span class="dock-label">Trước</span>
+    </button>
+
+    <!-- 2. Home / Table of Contents (🏠) -->
+    <button class="dock-btn" id="dock-btn-home" title="Mục lục chương" aria-label="Mục lục">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="8" y1="6" x2="21" y2="6"></line>
+        <line x1="8" y1="12" x2="21" y2="12"></line>
+        <line x1="8" y1="18" x2="21" y2="18"></line>
+        <circle cx="3.5" cy="6" r="1"></circle>
+        <circle cx="3.5" cy="12" r="1"></circle>
+        <circle cx="3.5" cy="18" r="1"></circle>
+      </svg>
+      <span class="dock-label">Mục lục</span>
+    </button>
+
+    <!-- 3. Reading Settings (A) -->
+    <button class="dock-btn" id="dock-btn-settings" title="Tùy chỉnh hiển thị" aria-label="Cài đặt đọc">
+      <span class="dock-letter-a">Aa</span>
+      <span class="dock-label">Hiển thị</span>
+    </button>
+
+    <!-- 4. Novel Info (ℹ️) -->
+    <button class="dock-btn" id="dock-btn-info" title="Thông tin truyện" aria-label="Thông tin truyện">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+      </svg>
+      <span class="dock-label">Giới thiệu</span>
+    </button>
+
+    <!-- 5. Bookmark (🔖) -->
+    <button class="dock-btn" id="dock-btn-bookmark" title="Đánh dấu trang" aria-label="Đánh dấu trang" aria-pressed="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/>
+      </svg>
+      <span class="dock-label">Lưu</span>
+    </button>
+
+    <!-- 6. Next Chapter (>>) -->
+    <button class="dock-btn" id="dock-btn-next" title="Chương tiếp theo" aria-label="Chương tiếp theo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <polygon points="13 19 22 12 13 5 13 19"></polygon>
+        <polygon points="2 19 11 12 2 5 2 19"></polygon>
+      </svg>
+      <span class="dock-label">Sau</span>
+    </button>
+  </aside>
+
+  <!-- Reading Customization Panel (Popup nổi lên trên thanh dock dưới cùng) -->
+  <div id="settings-panel" class="settings-panel hidden" role="dialog" aria-label="Tùy chỉnh hiển thị">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="settings-group">
+      <label class="settings-label">Chế độ màu</label>
+      <div class="theme-buttons">
+        <button class="btn-theme sepia active" data-theme="sepia" title="Giấy Cũ (Sepia dịu mắt)">Giấy Cũ</button>
+        <button class="btn-theme light" data-theme="light" title="Chế độ Sáng">Sáng</button>
+        <button class="btn-theme dark" data-theme="dark" title="Chế độ Đêm (OLED)">Đêm</button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <label class="settings-label">Kiểu chữ</label>
+      <div class="font-buttons">
+        <button class="btn-font active" data-font="font-serif">Có chân (Serif)</button>
+        <button class="btn-font" data-font="font-sans">Không chân (Sans)</button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <div class="settings-slider-header">
+        <label class="settings-label">Cỡ chữ</label>
+        <span id="font-size-val">18px</span>
+      </div>
+      <div class="font-size-controls">
+        <button id="btn-font-decrease" class="btn-size" aria-label="Giảm cỡ chữ">A-</button>
+        <input type="range" id="font-size-slider" min="14" max="28" step="1" value="18">
+        <button id="btn-font-increase" class="btn-size" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <div class="settings-slider-header">
+        <label class="settings-label">Giãn dòng</label>
+        <span id="line-height-val">1.8</span>
+      </div>
+      <input type="range" id="line-height-slider" min="1.4" max="2.4" step="0.1" value="1.8">
+    </div>
+
+    <div class="settings-group settings-group-width">
+      <div class="settings-slider-header">
+        <label class="settings-label">Độ rộng trang</label>
+        <span id="reader-width-val">Chuẩn</span>
+      </div>
+      <div class="width-buttons">
+        <button class="btn-width" data-width="680">Gọn</button>
+        <button class="btn-width active" data-width="780">Chuẩn</button>
+        <button class="btn-width" data-width="920">Rộng</button>
+      </div>
+    </div>
+
+    <button type="button" id="btn-reset-settings" class="btn-reset-settings">↺ Khôi phục mặc định</button>
+  </div>
+
+  <!-- Table of Contents Drawer (Mục lục trượt) -->
+  <aside id="drawer-menu" class="drawer-menu">
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <h2 class="drawer-title">Mục Lục Chương</h2>
+          <span class="drawer-meta" id="drawer-chapter-count">10 chương</span>
+        </div>
+        <button id="btn-drawer-bookmarks" class="btn-drawer-bookmarks" title="Dấu trang đã lưu">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+          <span>Dấu trang</span>
+        </button>
+        <button id="btn-close-drawer" class="btn-icon" aria-label="Đóng mục lục">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Quick Search -->
+      <div class="drawer-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-chapter-input" placeholder="Tìm kiếm chương...">
+      </div>
+
+      <!-- Chapter Navigation List by Arc -->
+      <div id="drawer-chapter-list" class="drawer-chapter-list">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Drawer Footer Actions -->
+      <div class="drawer-footer">
+        <button id="btn-drawer-add-chap" class="btn-secondary w-full">
+          ✍️ Đăng thêm chương mới
+        </button>
+        <button id="btn-drawer-export" class="btn-link" title="Sao lưu dữ liệu JSON">
+          💾 Tải dữ liệu sao lưu (.json)
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Reader Container -->
+  <main class="reader-container" id="reader-container">
+    <!-- Chapter Header -->
+    <header class="chapter-header" id="chapter-header">
+      <h1 class="main-novel-title" id="main-novel-title">Nam Ngô quốc sử</h1>
+      <h2 class="main-chapter-title" id="main-chapter-title">CHƯƠNG 8: ĐẾM THUYỀN, ĐẾM NGƯỜI</h2>
+
+      <!-- Meta line -->
+      <div class="chapter-meta-bar">
+        <a href="#comments-section" class="meta-link" id="meta-comments-link">0 Bình luận</a>
+        <span class="meta-separator">-</span>
+        <span id="chapter-word-count">1.425 từ</span>
+        <span class="meta-separator">-</span>
+        <span id="chapter-read-time">~6 phút đọc</span>
+        <span class="meta-separator">-</span>
+        <span id="chapter-arc-name">Quyển I · Thái Tổ · Hai anh em giữ nước · Khai Bình năm thứ mười</span>
+      </div>
+    </header>
+
+    <!-- Chapter Content Body -->
+    <article class="chapter-content" id="chapter-content">
+      <p>Người đầu tiên đến lĩnh lương thuyền Vĩnh Tế tháng ấy là một bà lão lãng tai. Quan coi kho hỏi chồng bà làm gì trên thuyền, bà tưởng hỏi chồng bà hiện giờ ở đâu, bèn vui vẻ thưa rằng chôn sau chùa, dưới gốc sung.</p>
+      <p>Quan coi kho lập tức sai đóng cửa.</p>
+      <p>Bấy giờ là ngày cuối tháng Chín, năm Khai Bình thứ mười. Ngoài cửa kho Thanh Khê có tám mươi sáu người đàn bà đứng chờ lĩnh gạo, phần đông đã đi từ canh tư. Nghe tiếng then gỗ sập xuống, người nào người nấy đều quay lại nhìn một cái gánh hàng bánh đúc ở cuối hàng.</p>
+      <p>Chủ gánh đặt đòn xuống, thở dài.</p>
+      <p>— Tôi đã bảo các bà đừng cho mẹ tôi đi đầu.</p>
+      <p class="scene-break">❖ ❖ ❖</p>
+      <p>Mười năm trước, khi Phạm Duy Thành thuận để các bến nộp thuế theo ngạch cũ, sổ thuế bến Thanh Khê chép mỗi năm có bốn trăm mười hai lượt thuyền buôn qua cửa. Nay đếm riêng những thuyền chở chum đựng mắm đã gần đủ số ấy.</p>
+      <p>Thế tử Minh Kính về đây từ đầu tháng Tám. Chàng thuê một căn gác trông xuống bến, đem theo hai viên thư lại, một người đếm thuyền vào, một người đếm thuyền ra. Đến hôm thứ năm, người đếm thuyền vào bị đau mắt, Kính phải ngồi thay.</p>
+      <p>Chưa hết buổi, chàng trông thấy một chiếc thuyền có vết vá hình tai chó đi vào ba lần.</p>
+      <p>Kính cho gọi chủ thuyền lên hỏi. Người ấy đang ngủ trong khoang, nghe lệnh hớt hải chạy lên gác, hai má còn in vết chiếu.</p>
+      <p>— Sớm nay tôi chở chum vào. Trưa chở mắm ra. Có một bận thôi, xin điện hạ tra lại.</p>
+      <p>Kính trỏ xuống bến. Chiếc tai chó thứ tư đang lừ lừ trôi qua.</p>
+      <p>Chủ thuyền nhìn theo, bật cười.</p>
+      <p>— Ôi chao, cái ấy ở xưởng cụ Chuyên! Cụ mua được cả cây gỗ cong, xẻ theo chạc. Thuyền nào thủng bên hông mà đưa đến cụ, cụ cũng cứ thế đóng vào.</p>
+      <p>Kính giở sổ ra. Người đau mắt lấy làm đắc ý lắm, bởi suốt bốn ngày trước chàng vẫn chê anh ta làm việc chậm, đếm một thuyền lại còn tẩn mẩn ghi cả màu sơn ở mắt thuyền.</p>
+      <p>Từ hôm ấy, thế tử cho ghi thêm tên người cầm lái.</p>
+      <p>Đến khi so với sổ nhà Bùi, số thuyền hai bên đếm chỉ chênh nhau có bảy chiếc. Chàng đã tính phải mất cả mùa thu để truy tìm khoản tiền thuế bị giấu. Nào ngờ cậu ruột Hải Lăng vương là Bùi Khắc Dụ sai mở toang mấy gian chứa sổ, để mặc chàng muốn lấy quyển nào thì lấy.</p>
+      <p>Chỗ rắc rối nằm ở các khoản chi.</p>
+      <p>Bến bỏ tiền khơi lạch, nuôi lính giữ đài, sắm dầu đốt đèn cho thuyền đêm. Bến còn trả công người chôn xác vô thừa nhận tấp vào bờ. Từ đầu sổ đến cuối sổ, việc nào cũng có tên người đứng ra lĩnh. Lớn nhất là khoản nuôi mười một thuyền quân đang tuần ngoài biển.</p>
+      <p>Trong số ấy, thế tử nhận ra bốn chiếc đã chìm trước mắt em trai mình.</p>
+      <p class="scene-break">❖ ❖ ❖</p>
+      <p>Cửa kho vừa đóng, viên lại giữ sổ đã lẻn ra lối sau đi mời Bùi Khắc Dụ. Hai người cùng về tới nơi thì Minh Kính đang ngồi ăn bánh đúc trên nóc một cái thùng đựng trấu. Chàng ăn đến tấm thứ ba. Chị hàng bánh ngồi bên cạnh thong thả đếm tiền.</p>
+      <p>— Bà cụ lúc nãy đâu? — Dụ hỏi.</p>
+      <p>— Mẹ tôi vào trong kia rồi.</p>
+      <p>— Ai cho vào?</p>
+      <p>— Ông ấy.</p>
+      <p>Chị hàng bánh trỏ đầu đòn gánh sang người đang ăn. Khắc Dụ vội cúi chào.</p>
+      <p>Kính nuốt nốt miếng bánh, hỏi mượn bàn tính của ông.</p>
+      <p>— Vĩnh Tế, ba mươi sáu tay chèo, hai lái, một bếp, một người giữ dây neo. Bốn mươi suất. Mỗi tháng bên cậu lĩnh đủ chứ?</p>
+      <p>— Đủ.</p>
+      <p>— Dẫn bà cụ lại đây.</p>
+      <p>Bà lão lãng tai được dìu đến. Trên tay bà cầm cái bị con, trong bị có lưng đấu gạo. Kính rút ở thắt lưng ra một thanh tre, cắm xuống gạo, lấy móng tay bấm dấu. Chàng giơ thanh tre cho Khắc Dụ xem.</p>
+      <p>— Còn thiếu hơn nửa. Đã cho người chết ăn lương, sao đến phần người chết cũng bớt?</p>
+      <figure><img src="../minh-hoa/chuong-08.png" alt="Minh Kính đối sổ cùng Bùi Khắc Dụ ở kho Thanh Khê" style="max-width:100%"></figure>
+      <p>Khắc Dụ gẩy lên bàn tính bốn mươi hạt. Đoạn ông xin viên coi kho đọc tên từng người đến lĩnh. Đọc hết một tên, ông hạ một hạt. Đến tên thứ bốn mươi mốt, bàn tay ông cứ để ngửa trên bàn.</p>
+      <p>Còn mười chín người nữa.</p>
+      <p>Chết cùng lính thuyền Vĩnh Tế đêm ấy có phu khuân hòm, thợ bịt đáy, hai vợ chồng bán cơm ở chân đài lửa cùng mấy người ngủ nhờ dưới ghe. Cũng như các bận trước, bến rút phần bốn mươi người chia cho cả những nhà có người làm thuê chết trận.</p>
+      <p>— Còn thiếu nữa. — Kính nói. — Sáu mươi người chia bốn mươi suất, sao mẹ chị đây chỉ được ngần ấy?</p>
+      <p>Khắc Dụ chậm rãi kéo bàn tính về.</p>
+      <p>— Điện hạ tính khoản này giỏi hơn tôi. Xin cứ cho cân thử một bao từ vựa nhà Đỗ đem xuống.</p>
+      <p>Bao đầu thiếu ba cân. Bao thứ hai thiếu bốn. Bao thứ ba đem ra, thằng bé coi cân phải lấy cả hai chân đạp lên mép bàn cân bên kia mới kéo nổi cái móc sắt ra khỏi lớp gạo đóng bánh ở đáy.</p>
+      <p>Chiều ấy lôi ra được mười bảy cái đáy bao đã ngấm nước, sáu chiếc đấu bị đẽo sâu lòng để khi thu thì đong nhiều, cùng một quyển sổ nợ của quán rượu đầu bến. Trong sổ có tên cả viên lại giữ kho lẫn thằng bé coi cân.</p>
+      <p>Mặt trời xế đến mái nhà đối diện, chị hàng bánh đúc nhìn cái gánh đã bán hết sạch từ bao giờ, bỗng dưng sợ quá lén gọi mẹ ra về.</p>
+      <p>Ở đầu hàng bên kia, một người đàn bà đã ngồi chờ từ sáng.</p>
+      <p class="scene-break">❖ ❖ ❖</p>
+      <p>Mận dẫn theo con gái lớn và một thằng bé năm tuổi. Con gái chị nay mười bảy, cao hơn mẹ nửa đầu, cái vết mực chàm sau tai đã nhạt đi, trời lạnh mới hiện lên xanh mờ mờ.</p>
+      <p>Viên coi kho bực mình vì bị giữ suốt ngày, giằng lấy thẻ trong tay chị.</p>
+      <p>— Lại thuyền Vĩnh Tế! Người chết đã bốn năm còn ăn lương mãi đến bao giờ?</p>
+      <p>Mận đẩy hai con đến trước bàn cân.</p>
+      <p>— Ông xem đứa nào giống người chết thì ông cứ gạch đi cho tôi.</p>
+      <p>Thằng nhỏ tưởng người ta sắp cân mình thật, vội trút mớ ốc trong túi áo vào tay chị nó.</p>
+      <p>Kính nhìn hồi lâu mới nhận ra người đàn bà năm xưa túm vạt áo mình lau chuông.</p>
+      <p>— Bậc đá ngoài ngòi bây giờ còn chứ?</p>
+      <p>— Bẩm, nhà con đem về đóng cầu giặt rồi. Còn ruộng thì nhà con vẫn chờ.</p>
+      <p>Chị đặt một túi vải lên bàn. Bên trong có hơn năm mươi que tre, mỗi que khía một vạch dài, có que lại khía thêm vài vạch ngắn.</p>
+      <p>Từ ngày chồng chết, cứ lĩnh gạo về Mận lại mượn đấu nhà hàng xóm đong lại. Tháng nào thiếu một bát chị khía một vạch ngắn. Chị không biết chữ, chỉ nhớ mùa nhãn năm kia thiếu nhiều nhất. Tháng ấy Trịnh Bé lên cơn sốt, thầy lang dặn phải cho ăn cháo trắng, chị đành đem đôi hoa tai đổi gạo.</p>
+      <p>Khắc Dụ nhặt lấy một que, đưa lại gần cửa.</p>
+      <p>— Điện hạ có thể cho người về làng hỏi. Ở Đông Trạch chẳng ai tin cái đấu nhà hàng xóm đâu. Nhà ấy bán bánh đấy.</p>
+      <p>— Thì cho mang cả cái đấu lên đây. — Kính nói.</p>
+      <p>Mận toan quỳ xuống cảm tạ. Thế tử ngăn lại.</p>
+      <p>— Ta cũng phải nói trước với chị. Hết năm nay, thuyền đã chìm thì sổ quân phải gạch.</p>
+      <p>— Thế tháng Giêng tới con xếp hàng bên cửa nào?</p>
+      <p>Kính không đáp được.</p>
+      <p>Sau lưng chàng có người lên tiếng.</p>
+      <p>— Vẫn cửa này. Cứ bảo ta cho phép.</p>
+      <p>Hải Lăng vương đi suốt từ ngoài nắng vào, chiếc áo vải ướt đẫm dính bết vào lưng. Trên vai vương vác một cái đấu cũ. Mận nhận ra ngay vết hàn bằng thiếc ông Chuyên làm hộ nhà hàng xóm.</p>
+      <p>— Chú về làng ấy làm gì? — Kính hỏi.</p>
+      <p>— Bà bán bánh ở đầu bến là em dâu nhà bán bánh ở Đông Trạch. Lúc anh ăn đến miếng thứ hai, người ta đã cho thằng cháu chạy đi tìm em rồi.</p>
+      <p>Uy đặt đấu xuống giữa hai anh em.</p>
+      <p>— Lệnh giữ tên người chết là em ra. Có cả chữ ký. Anh muốn xem thì tối đến chỗ em.</p>
+      <p class="scene-break">❖ ❖ ❖</p>
+      <p>Tối ấy thế tử nhận được tờ biểu của các chủ bến xin giao hẳn quyền thu thuế cửa biển cho Hải Lăng vương, để quân có lương, dân có chỗ trông cậy. Dưới tên Bùi Khắc Dụ có một cái dấu hình hai móc câu quay lưng vào nhau.</p>
+      <p>Minh Kính châm đèn, soi kỹ. Đúng dấu nhà họ Đỗ.</p>
+      <p>Chàng cho mời Hoài Tín.</p>
+      <p>— Lần này anh có đi vắng nữa không?</p>
+      <p>Tín lắc đầu.</p>
+      <p>— Chính tay anh đóng. Em về thưa với cô, cô muốn từ mặt anh cũng được. Thuyền họ Đỗ đi ngoài khơi, hễ dựng cờ gọi cứu, người đến là thằng Uy. Bốn năm nay anh đem sổ tiền thuyền chết đắm đến gõ cửa Hộ tào, em thử hỏi hộ anh có ai đến chưa.</p>
+      <p>Kính gấp tờ biểu, nhét vào tay áo, một mình đi bộ xuống nơi em trai đóng quân.</p>
+      <p>Đến quán nước dựng trên nền sinh từ cũ, chàng dừng chân gọi một bát. Bà chủ nhận ra khách, đón lấy đồng tiền chàng đưa rồi với tay định xóa món nợ trên cùng.</p>
+      <p>— Khoan, bà ơi. — Kính bảo. — Của ai nấy trả.</p>
+      <p>Đêm ấy đèn nhà thủy trại sáng đến tận canh năm. Hai bên chỉ thỏa thuận được một việc. Từ tháng Giêng, ngày đầu tháng phát gạo, trước cửa kho phải treo cái đấu mẫu bằng đồng để ai cũng có thể đến đong lại.</p>
+      <p>Những người vợ lính vẫn lĩnh lương dưới tên chồng. Mỗi kỳ phát, trong sổ có thêm một hàng son do chính tay thế tử phê.</p>
+      <p>“Tạm cho một tháng.”</p>
+      <p>Hàng chữ ấy chép lại bảy mươi hai lần.</p>
+    </article>
+
+    <!-- End-of-chapter card (Đọc tiếp chương sau) -->
+    <section class="chapter-end-card" id="chapter-end-card" aria-live="polite"></section>
+
+    <!-- Bottom Navigation Controls -->
+    <nav class="chapter-nav-bottom" aria-label="Điều hướng chương">
+      <button id="btn-prev-chapter" class="btn-nav" title="Chương trước">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span>Chương trước</span>
+      </button>
+
+      <div class="chapter-select-wrap">
+        <select id="select-chapter-jump" class="select-chapter" aria-label="Chọn chương nhanh">
+          <!-- Populated by JS -->
+        </select>
+      </div>
+
+      <button id="btn-next-chapter" class="btn-nav btn-nav-primary" title="Chương tiếp theo">
+        <span>Chương sau</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Comments Section -->
+    <section class="comments-section" id="comments-section">
+      <div class="comments-header">
+        <h3 class="comments-title">
+          <span>💬 Bình Luận (<span id="comments-count">0</span>)</span>
+        </h3>
+      </div>
+
+      <!-- Add Comment Form -->
+      <form id="form-comment" class="comment-form">
+        <div class="form-row">
+          <input type="text" id="comment-author" placeholder="Tên của bạn..." required>
+        </div>
+        <div class="form-row">
+          <textarea id="comment-text" rows="3" placeholder="Chia sẻ cảm nghĩ của bạn về chương này..." required></textarea>
+        </div>
+        <div class="comment-form-actions">
+          <button type="submit" class="btn-primary btn-sm">Gửi bình luận</button>
+        </div>
+      </form>
+
+      <!-- Comments List -->
+      <div class="comments-list" id="comments-list">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Bottom Actions -->
+    <div class="reader-bottom-actions">
+      <button id="btn-scroll-top" class="btn-scroll-top" title="Cuộn lên đầu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+        <span>Lên đầu trang</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- Novel Info Modal (ℹ️) -->
+  <div id="info-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title">ℹ️ Thông Tin Tác Phẩm</h2>
+        <button id="btn-close-info-modal" class="btn-icon" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body-scroll">
+        <div class="info-section">
+          <h3 class="info-title">Nam Ngô quốc sử</h3>
+          <p>Quốc Khánh</p>
+          <div class="info-tags"><span class="info-tag">Giả tưởng</span><span class="info-tag">Dã sử</span></div>
+          <p class="info-desc">Phía nam Cửu Giang, nhà Phạm nhận lấy một giang sơn vừa qua nội chiến. Từ sân điện Vạn Tân tới bến đò Đông Trạch, từng đời người góp một dòng vào quốc sử.</p>
+          <a class="meta-link" href="../index.html#chapter-list">Xem mục lục Nam Ngô quốc sử</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bookmarks Modal (🔖) -->
+  <div id="bookmarks-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title">🔖 Dấu Trang Đã Lưu</h2>
+        <button id="btn-close-bookmarks-modal" class="btn-icon" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body-scroll">
+        <div id="bookmarks-list" class="bookmarks-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publish / Add Chapter Modal -->
+  <div id="publish-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title">✍️ Đăng Chương Mới</h2>
+        <button id="btn-close-publish-modal" class="btn-icon" aria-label="Đóng">&times;</button>
+      </div>
+
+      <form id="form-publish-chapter" class="publish-form">
+        <div class="form-row">
+          <div class="form-group flex-1">
+            <label for="input-chap-num">Số chương *</label>
+            <input type="number" id="input-chap-num" required min="1" value="11">
+          </div>
+          <div class="form-group flex-2">
+            <label for="input-chap-arc">Tập / Arc *</label>
+            <input type="text" id="input-chap-arc" list="arc-suggestions" required value="Quyển I · Thái Tổ · Hai anh em giữ nước">
+            <datalist id="arc-suggestions">
+              <option value="Quyển I · Thái Tổ · Hai anh em giữ nước">
+            </datalist>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="input-chap-title">Tiêu đề chương *</label>
+          <input type="text" id="input-chap-title" required placeholder="Ví dụ: Chuyến đò tháng Chạp">
+        </div>
+
+        <div class="form-group">
+          <label for="input-chap-content">Nội dung chương *</label>
+          <textarea id="input-chap-content" rows="12" required placeholder="Dán nội dung chương vào đây. Các đoạn văn cách nhau bằng một dòng trống."></textarea>
+        </div>
+
+        <!-- Illustrations Section in Publish Form -->
+        <div class="form-illustrations-box">
+          <div class="form-illustrations-header">
+            <h4>🖼️ Ảnh minh họa chương (Tùy chọn)</h4>
+            <button type="button" id="btn-add-illustration-row" class="btn-sm btn-outline">+ Thêm ảnh</button>
+          </div>
+          <div id="illustration-inputs-list" class="illustration-inputs-list">
+            <!-- Dynamically populated or added -->
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="btn-cancel-publish" class="btn-secondary">Hủy bỏ</button>
+          <button type="submit" class="btn-primary">🚀 Đăng & Đọc Ngay</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox for Chapter Illustrations -->
+  <div id="image-lightbox" class="lightbox-backdrop hidden" role="dialog" aria-modal="true">
+    <button id="btn-close-lightbox" class="lightbox-close" aria-label="Đóng xem ảnh">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Ảnh minh họa">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Scripts -->
+  <script src="../js/novel-index.js?v=vi10"></script>
+  <script src="../js/app.js?v=vi10"></script>
+  <script src="../js/publish.js?v=vi10"></script>
+</body>
+</html>
