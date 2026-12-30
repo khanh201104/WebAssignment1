@@ -6,6 +6,7 @@
 
 window.STUDY_DATA = {
   chapters: [
+    { id: "cheatsheet", num: "★", part: "Ôn nhanh trước giờ G", title: "Sheet Tóm Tắt Nhanh TV3", time: "2 phút" },
     { id: "overview", num: "01", part: "Phần I • Tổng quan", title: "Bìa & Toàn cảnh 5 phút", time: "3 phút" },
     { id: "links", num: "02", part: "Phần I • Tổng quan", title: "Kiến trúc & Liên kết 4 TV", time: "5 phút" },
     { id: "infra", num: "03", part: "Phần II • Giải phẫu TV3", title: "Docker & Chứng chỉ TLS", time: "5 phút" },

@@ -613,6 +613,56 @@ window.DIAGRAMS = (function () {
     `;
   }
 
+  // ------------------------------------------------------------------------
+  // 10. TV3 Runtime Data Flow Flowchart SVG (Quick Summary Sheet)
+  // ------------------------------------------------------------------------
+  function renderTV3PipelineSVG() {
+    const boxes = [
+      { x: 14, y: 54, w: 112, h: 78, fill: "var(--tv2-bg)", stroke: "var(--tv2)", tag: "ĐẦU VÀO", title: "TV2 • ESP32", l1: "MQTTS TLS 8883", l2: "JSON v1 + ts UTC" },
+      { x: 150, y: 54, w: 144, h: 78, fill: "var(--tv3-bg)", stroke: "var(--tv3)", tag: "CHẶNG 3.1", title: "Broker Netty", l1: "server.crt + PKCS#8", l2: "Token • Inactivity 20s" },
+      { x: 318, y: 54, w: 148, h: 78, fill: "var(--tv3-bg)", stroke: "var(--tv3-strong)", tag: "CHẶNG 3.2", title: "Rule #6 → #2 → #7", l1: "Switch • Validate JS", l2: "Chặn rác → #8 tb-logs" },
+      { x: 490, y: 54, w: 154, h: 78, fill: "var(--ok-bg)", stroke: "var(--ok)", tag: "CHẶNG 3.3", title: "#0 → #13 → Alarm", l1: "PostgreSQL tb-data", l2: "TTL 30d • MAJOR/CRIT" },
+      { x: 668, y: 54, w: 138, h: 78, fill: "var(--tv2-bg)", stroke: "var(--tv2)", tag: "CHẶNG 3.4", title: "Cổng 8080 JWT", l1: "401 / 403 / 200", l2: "WS /api/ws + REST" },
+      { x: 830, y: 54, w: 106, h: 78, fill: "var(--tv4-bg)", stroke: "var(--tv4)", tag: "ĐẦU RA", title: "TV4 • Web", l1: "UTC+7 • 100 pts", l2: "Alarm 5s • Ng.15s" }
+    ];
+    return `
+      <svg viewBox="0 0 950 226" role="img" aria-label="Sơ đồ tóm tắt luồng dữ liệu TV3 (3.1 đến 3.4)">
+        <defs>
+          <marker id="tv3f-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--tv3)"/>
+          </marker>
+          <marker id="tv3f-rev" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--tv4)"/>
+          </marker>
+          <marker id="tv3f-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--err)"/>
+          </marker>
+        </defs>
+        <text x="14" y="22" font-size="10.4" font-weight="800" letter-spacing="0.05em" fill="var(--tv3-strong)">LUỒNG UPLINK CHÍNH (RUNTIME — MỖI 5 GIÂY &amp; KHI TRẠNG THÁI ĐỔI)</text>
+        <rect x="142" y="34" width="672" height="114" rx="12" fill="none" stroke="var(--tv3)" stroke-width="1.4" stroke-dasharray="6 4" opacity="0.65"/>
+        <text x="478" y="47" text-anchor="middle" font-size="9" font-weight="700" fill="var(--tv3-strong)">PHẠM VI TV3 — Container smartroom_thingsboard (Docker Compose)</text>
+        ${boxes.map((b, i) => `
+          <rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="10" fill="${b.fill}" stroke="${b.stroke}" stroke-width="1.8"/>
+          <text x="${b.x + 10}" y="${b.y + 18}" font-size="8.7" font-weight="800" fill="${b.stroke}">${esc(b.tag)}</text>
+          <text x="${b.x + 10}" y="${b.y + 37}" font-size="11.4" font-weight="800" fill="var(--ink)">${esc(b.title)}</text>
+          <text x="${b.x + 10}" y="${b.y + 54}" font-size="9.5" fill="var(--ink-secondary)">${esc(b.l1)}</text>
+          <text x="${b.x + 10}" y="${b.y + 68}" font-size="9.2" font-family="var(--font-mono)" fill="var(--ink-muted)">${esc(b.l2)}</text>
+          ${i < boxes.length - 1 ? `<line x1="${b.x + b.w}" y1="93" x2="${boxes[i + 1].x - 2}" y2="93" stroke="var(--tv3)" stroke-width="2.2" marker-end="url(#tv3f-arr)"/>` : ""}
+        `).join("")}
+
+        <!-- Reject branch -->
+        <path d="M 392 132 L 392 158" fill="none" stroke="var(--err)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#tv3f-err)"/>
+        <rect x="274" y="160" width="236" height="24" rx="6" fill="var(--err-bg)" stroke="var(--err)" stroke-width="1"/>
+        <text x="392" y="176" text-anchor="middle" font-size="9.1" font-weight="700" fill="var(--err)">Sai miền/NaN → #8 tb-logs (bỏ qua DB)</text>
+
+        <!-- Reverse Downlink strip -->
+        <path d="M 883 132 L 883 200 L 70 200 L 70 134" fill="none" stroke="var(--tv4)" stroke-width="1.9" stroke-dasharray="6 3" marker-end="url(#tv3f-rev)"/>
+        <rect x="257" y="190" width="476" height="22" rx="6" fill="var(--surface)" stroke="var(--tv4-border)" stroke-width="1"/>
+        <text x="495" y="205" text-anchor="middle" font-size="9.6" font-weight="700" fill="var(--tv4-strong)">CHIỀU NGƯỢC: RPC → #5 (rpc/request/$id)  •  Ngưỡng SHARED_SCOPE → #13 + TV2 NVS</text>
+      </svg>
+    `;
+  }
+
   return {
     renderArchSVG,
     renderTlsHandshakeSVG,
@@ -623,6 +673,7 @@ window.DIAGRAMS = (function () {
     renderBurstChartSVG,
     renderEconChartSVG,
     renderRpcSequenceSVG,
-    renderCodeGraphSVG
+    renderCodeGraphSVG,
+    renderTV3PipelineSVG
   };
 })();

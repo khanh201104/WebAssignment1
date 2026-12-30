@@ -10,7 +10,7 @@
   const STORE_KEY = "smartroom_tv3_book_v1";
 
   const defaultState = {
-    chapter: "overview",
+    chapter: "cheatsheet",
     readChapters: [],
     masteredCards: [],
     quizAnswers: {},
@@ -155,9 +155,287 @@
   }
 
   const renderers = {
+    // ★ — TV3 Quick Summary Cheat Sheet (Strictly TV3, NO test/QA scripts)
+    cheatsheet() {
+      const setupFiles = [
+        {
+          file: ".env.example → .env",
+          tag: "Setup",
+          fn: "Biến môi trường cục bộ",
+          flow: "Nạp cổng 8080/8883, TTL 2592000s (30d), PW mạnh ≥12 ký tự vào Docker & Python.",
+          tip: "File .env thật bị .gitignore chặn, cấm commit."
+        },
+        {
+          file: ".gitignore",
+          tag: "Bảo vệ Git",
+          fn: "Danh sách loại trừ",
+          flow: "Chặn .env, .env.runtime, *.key, *.crt, *.srl, secrets.h, ca_cert.h, test.md.",
+          tip: "Giữ lịch sử Git 0 secret."
+        },
+        {
+          file: "backend/certs/gen_certs.ps1",
+          tag: "Setup • TLS",
+          fn: "Invoke-OpenSsl(), ca.ext, san.ext, pkcs8 -topk8 -nocrypt",
+          flow: "IP LAN → sinh Root CA (ca.crt/ca.key) + Server Cert (SAN) + server.key PKCS#8 không PW.",
+          tip: "Bắt buộc BasicConstraints=CA:TRUE (OpenSSL 3.x) & PKCS#8 (Netty). Đổi Hotspot 4G → chạy lại!"
+        },
+        {
+          file: "backend/certs/README_CERTS.md",
+          tag: "Hướng dẫn",
+          fn: "5 bước cấp lại cert",
+          flow: "Khi đổi IP LAN → chạy gen_certs.ps1 -ServerIP mới → docker compose up -d → gửi ca.crt cho TV2.",
+          tip: "CHỈ gửi ca.crt, tuyệt đối giữ kín ca.key/server.key."
+        },
+        {
+          file: "backend/thingsboard/tb.env.example",
+          tag: "Mẫu cấu hình",
+          fn: "Biến SSL & Retention",
+          flow: "Chuẩn hóa MQTT_SSL_ENABLED=true, cổng 8883, PEM cert/key, PW rỗng, TTL 2592000s.",
+          tip: "Tham chiếu trực tiếp trong docker-compose.yml."
+        },
+        {
+          file: "backend/thingsboard/setup_thingsboard.py",
+          tag: "Setup • M1",
+          fn: "load_env_file() • mask_secret() • wait_for_thingsboard() • harden_default_account() • get_or_create_device_profile() • get_or_create_customer() • ensure_customer_user() • get_or_create_device()",
+          flow: ".env → chờ JSON minimumLength → đổi 3 PW mặc định → tạo Profile + xuất device_profile.json → tạo Room1/Other (kích hoạt không SMTP) → tạo Node01 + inactivityTimeout=20000 → ghi .env.runtime (che token 8MqJ...wiKk).",
+          tip: "Thiết kế idempotent (chạy lại nhiều lần không trùng). KHÔNG chạy lúc dữ liệu 5s bay qua!"
+        },
+        {
+          file: "backend/thingsboard/setup_rule_chain.py",
+          tag: "Setup • M2",
+          fn: "make_filter_node() • make_create_alarm_node() • make_clear_alarm_node() • main()",
+          flow: "Đăng nhập Tenant → giữ 7 core node TB + gắn 11 node SmartRoom → POST /api/ruleChain/metadata → xuất JSON sạch.",
+          tip: "⚠ Bản M2 gốc gán cứng 38/35°C (nối 0→9, 0→13). Bản SỐNG hiện tại là smartroom_root_rule.json sau ebf0a59!"
+        },
+        {
+          file: "README.md & HUONG_DAN_TEST.md",
+          tag: "PM • Điều phối",
+          fn: "Single Source of Truth",
+          flow: "Chốt ranh giới thư mục 4 TV, hợp đồng JSON v1, nhánh Git & hướng dẫn ghép mạch thật (Relay H, Buzzer LOW, chống sụt áp).",
+          tip: "README.md là phân công CUỐI (khác bản nháp De_Xuat ngày 1)."
+        }
+      ];
+      const runtimeFiles = [
+        {
+          file: "docker-compose.yml",
+          tag: "Runtime • Hạ tầng",
+          fn: "ports • environment • volumes (:ro) • wget healthcheck",
+          flow: "Khởi chạy thingsboard/tb-postgres:latest: mở 8080/8883/1883*, nạp TTL 30d & SSL PEM, mount ./backend/certs:/certs:ro, lưu dữ liệu ở volume tb-data & log ở tb-logs.",
+          tip: "Dùng wget (image thiếu curl), PW key rỗng; 1883 giữ tạm (vận hành thật phải đóng)."
+        },
+        {
+          file: "backend/certs/server.crt + server.key",
+          tag: "Runtime • TLS",
+          fn: "Netty TLSv1.3 Termination",
+          flow: "Gắn chỉ đọc vào /certs. Mỗi kết nối MQTTS 8883 từ ESP32/TV2 đều bắt tay TLS_AES_256_GCM_SHA384 bằng cặp tệp này.",
+          tip: "Khóa PKCS#8 không mật khẩu; 0 byte plaintext lộ trên đường truyền."
+        },
+        {
+          file: "backend/thingsboard/device_profile.json",
+          tag: "Runtime • Profile",
+          fn: "SmartRoom_Profile (MQTT JSON)",
+          flow: "Đã nạp vào DB: quy định topic v1/devices/me/{telemetry,attributes}, payload JSON & inactivityTimeout=20000 ms (20s).",
+          tip: "Quá 20s im lặng → ThingsBoard tự đổi SERVER_SCOPE active=false (TV4 báo Offline)."
+        },
+        {
+          file: "backend/thingsboard/rule_chains/smartroom_root_rule.json",
+          tag: "Runtime • LÕI JS",
+          fn: "18 node / 17 kết nối (#6 → #2 → #1,#5,#7 → #8|#0 → #13 → #9..#12 & #14..#17)",
+          flow: "Code JS thực thi trực tiếp trên TỪNG gói tin: lọc miền vật lý → lưu DB (useServerTs:false) → nạp cs_away_mode & ss_temp_alarm → tạo/clear Alarm MAJOR (trễ 3°C) & CRITICAL.",
+          tip: "Bản nâng cấp động ở commit ebf0a59! Node #14 so chuỗi 'true' vì metadata map là String."
+        }
+      ];
+      return `
+        <section class="sheet-hero">
+          <div style="flex:1;min-width:260px">
+            <div class="hero-kicker" style="margin-bottom:8px">★ SHEET TÓM TẮT NHANH • CHỈ RIÊNG TV3 (KHÔNG GỒM TEST/QA)</div>
+            <h1>Luồng dữ liệu &amp; Mã nguồn TV3 trong 2 phút</h1>
+            <p>“Em là <strong>TV3 — PM, Backend &amp; Bảo mật</strong>. Dựng ThingsBoard CE + PostgreSQL bằng <strong>1 lệnh Docker</strong>, mã hóa <strong>MQTTS TLSv1.3 cổng 8883</strong>, viết logic <strong>Rule Chain 18 node</strong> (lọc rác + Alarm động), cấu hình <strong>JWT / cô lập Customer</strong> và điều phối merge 4 PR (<code>ebf0a59</code>).”</p>
+          </div>
+          <div class="sheet-actions">
+            <button type="button" class="btn-primary" id="print-sheet-btn">🖨 In A4 / Lưu PDF</button>
+            <button type="button" class="btn-ghost-light" data-jump="explorer">Mở giải phẫu sâu →</button>
+          </div>
+        </section>
+
+        <nav class="sheet-jumps" aria-label="Nhảy nhanh tới mục">
+          <button type="button" class="chip" data-scroll-sec="sh-flow">1. Luồng 3.1 → 3.4</button>
+          <button type="button" class="chip" data-scroll-sec="sh-rc">2. Rule Chain 18 Node</button>
+          <button type="button" class="chip" data-scroll-sec="sh-runtime">3. File Runtime (chạy thật)</button>
+          <button type="button" class="chip" data-scroll-sec="sh-setup">4. File Setup (chạy 1 lần)</button>
+          <button type="button" class="chip" data-scroll-sec="sh-store">5. Nơi lưu gói tin</button>
+          <button type="button" class="chip" data-scroll-sec="sh-sec">6. Bảo mật &amp; 4 Credential</button>
+          <button type="button" class="chip" data-scroll-sec="sh-off">7. Mất mạng phía TV3</button>
+          <button type="button" class="chip" data-scroll-sec="sh-traps">8. 5 Câu bẫy</button>
+        </nav>
+
+        <h2 id="sh-flow" class="sec-title" style="margin-top:14px">1. Luồng dữ liệu đi qua TV3 (Chặng 3.1 → 3.4)</h2>
+        <div class="diagram-box" style="margin-top:8px">${G.renderTV3PipelineSVG()}</div>
+        <div class="stage-grid">
+          <div class="stage-card">
+            <span class="badge tv3">Chặng 3.1 • Transport TLS</span>
+            <h4>Cổng MQTTS 8883, Xác thực &amp; Inactivity</h4>
+            <ul>
+              <li>Netty giải mã <strong>TLSv1.3</strong> (<code>AES-256-GCM</code>) bằng <code>server.crt</code> + <code>server.key</code> (PKCS#8, PW rỗng) gắn <code>/certs:ro</code>.</li>
+              <li>Đối chiếu <code>TB_ACCESS_TOKEN</code> (MQTT username). Sai → ngắt <code>rc=4/5</code>.</li>
+              <li>JSON vỡ cú pháp → <strong>ngắt TCP ngay</strong>, không vào Rule Chain.</li>
+              <li>Cập nhật <code>SERVER_SCOPE</code>: <code>active=true</code>, <code>lastActivityTime</code> (im lặng &gt; <code>20s</code> → <code>active=false</code>).</li>
+            </ul>
+            <div class="stage-io"><strong>File runtime:</strong> <code>docker-compose.yml</code> • <code>server.{crt,key}</code> • <code>device_profile.json</code></div>
+          </div>
+
+          <div class="stage-card">
+            <span class="badge tv3">Chặng 3.2 • Rule Engine (Lọc)</span>
+            <h4>Định tuyến &amp; Validate bằng JS</h4>
+            <ul>
+              <li><code>#6 Device Profile</code> → <code>#2 Message Type Switch</code> rẽ nhánh:</li>
+              <li><code>Post attributes</code> → <code>#1 Save Client Attributes</code> (chỉ ghi khi giá trị đổi).</li>
+              <li><code>RPC Request to Device</code> → <code>#5 RPC Call Request</code> (chiều ngược, timeout 60s).</li>
+              <li><code>Post telemetry</code> → <code>#7 Validate JS</code> (đổi từ TBEL do TB 4.2 lỗi <code>instanceof Number</code>): chặn rỗng, NaN/string, <code>temp∉[-20,100]</code>, <code>hum/light∉[0,100]</code>, <code>motion∉{0,1}</code> → sai sang <code>#8 tb-logs</code>.</li>
+            </ul>
+            <div class="stage-io"><strong>File runtime:</strong> <code>smartroom_root_rule.json</code> (Node <code>#6, #2, #1, #5, #7, #8</code>)</div>
+          </div>
+
+          <div class="stage-card">
+            <span class="badge ok">Chặng 3.3 • Storage &amp; Alarm</span>
+            <h4>PostgreSQL (<code>tb-data</code>) &amp; 2 Máy trạng thái Alarm</h4>
+            <ul>
+              <li><code>#0 Save Timeseries</code>: <strong><code>useServerTs: false</code></strong> (giữ nguyên mốc <code>ts</code> UTC gốc của TV2 khi gửi bù!). Lưu volume <code>tb-data</code>, <strong>TTL 30 ngày</strong> (<code>2.592.000s</code>).</li>
+              <li><code>#13 Fetch</code> (<code>ebf0a59</code>): nạp <code>cs_away_mode</code> (chuỗi) + <code>ss_temp_alarm</code> (động).</li>
+              <li><strong>Overheat (<code>MAJOR</code>):</strong> <code>#9</code> <code>temp &gt; th</code> (mặc định 38) → <code>#10</code> tạo; <code>#11</code> <code>temp ≤ th-3</code> (trễ 3°C) → <code>#12</code> Clear.</li>
+              <li><strong>Intrusion (<code>CRITICAL</code>):</strong> <code>#14</code> <code>cs_away_mode==='true' &amp;&amp; motion===1</code> → <code>#15</code> tạo; <code>#16</code> → <code>#17</code> Clear.</li>
+            </ul>
+            <div class="stage-io"><strong>File runtime:</strong> <code>smartroom_root_rule.json</code> (<code>#0, #13, #9..#17</code>) + PostgreSQL <code>tb-data</code></div>
+          </div>
+
+          <div class="stage-card">
+            <span class="badge tv2">Chặng 3.4 • Cổng 8080 JWT/RBAC</span>
+            <h4>Phân quyền &amp; Cấp 2 kênh cho TV4</h4>
+            <ul>
+              <li>REST đọc header <code>X-Authorization: Bearer &lt;JWT&gt;</code>; WebSocket <code>/api/ws</code> đọc JSON đầu <code>authCmd</code>.</li>
+              <li>Không/sai JWT → <strong><code>401</code></strong> • <code>SmartRoom_Other</code> chạm <code>Room1</code> → <strong><code>403</code></strong> • <code>Room1</code> → <strong><code>200</code></strong>.</li>
+              <li><strong>Push WS <code>/api/ws</code>:</strong> <code>cmdId 1</code> TIMESERIES • <code>cmdId 2</code> CLIENT_SCOPE • <code>cmdId 3</code> SERVER_SCOPE.</li>
+              <li><strong>REST:</strong> lịch sử (có <code>startTs/endTs/limit</code>), Alarm (<code>ack/clear</code>), đổi ngưỡng <code>SHARED_SCOPE</code>, RPC <code>twoway</code>.</li>
+            </ul>
+            <div class="stage-io"><strong>Quyền tạo sẵn từ:</strong> <code>setup_thingsboard.py</code> (chạy bởi Spring Security cổng <code>9090→8080</code>)</div>
+          </div>
+        </div>
+        <div class="callout" style="padding:10px 14px;font-size:13px;margin:8px 0 0">
+          <strong>Chiều ngược (TV4 → TV3 → TV2):</strong> (1) <em>RPC:</em> <code>POST /api/rpc/twoway/{id}</code> → kiểm RBAC → <code>Node #5</code> → topic <code>v1/devices/me/rpc/request/$id</code> (8883) → TV2/TV1 thực thi → trả <code>rpc/response/$id</code> + <code>CLIENT_SCOPE</code> mới. &nbsp;•&nbsp; (2) <em>Ngưỡng:</em> <code>POST .../SHARED_SCOPE</code> → lưu DB → đẩy xuống TV2 (lưu NVS) &amp; <code>Node #13</code> đọc ngay <code>ss_temp_alarm</code>.
+        </div>
+
+        <h2 id="sh-rc" class="sec-title">2. Nhớ nhanh sơ đồ Rule Chain (18 node — bản sống sau <code>ebf0a59</code>)</h2>
+        <div class="rc-mini-chain">
+          <span class="rc-chip tv3">#6 Profile</span><span>→</span>
+          <span class="rc-chip tv3">#2 Switch</span><span>→</span>
+          <span class="rc-chip">#1 Client Attr</span>
+          <span class="rc-chip">#5 RPC Req</span>
+          <span class="rc-chip">#3/#4 Log</span><span>|</span>
+          <span class="rc-chip tv3">#7 Validate JS</span><span>→</span>
+          <span class="rc-chip err">False: #8 tb-logs</span><span>|</span>
+          <span class="rc-chip ok">True: #0 Save TS (useServerTs:false)</span><span>→</span>
+          <span class="rc-chip tv3">#13 Fetch away_mode + temp_alarm</span><span>→</span>
+          <span class="rc-chip warn">#9/#10 MAJOR (&gt;th) • #11/#12 Clear (≤th-3)</span>
+          <span class="rc-chip err">#14/#15 CRITICAL • #16/#17 Clear</span>
+        </div>
+
+        <h2 id="sh-runtime" class="sec-title">3. Các file TV3 chạy thật (Runtime — dữ liệu đi qua liên tục)</h2>
+        <div class="table-wrap">
+          <table class="sheet-file-table">
+            <thead><tr><th>Tệp / Cấu hình</th><th>Khối / Hàm chính</th><th>Luồng xử lý dữ liệu</th><th>Lưu ý vấn đáp</th></tr></thead>
+            <tbody>
+              ${runtimeFiles.map((r) => `
+                <tr>
+                  <td><code style="font-size:11.6px">${esc(r.file)}</code><div style="margin-top:4px"><span class="badge ok">${esc(r.tag)}</span></div></td>
+                  <td style="font-family:var(--font-mono);font-size:11.1px;color:var(--ink-secondary)">${esc(r.fn)}</td>
+                  <td style="font-size:12.6px">${esc(r.flow)}</td>
+                  <td style="font-size:12.2px;color:var(--tv3-strong)">${esc(r.tip)}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sh-setup" class="sec-title">4. Các file TV3 chạy 1 lần (Setup &amp; PM — không gồm file Test)</h2>
+        <div class="table-wrap">
+          <table class="sheet-file-table">
+            <thead><tr><th>Tệp mã nguồn</th><th>Hàm / Phần chính</th><th>Tác dụng (tạo gì cho Runtime?)</th><th>Lưu ý vấn đáp</th></tr></thead>
+            <tbody>
+              ${setupFiles.map((r) => `
+                <tr>
+                  <td><code style="font-size:11.6px">${esc(r.file)}</code><div style="margin-top:4px"><span class="badge tv2">${esc(r.tag)}</span></div></td>
+                  <td style="font-family:var(--font-mono);font-size:10.9px;color:var(--ink-secondary)">${esc(r.fn)}</td>
+                  <td style="font-size:12.6px">${esc(r.flow)}</td>
+                  <td style="font-size:12.2px;color:var(--warn)">${esc(r.tip)}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sh-store" class="sec-title">5. Gói tin &amp; Dữ liệu TV3 được lưu ở đâu?</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Vị trí trên Server</th><th>Loại dữ liệu</th><th>Cơ chế giữ / xóa</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Volume <code>tb-data</code></strong> (PostgreSQL <code>/data</code>)</td><td>Telemetry (<code>ts_kv</code>), Attributes 3 scope (<code>attribute_kv</code>), Alarm (<code>alarm</code>), Device/Customer/Rule Chain</td><td>Bền qua <code>docker compose restart</code> (chỉ mất nếu <code>down -v</code>). Telemetry tự xóa sau <strong>30 ngày</strong> (<code>2.592.000s</code>). Trùng <code>(entity_id, key, ts)</code> tự ghi đè sạch.</td></tr>
+              <tr><td><strong>Volume <code>tb-logs</code></strong> (<code>/var/log/thingsboard</code>)</td><td>Gói rác bị <code>Node #7</code> chặn → <code>Node #8</code> ghi <code>[REJECTED TELEMETRY]</code></td><td><strong>KHÔNG</strong> ghi vào PostgreSQL; theo vòng xoay log ThingsBoard.</td></tr>
+              <tr><td><strong>RAM (<code>TB_QUEUE_TYPE=in-memory</code>)</strong></td><td>Hàng đợi tạm message đang chạy qua Rule Engine</td><td>Chỉ tồn tại trong phiên xử lý trước khi ghi xuống PostgreSQL.</td></tr>
+              <tr><td><strong>Không lưu ở đâu cả</strong></td><td>JSON vỡ cú pháp (<code>{temp: 25...</code>) hoặc sai <code>TB_ACCESS_TOKEN</code></td><td>Broker ngắt TCP ngay ở Chặng 3.1.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sh-sec" class="sec-title">6. Chốt Bảo mật &amp; 4 Loại Credential (Nhớ trong 20 giây)</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="sub-title" style="margin-top:0">4 Loại Credential khác nhau hoàn toàn</h3>
+            <ul style="margin:0;padding-left:18px;font-size:12.8px;line-height:1.65">
+              <li><strong>JWT Access Token:</strong> User/Web gọi REST (<code>X-Authorization: Bearer</code>) &amp; WS (<code>authCmd</code>).</li>
+              <li><strong>Device Access Token:</strong> ESP32 gửi MQTT (<code>username</code>), 1 token/thiết bị, che log <code>8MqJ...wiKk</code>.</li>
+              <li><strong>Activation Token:</strong> Dùng 1 lần trong <code>setup_thingsboard.py</code> để kích hoạt user không cần SMTP.</li>
+              <li><strong>X.509 v3 / PKCS#8 Cert:</strong> <code>ca.crt</code> (TV2 xác minh server) + <code>server.crt/key</code> (Docker mã hóa 8883).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="sub-title" style="margin-top:0">Điểm chốt Bảo mật &amp; Pháp lý</h3>
+            <ul style="margin:0;padding-left:18px;font-size:12.8px;line-height:1.65">
+              <li><strong><code>401</code> vs <code>403</code>:</strong> <code>401</code> = thiếu/sai JWT • <code>403</code> = đúng JWT nhưng khác hộ (<code>Other</code> → <code>Room1</code>).</li>
+              <li><strong>Đổi 3 PW mặc định:</strong> <code>sysadmin</code>, <code>tenant</code>, <code>customer</code> (cũ <code>401</code>, mới <code>200</code>).</li>
+              <li><strong>Cổng Docker:</strong> chỉ mở <code>8080</code>, <code>8883</code>, <code>1883*</code> (đóng CoAP &amp; PostgreSQL nội bộ).</li>
+              <li><strong>Luật Bảo vệ DLCN 2025:</strong> <code>motion</code> tối giản (0 camera/mic), tự host LAN, TTL <strong>30 ngày</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 id="sh-off" class="sec-title">7. Mất mạng / Restart server ở phía TV3</h2>
+        <div class="card-alt" style="font-size:13.2px">
+          <ul style="margin:0;padding-left:18px;line-height:1.7">
+            <li>Sau <strong>~20s</strong> mất gói (<code>inactivityTimeout=20000</code>), ThingsBoard đổi <code>SERVER_SCOPE.active = false</code> → TV4 hiện <strong>Offline</strong>; nếu bấm nút lúc này RPC chờ 5s rồi trả <code>408/504</code>.</li>
+            <li>Nếu restart Docker, toàn bộ dữ liệu cũ trong <strong><code>tb-data</code> còn nguyên</strong>; Cloud không sinh Alarm mới trong lúc mất kết nối (nhưng còi vật lý TV1 vẫn kêu tại phòng).</li>
+            <li>Khi mạng lên lại: TV2 nối lại hỏi 5 <code>sharedKeys</code> (tránh sót ngưỡng vừa sửa) và xả gói bù kèm <code>ts</code> quá khứ → <strong><code>useServerTs: false</code></strong> giúp DB ghép liền khoảng trống biểu đồ.</li>
+          </ul>
+        </div>
+
+        <h2 id="sh-traps" class="sec-title">8. 5 Câu Bẫy Thầy Hay Hỏi Nhất về TV3</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Câu hỏi xoáy</th><th>Trả lời 1 câu chuẩn xác</th></tr></thead>
+            <tbody>
+              <tr><td><strong>1. Lúc ESP32 gửi gói 5s, <code>setup_thingsboard.py</code> có chạy không?</strong></td><td><strong>KHÔNG</strong> — nó chỉ chạy 1 lần lúc Setup. Lúc chạy thật dữ liệu chỉ đi qua <code>server.{crt,key}</code>, <code>device_profile.json</code> và <code>smartroom_root_rule.json</code>.</td></tr>
+              <tr><td><strong>2. Sao <code>setup_rule_chain.py</code> khác <code>smartroom_root_rule.json</code>?</strong></td><td>File <code>.py</code> là bản M2 tĩnh <code>38/35°C</code>; file <code>.json</code> là bản <strong>mới nhất sau <code>ebf0a59</code></strong> (<code>0→13→9,14</code>, đọc động <code>ss_temp_alarm</code>).</td></tr>
+              <tr><td><strong>3. Commit <code>ebf0a59</code> TV3 đã sửa những gì?</strong></td><td>Đồng nhất 3 tầng: Rule Chain đọc động <code>temp_alarm</code>, vá Backoff/<code>state_dirty</code> (TV2), thu hẹp validate ngưỡng &amp; vá tooltip <code>sensor-chart.tsx</code> (TV4).</td></tr>
+              <tr><td><strong>4. Sao <code>Node #14</code> viết <code>=== 'true'</code> thay vì boolean?</strong></td><td>Vì <code>TbGetAttributesNode</code> copy thuộc tính vào <code>metadata</code> dạng <strong>chuỗi (String)</strong>.</td></tr>
+              <tr><td><strong>5. Đổi Hotspot 4G lỗi TLS / sao <code>1883</code> còn mở?</strong></td><td>Đổi mạng → IP LAN đổi ngoài <code>SAN</code> → chạy lại <code>gen_certs.ps1 -ServerIP &lt;IP&gt;</code>, gửi lại <code>ca.crt</code> cho TV2. Cổng <code>1883</code> chỉ giữ tạm đối chứng, triển khai thật phải đóng!</td></tr>
+            </tbody>
+          </table>
+        </div>
+      `;
+    },
+
     // 01 — Overview
     overview() {
-      const ch = D.chapters[0];
+      const ch = D.chapters.find((c) => c.id === "overview");
       return `
         ${cramBanner()}
         <section class="hero-card">
@@ -214,7 +492,7 @@
 
     // 02 — Architecture & Cross-Team Links
     links() {
-      const ch = D.chapters[1];
+      const ch = D.chapters.find((c) => c.id === "links");
       const info = D.archNodes[selectedArch];
       const flow = D.flows[activeFlowIdx];
       return `
@@ -281,7 +559,7 @@
 
     // 03 — Docker & TLS Certificates
     infra() {
-      const ch = D.chapters[2];
+      const ch = D.chapters.find((c) => c.id === "infra");
       const tlsDetails = [
         {
           title: "Bước 1 — Sinh Root CA X.509 v3 (gen_certs.ps1)",
@@ -362,7 +640,7 @@
 
     // 04 — Rule Engine & Live Sandbox
     rulechain() {
-      const ch = D.chapters[3];
+      const ch = D.chapters.find((c) => c.id === "rulechain");
       const ev = G.evaluateRuleChain(rcInput);
       const selNode = D.ruleChain.nodes.find((n) => n.id === rcSelectedNode) || D.ruleChain.nodes[0];
       return `
@@ -468,7 +746,7 @@
 
     // 06 — Security 12 Items & Wireshark Compare
     security() {
-      const ch = D.chapters[5];
+      const ch = D.chapters.find((c) => c.id === "security");
       const isBefore = tlsCompareMode === "before";
       return `
         ${chHeader(ch, `Đối chứng gói tin thực tế trước/sau ${g("TLSv1.3")} bằng <code>tshark</code>, rà soát <strong>12 mục kiểm tra bảo mật</strong> (Chương 4 Mục 4.5.5), OWASP IoT Top 10 &amp; Luật Bảo vệ DLCN 2025.`)}
@@ -1124,6 +1402,16 @@
       el.addEventListener("click", () => goChapter(el.getAttribute("data-jump")));
     });
 
+    view.querySelectorAll("[data-scroll-sec]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const target = document.getElementById(el.getAttribute("data-scroll-sec"));
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    const printBtn = document.getElementById("print-sheet-btn");
+    if (printBtn) printBtn.addEventListener("click", () => window.print());
+
     view.querySelectorAll("[data-open-file]").forEach((el) => {
       el.addEventListener("click", () => {
         const f = el.getAttribute("data-open-file");
@@ -1669,6 +1957,7 @@
       state.theme = state.theme === "dark" ? "light" : "dark";
       saveState(); applyTheme();
     });
+    document.getElementById("quick-sheet-btn").addEventListener("click", () => goChapter("cheatsheet"));
     document.getElementById("cram-toggle").addEventListener("click", () => {
       state.cramMode = !state.cramMode;
       saveState(); applyCram();
